@@ -1,0 +1,540 @@
+qid,label,description,lat,lon,n_variants,verified
+Q203403,City of Saint John,"city in New Brunswick, Canada",45.279600,-66.062800,13,true
+Q2302509,Rowley,"town in Essex County, Massachusetts, United States of America",42.716667,-70.879167,12,true
+Q1345,Philadelphia,largest city in the U.S. state of Pennsylvania and seat of Philadelphia County,39.952778,-75.163611,10,true
+Q240864,Rothesay,"town in New Brunswick, Canada",45.383056,-65.996945,9,true
+Q629056,White Rock,"city in British Columbia, Canada",49.019900,-122.803000,9,true
+Q808535,Barnstable,"town in Massachusetts, United States",41.700000,-70.300000,8,true
+Q7492719,Sheffield Parish,"parish in New Brunswick, Canada",45.995500,-66.222400,8,true
+Q84,London,capital and largest city of England and the United Kingdom,51.507222,-0.127500,8,true
+Q340,Montreal,"largest city in Quebec, Canada",45.503343,-73.586841,7,true
+Q2138,Fredericton,"capital city of the province of New Brunswick, Canada",45.950000,-66.666667,7,true
+Q1903195,Pipestone,"city in and county sear of Pipestone County, Minnesota, United States",44.000556,-96.317500,7,true
+Q2415936,Scituate,"seacoast town in Plymouth County, Massachusetts",42.195833,-70.726389,6,true
+Q24826,Liverpool,"city in Merseyside, England, United Kingdom",53.407222,-2.991667,6,true
+Q497373,Dartmouth,"urban community and former city in the Halifax Regional Municipality, Nova Scotia, Canada",44.666700,-63.566700,6,true
+Q2302285,Newbury,"town in Essex County, Massachusetts, United States",42.766667,-70.845833,5,true
+Q810196,Basingstoke,"town in Hampshire, England",51.262826,-1.086198,5,true
+Q24639,Vancouver,"largest city in the province of British Columbia, Canada",49.260833,-123.113889,5,true
+Q3367868,Fulham,"Area of west London, England",51.476700,-0.213800,5,true
+Q3365848,Maugerville,"human settlement in New Brunswick, Canada",45.870600,-66.446700,5,true
+Q49199,Somerville,"city in Middlesex County, Massachusetts, United States",42.387500,-71.100000,5,true
+Q213814,Binghamton,"city in Broome County, New York, United States",42.098889,-75.910833,5,true
+Q2427213,Lancaster,"town in Worcester County, Massachusetts, United States",42.455556,-71.673611,5,true
+Q1138912,Battersea,"area of the London Borough of Wandsworth, England, UK",51.463769,-0.167711,4,true
+Q326295,Plymouth,"county seat town in Plymouth County, Massachusetts, United States",41.958611,-70.667778,4,true
+Q543098,Sunbury County,"county in New Brunswick, Canada",45.916667,-66.333333,4,true
+Q1018711,Pictou,"town in Pictou County, Nova Scotia, Canada",45.676111,-62.708889,4,true
+Q2536875,Pembroke,"town in Plymouth County, Massachusetts, United States",42.071389,-70.809722,4,true
+Q68815839,Kilninian and Kilmore,"Scottish parish in Argyll and Bute, Scotland, UK",56.555595,-6.141366,4,true
+Q18419,Brooklyn,"borough of New York City, New York, United States",40.650833,-73.949722,4,true
+Q5388344,Erie Township,"Township in Monroe County, Michigan — the French-Canadian settlement on Lake Eri",41.771667,-83.489444,4,true
+Q100,Boston,capital city of the U.S. state of Massachusetts and seat of Suffolk County,42.360278,-71.057778,4,true
+Q369355,Doylestown,"township in Bucks County, Pennsylvania, United States",40.312900,-75.127000,4,true
+Q3365886,Saint Andrews Parish,"parish in New Brunswick, Canada",45.132000,-67.069300,4,true
+Q4683624,Admiral,"human settlement in Saskatchewan, Canada",49.713000,-108.003000,4,true
+Q845619,Taunton,"town and civil parish in Somerset, England",51.019167,-3.100000,4,true
+Q6415778,Kirkmaiden,"village in Dumfries and Galloway, Scotland, UK",54.693000,-4.911000,4,true
+Q1965,New Brunswick,province of Canada,46.600000,-66.000000,3,true
+Q6415798,Kirkoswald,"village in South Ayrshire, Scotland, UK",55.330000,-4.766670,3,true
+Q376786,Ipswich,"town in Essex County, Massachusetts, United States",42.679167,-70.841667,3,true
+Q1898698,Wellington,"town in Shropshire, England",52.700100,-2.515700,3,true
+Q523240,Concord,"town in Middlesex County, Massachusetts, United States",42.460278,-71.349445,3,true
+Q20707870,Oshawa,"Human settlement in NICOLLET County, MN (NB: a second Oshawa exists in Cass Coun",44.300278,-94.105278,3,true
+Q603616,Maybole,"town (burgh) in South Ayrshire, Scotland, UK",55.354500,-4.681490,3,true
+Q2559706,Hanover,"town in Massachusetts, United States",42.113160,-70.811990,3,true
+Q771,Massachusetts,state of the United States of America,42.300000,-71.800000,3,true
+Q7435800,Scotsguard,"human settlement in Saskatchewan, Canada",49.716700,-108.151000,3,true
+Q6737132,Maitland,"village in the Municipality of the District of East Hants, Nova Scotia",45.317900,-63.497600,3,true
+Q1965338,Sheyenne,"human settlement in Eddy County, North Dakota, United States of America",47.826944,-99.116944,3,true
+Q1973,British Columbia,province of Canada,54.500000,-124.500000,3,true
+Q176,Quebec,province of Canada,52.000000,-72.000000,3,true
+Q113068332,Montréal,"post office in Montréal, Quebec, Canada",45.519167,-73.555833,3,true
+Q876122,New Westminster,"city in British Columbia, Canada",49.206900,-122.911000,3,true
+Q775610,Camrose,"city in Alberta, Canada",53.024722,-112.824167,3,true
+Q15982096,Galt,"town in Ontario, Canada",43.355830,-80.310560,3,true
+Q139497,Westmount,"city in Quebec, Canada",45.481389,-73.600556,3,true
+Q1787188,Portsmouth,"town in Newport County, Rhode Island, USA",41.600000,-71.250000,3,true
+Q187805,Spokane,"city in and county seat of Spokane County, Washington, United States",47.657195,-117.423500,3,true
+Q283064,Truro,"town in Nova Scotia, Canada",45.365000,-63.279722,3,true
+Q48937,Ramsey County,"county in North Dakota, United States",48.250000,-98.720000,3,true
+Q864688,Yarmouth,"town in Nova Scotia, Canada",43.838611,-66.115278,3,true
+Q68814933,Ayr,"Scottish parish in South Ayrshire, Scotland, UK",55.463456,-4.637132,3,true
+Q631196,Crary,"city in Ramsey County, North Dakota, United States",48.070835,-98.638443,3,true
+Q1930,Ottawa,capital city of Canada,45.424722,-75.695000,3,true
+Q10686,Belfast,capital city of Northern Ireland,54.596667,-5.930000,3,true
+Q2123,Regina,"capital and second-largest city of the province of Saskatchewan, Canada",50.454722,-104.606667,3,true
+Q5329265,East River,Same community as above. Births of Archibald Fraser Mackay (1810) and Catherine ,44.586400,-64.166400,3,true
+Q163132,City of Akron,"city in and seat of Summit County, Ohio, United States",41.073056,-81.517778,3,true
+Q1004353,Osakis,"City in Douglas and Todd counties, Minnesota.",45.866944,-95.152222,3,true
+Q1772496,Devils Lake,"city in North Dakota, United States of America",48.116667,-98.866667,3,true
+Q510885,Mecklenburg County,"county in Virginia, United States",36.680000,-78.370000,3,true
+Q123627,Stepney,district of the London Borough of Tower Hamlets,51.515200,-0.046200,3,true
+Q43196,Cincinnati,"city in and seat of Hamilton County, Ohio, United States",39.100000,-84.512500,3,true
+Q304284,Freetown,town in Massachusetts,41.772778,-71.027222,2,true
+Q3571458,Yamaska,"municipality in Montérégie, Quebec, Canada",46.008056,-72.916667,2,true
+Q21,England,country,53.000000,-1.000000,2,true
+Q181071,New Romney,"town in Kent, England",50.985000,0.941000,2,true
+Q2414159,Marshfield,"town in Plymouth County, Massachusetts, United States",42.091667,-70.706111,2,true
+Q6781187,Maryhill,"suburb of Glasgow, Scotland, UK",55.894100,-4.294400,2,true
+Q983754,Moorhead,"City in Clay County, Minnesota.",46.873889,-96.767222,2,true
+Q1952,Nova Scotia,province of Canada,45.000000,-63.000000,2,true
+Q3776817,Kirkmichael,"village in South Ayrshire, Scotland, UK",55.346100,-4.614670,2,true
+Q2305730,Yarmouth,"town in Massachusetts, United States",41.700000,-70.233333,2,true
+Q1011787,Girvan,"town (burgh) in Carrick, South Ayrshire, Scotland, UK",55.238200,-4.856140,2,true
+Q1207,North Dakota,state of the United States of America,47.500000,-100.500000,2,true
+Q1384,New York,state of the United States of America,43.000000,-75.000000,2,true
+Q1910284,Orange Township,"township in Douglas County, Minnesota",45.807778,-95.191667,2,true
+Q44012,Trois-Rivières,"city in Quebec, Canada",46.350000,-72.550000,2,true
+Q2536810,Middleboro,"town in Plymouth County, Massachusetts, United States",41.889445,-70.894167,2,true
+Q1527,Minnesota,state of the United States of America,46.000000,-94.000000,2,true
+Q6500961,Laurens,Town in Otsego County NY. Eunice Savage Whitcomb — Scott Bunn's wife.,42.531389,-75.088056,2,true
+Q962767,Chesham,"town and civil parish in Buckinghamshire, England, UK",51.706500,-0.609380,2,true
+Q106485095,Huyton with Roby,"unparished area in Knowsley, Merseyside, England",53.410000,-2.850000,2,true
+Q569678,Bozeman,"city and the county seat of Gallatin County, Montana, United States",45.679444,-111.037222,2,true
+Q1204,Illinois,state of the United States of America,40.000278,-89.250278,2,true
+Q7563326,Sorbie,"village in Dumfries and Galloway, Scotland, UK",54.792116,-4.433862,2,true
+Q146671,Erith,district of South East London within the London Borough of,51.476300,0.168100,2,true
+Q31547925,Cobbs,"dam in Tallapoosa County, Alabama, United States of Americ",32.996667,-85.955000,2,true
+Q28515,Springfield,capital city of the U.S. state of Illinois and county seat,39.797500,-89.645000,2,true
+Q2461288,Turner,"unincorporated community in Blaine County, Montana",48.843600,-108.407000,2,true
+Q1756813,Charlestown,"neighborhood (former town) of Boston, Massachusetts, United States",42.375278,-71.064444,2,true
+Q4954548,Bradford,"village and former town, in Essex County, Massachusetts, United States",42.769444,-71.075833,2,true
+Q323813,Jamestown,fort and town established in the Virginia Colony,37.209167,-76.777500,2,true
+Q390583,City of Surrey,"second largest city in British Columbia, Canada",49.183300,-122.850000,2,true
+Q10566,Saskatoon,"largest city in Saskatchewan, Canada",52.133333,-106.683333,2,true
+Q1011801,Coylton,"village in South Ayrshire, Scotland, UK",55.443400,-4.518320,2,true
+Q99,California,state of the United States of America,37.000000,-120.000000,2,true
+Q1904,Ontario,province of Canada,50.000000,-85.000000,2,true
+Q1400,Pennsylvania,state of the United States of America,41.000000,-77.500000,2,true
+Q23077,Lancashire,"ceremonial county in North-West England, United Kingdom",53.800000,-2.600000,2,true
+Q5004075,Byfield,village in Massachusetts,42.759800,-70.948100,2,true
+Q54195,Weymouth,"city in Norfolk County, Massachusetts, United States",42.220833,-70.940278,2,true
+Q1505974,Snohomish,"city in Snohomish County, Washington, United States",47.919167,-122.091111,2,true
+Q49111,Cambridge,"city in Middlesex County, Massachusetts, United States of America",42.375000,-71.106111,2,true
+Q49239,Toledo,"city in and county seat of Lucas County, Ohio, United States",41.652778,-83.537778,2,true
+Q7660041,Sydney Mines,"human settlement in Nova Scotia, Canada",46.237500,-60.219400,2,true
+Q503331,Dorchester,"town in Dorset, England, UK",50.710833,-2.439722,2,true
+Q6414892,Kirby-le-Soken,"village in Essex, England, UK",51.851000,1.225000,2,true
+Q984028,Grand Forks,"city in British Columbia, Canada",49.033333,-118.440000,2,true
+Q1916970,Shaunavon,"town in Saskatchewan, Canada",49.650278,-108.416111,2,true
+Q34217,Oxford,"city in Oxfordshire, England",51.751944,-1.257778,2,true
+Q68816447,Rothesay,"Scottish parish in Argyll and Bute, Scotland, UK",55.836389,-5.055000,2,true
+Q5000891,Burton Parish,"parish in New Brunswick, Canada",45.801400,-66.405000,2,true
+Q65,City of Los Angeles,"seat of Los Angeles County, and largest city in California, United States",34.052230,-118.243680,2,true
+Q2166359,Wandsworth,district of Southwest London,51.455000,-0.192000,2,true
+Q1027131,Normanton,"town in the City of Wakefield, West Yorkshire, England",53.697000,-1.416000,2,true
+Q1113265,Berkley,"town in Massachusetts, United States",41.845833,-71.083333,2,true
+Q1370,Virginia,"US state, state-level grounding. Verified: P31 U.S. state, coords.",37.500000,-79.000000,2,true
+Q392599,Everett,"city in and county seat of Snohomish County, Washington, United States of America",47.963333,-122.200556,2,true
+Q2429617,Hanson,"town in Plymouth County, Massachusetts, United States",42.075000,-70.880556,2,true
+Q1787206,Windsor,"town in Connecticut, United States",41.852778,-72.643056,2,true
+Q104156914,Jacksontown,"human settlement in New Brunswick, Canada",46.266754,-67.633333,2,true
+Q3365810,Douglas Parish,"parish in New Brunswick, Canada",45.980000,-66.732500,2,true
+Q5521111,Ganges,"human settlement in British Columbia, Canada",48.850000,-123.517000,2,true
+Q424984,Oakville,"town in Halton Region, Ontario, Canada",43.450000,-79.683333,2,true
+Q2194250,Penkridge,"town and civil parish in South Staffordshire, UK",52.725200,-2.116400,2,true
+Q507517,Rochester,"town and former city in the unitary authority of Medway in Kent, England",51.387640,0.505460,2,true
+Q2082,St. John's,"capital and largest city of the province of Newfoundland and Labrador, Canada",47.561389,-52.711945,2,true
+Q36312,Calgary,"largest city in Alberta, Canada",51.047500,-114.062500,2,true
+Q38234,Nagasaki,"Birthplace of Kate Walker (b.1887), daughter of Sato Fukuda. Verified: P131 -> Nagasaki Pr",32.749528,129.879639,2,true
+Q9679,Isle of Wight,"Was grounded to Q17581816 — a WATSONIAN VICE-COUNTY, a botanical recording grid ",50.700000,-1.300000,2,true
+Q172,Toronto,"capital and largest city of the province of Ontario, Canada",43.670278,-79.386667,2,true
+Q72259,Portsmouth,"city in Hampshire, England, United Kingdom",50.805833,-1.087222,2,true
+Q2569184,Wendover,"market town in Buckinghamshire, England",51.767500,-0.745000,2,true
+Q125163,Islington,"district of London, England",51.544000,-0.102700,2,true
+Q124129,Clerkenwell,area of inner north London in the London Borough of Islington,51.526000,-0.103475,2,true
+Q7355489,Rocklin,"human settlement in Nova Scotia, Canada",45.497700,-62.783100,2,true
+Q3571405,Yamachiche,"municipality in Mauricie, Quebec, Canada",46.280000,-72.835278,2,true
+Q1922047,Jasper,"city in Minnesota, United States",43.850000,-96.398611,2,true
+Q148780,Reiningue,"'Reiningen' is Reiningue, commune in Haut-Rhin, Alsace. Phillipe Anthony Brown b",47.750556,7.231389,2,true
+Q1931467,St. Peter,"City in Nicollet County, Minnesota.",44.325833,-93.955833,2,true
+Q68815964,Kirkmaiden,"Misspelling of Kirkmaiden parish, Rhins of Galloway, historic Wigtownshire. Matt",54.696318,-4.928925,2,true
+Q506325,Decatur,Same city.,39.851667,-88.944167,2,true
+Q142092,La Prairie,"City in Roussillon RCM, Monteregie - the Jesuit seigneurie settlement opposite M",45.416667,-73.500000,2,true
+Q969495,Stevens Township,township in the United States,48.064400,-98.614400,1,true
+Q2536988,Plympton,"town in Massachusetts, United States",41.952778,-70.815000,1,true
+Q1118954,Rochester,"town in Plymouth County, Massachusetts, United States",41.731667,-70.820556,1,true
+Q30,United States,country,39.828175,-98.579500,1,true
+Q826782,Stafford,"county town of Staffordshire in the West Midlands, England",52.806600,-2.117100,1,true
+Q16,Canada,country,56.000000,-109.000000,1,true
+Q2509756,Hyde Lea,"village in Staffordshire, England, United Kingdom",52.777500,-2.132500,1,true
+Q4879314,Bednall,"village in Staffordshire, England, UK",52.750000,-2.070000,1,true
+Q6820704,Merton,"The town in historic Surrey (now London Borough of Merton — a 1965 creation, not",51.410194,-0.202389,1,true
+Q2341564,Up Holland,"village and civil parish in West Lancashire, Lancashire, England",53.541000,-2.728000,1,true
+Q5599024,Great Crosby,"suburb of Crosby, Merseyside, England",53.492900,-3.022400,1,true
+Q2569174,Staveley,"town in Derbyshire, England, United Kingdom",53.269400,-1.348400,1,true
+Q22,Scotland,country,57.000000,-5.000000,1,true
+Q793283,Ayrshire,county in Scotland,55.461053,-4.635836,1,true
+Q1752038,York County,"county in New Brunswick, Canada",46.000000,-67.000000,1,true
+Q5329867,Eastcotts,"former civil parish in Bedfordshire, UK",52.094900,-0.418400,1,true
+Q1017196,Wigtown,"town famous for books in Dumfries and Galloway, Scotland, ",54.867500,-4.443889,1,true
+Q141595,Nicolet,"town in Centre-du-Québec, Quebec, Canada",46.216700,-72.616700,1,true
+Q344431,Acton,"town in Massachusetts, United States",42.485090,-71.432840,1,true
+Q5348255,Egremont,"neighborhood of Wallasey, Merseyside, England",53.423600,-3.037500,1,true
+Q5524307,Garston,"village in Hertfordshire, England, UK",51.688900,-0.384500,1,true
+Q127506,Taunton,City in Bristol County MA — named by the Somerset emigrants. 11 events.,41.900000,-71.090278,1,true
+Q68816424,Row,Scottish parish,56.067028,-4.771007,1,true
+Q16898567,Point Grey,"peninsula in British Columbia, Canada",49.270800,-123.262000,1,true
+Q946890,Acton Trussell and Bednall,civil parish in England,52.758000,-2.081000,1,true
+Q1260116,Droitwich Spa,"town in Worcestershire, England, UK",52.267000,-2.153000,1,true
+Q1901521,Gray Township,"township in Pipestone County, Minnesota",43.976667,-96.257500,1,true
+Q2265077,Ketley,"settlement and civil parish in Shropshire, England, UK",52.694800,-2.480839,1,true
+Q680780,Capitale-Nationale,"administrative region in Québec, Canada",47.333300,-71.500000,1,true
+Q1788927,Whithorn,"town in Dumfries and Galloway, Scotland, UK",54.735000,-4.416000,1,true
+Q7984951,West Derby,"district of Liverpool, England",53.433800,-2.907000,1,true
+Q22890,Ireland (island),Bare 'Ireland' in 1700s-1800s records predates partition; grounding to the moder,53.351000,-7.921000,1,true
+Q1670967,Kings County,"county in New Brunswick, Canada",45.660417,-65.789833,1,true
+Q2132,Victoria,"capital city of the province of British Columbia, Canada",48.422151,-123.365700,1,true
+Q2037687,Dedham,"village and civil parish in Essex, England, UK",51.958881,0.993411,1,true
+Q1519328,Harrowden,"hamlet in Bedfordshire, England, UK",52.112700,-0.438800,1,true
+Q666845,Denaby,"village in South Yorkshire, England, UK",53.484000,-1.272000,1,true
+Q146659,Clapham,"district within London Borough of Lambeth, London, England and some areas in the London Borough of Wandsworth",51.463231,-0.133939,1,true
+Q1011838,Dailly,"village in South Ayrshire, Scotland, UK",55.270000,-4.720000,1,true
+Q54132,Haverhill,"city in Essex County, Massachusetts, United States",42.783333,-71.083333,1,true
+Q2158183,Herne,"village in Kent, England, UK",51.349200,1.133100,1,true
+Q7009932,New Lots,"neighborhood in Brooklyn, New York",40.661944,-73.893055,1,true
+Q3477842,Seigneurie de Lotbinière,Era-correct: births/deaths 1698-1765 predate every modern Lotbinière entity. The,46.533333,-71.850000,1,true
+Q184775,Ipswich,"County town of Suffolk. Verified: P31 county town+civil parish, P131 East Suffol",52.059445,1.155555,1,true
+Q2429216,Carleton County,"county in New Brunswick, Canada",46.350000,-67.316667,1,true
+Q659945,Cardington,"village and civil parish in the Borough of Bedford in Bedfordshire, England, UK",52.116100,-0.413900,1,true
+Q1166,Michigan,state of the United States of America,44.340000,-85.580000,1,true
+Q5182936,Crawfordjohn,"village in South Lanarkshire, Scotland, UK",55.483300,-3.766670,1,true
+Q4093,Glasgow,"city in Scotland, United Kingdom",55.861111,-4.250000,1,true
+Q65643665,Barony,former parish in the city of Glasgow,55.858276,-4.241562,1,true
+Q7495680,Shettleston,"area of Glasgow, Scotland, UK",55.850000,-4.170710,1,true
+Q3063689,Walton,"district of Liverpool, in Merseyside, England, UK",53.443000,-2.955000,1,true
+Q124004,Mile End,district of the London Borough of Tower Hamlets,51.524800,-0.031400,1,true
+Q985233,Edgartown,"town in Dukes County, Massachusetts, United States",41.388889,-70.513889,1,true
+Q2429627,Town of Duxbury,"town in Plymouth County, Massachusetts, USA",42.041667,-70.672778,1,true
+Q2302325,Swansea,"town in Bristol County in southeastern Massachusetts, United States",41.748056,-71.190278,1,true
+Q1523514,Falmouth,"town in Massachusetts, United States",41.551389,-70.615278,1,true
+Q1639689,Lydd,"town in Kent, England, UK",50.952331,0.907289,1,true
+Q68826288,New Monkland,Scottish parish,55.899819,-3.948157,1,true
+Q1249896,Cramond,"village in City of Edinburgh, Scotland, UK",55.966700,-3.300000,1,true
+Q137784234,Oxton,"bar in Wirral, Merseyside, England, UK",53.382065,-3.042324,1,true
+Q25080132,Baronnie de Portneuf,Era-correct: Piche/Sylvestre events 1674-1712. Q25080132 is the baronnie (coords,46.733333,-71.883333,1,true
+Q1955332,Bolton,"town in Chittenden County, Vermont, USA",44.398958,-72.877270,1,true
+Q926146,Sandwich,"town in Barnstable County, Massachusetts, United States of America",41.758889,-70.494445,1,true
+Q49191,Portsmouth,"city in Rockingham County, New Hampshire, United States",43.075720,-70.760750,1,true
+Q590205,Prince George,"city in British Columbia, Canada",53.916944,-122.749444,1,true
+Q236837,Richmond,"city in British Columbia, Canada",49.166667,-123.133333,1,true
+Q3567427,West Hythe,"hamlet in Kent, United Kingdom",51.068000,1.032000,1,true
+Q2569308,Dawley,"small town in the borough of Telford and Wrekin and ceremonial county of Shropshire, England",52.663800,-2.467700,1,true
+Q1810466,Leadhills,"village in South Lanarkshire, Scotland, UK",55.416200,-3.762900,1,true
+Q494723,Fullerton,"city in Orange County, California, United States",33.880000,-117.928611,1,true
+Q828712,Hermosa Beach,"city in Los Angeles County, California, United States",33.866389,-118.399722,1,true
+Q484678,Berkeley,"city in Alameda County, California, United States",37.870278,-122.268056,1,true
+Q49201,Portland,"seat of Cumberland County, and largest city in State of Maine, United States",43.660000,-70.255000,1,true
+Q984084,Sussex,"town in New Brunswick, Canada",45.716700,-65.516700,1,true
+Q30621975,Gray,human settlement in United States of America,36.942500,-84.008333,1,true
+Q2070986,Wavertree,"district of Liverpool, England, UK",53.398000,-2.933700,1,true
+Q126436108,St Leonard,"former civil parish in Devon, England",50.719000,-3.520000,1,true
+Q2891383,Batiscan,"municipality in Mauricie, Quebec, Canada",46.500000,-72.250000,1,true
+Q83450799,Monta Loma,"neighborhood in Mountain View, California, United States",37.409639,-122.099167,1,true
+Q203000,Perth,"city in Perth and Kinross, Scotland, United Kingdom",56.395833,-3.433333,1,true
+Q3448716,Harpswell,town in Maine,43.785833,-69.957500,1,true
+Q37066,Bismarck,capital city of the U.S. state of North Dakota and seat of Burleigh County,46.808333,-100.783750,1,true
+Q6126900,Sharon,"census-designated place in Connecticut, United States",41.893600,-73.473600,1,true
+Q2152884,Umatilla,"city in Lake County, Florida, United States of America",28.933055,-81.664444,1,true
+Q3783358,Hardwick,"town in Massachusetts, United States of America",42.350000,-72.200000,1,true
+Q2305766,Kingston,"coastal town in Plymouth County, Massachusetts, United States",41.992500,-70.726500,1,true
+Q2426601,Warren,"town in Worcester County, Massachusetts, United States",42.212500,-72.191667,1,true
+Q2002947,Salisbury,"town in Essex County, Massachusetts, United States",42.841667,-70.861111,1,true
+Q785669,Eastport,"city in Washington County, Maine, United States",44.913611,-67.003889,1,true
+Q1028023,Westerly,"town in Washington County, Rhode Island, United States",41.377500,-71.827222,1,true
+Q2151254,Richmond,"town in Rhode Island, United States of America",41.500000,-71.666667,1,true
+Q127856,Beverly Hills,"city in Los Angeles County, California, United States",34.073056,-118.399445,1,true
+Q1897746,Burke Township,"township in Pipestone County, Minnesota",43.984722,-96.134167,1,true
+Q49156,Gloucester,"city on Cape Ann in Essex County, Massachusetts, United States",42.616667,-70.666667,1,true
+Q54149,Malden,"city in Middlesex County, Massachusetts, United States",42.425000,-71.066667,1,true
+Q2418332,Boxford,"town in Essex County, Massachusetts, United States of America",42.661111,-70.997222,1,true
+Q54082,Bristol County,"county in Massachusetts, United States",41.750000,-71.090000,1,true
+Q286048,New Glasgow,"town in Nova Scotia, Canada",45.589444,-62.644722,1,true
+Q602059,Rexton,"former village in New Brunswick, Canada",46.642778,-64.871389,1,true
+Q6753874,Maple Grove,"human settlement in Nova Scotia, Canada",45.259900,-63.541100,1,true
+Q163,Yorkshire,historic county of England,53.958333,-1.083333,1,true
+Q23100,Merseyside,metropolitan county in North West England,53.416667,-3.000000,1,true
+Q5621647,Guston,"village in Kent, England, UK",51.154000,1.320000,1,true
+Q20948963,Old Basing and Lychpit,"civil parish in Basingstoke and Deane, Hampshire, England",51.273000,-1.046000,1,true
+Q2484521,Berwick,"village and civil parish in East Sussex, England, UK",50.830000,0.150000,1,true
+Q954764,Thames Ditton,"village in the Elmbridge borough of Surrey, United Kingdom",51.394800,-0.341250,1,true
+Q637482,Esher,"town in Surrey, England, UK",51.369100,-0.365000,1,true
+Q7056086,North Meols,"civil parish in the West Lancashire district of Lancashire, England",53.682000,-2.925000,1,true
+Q676689,Gravesend,"town in Kent, England",51.441667,0.368611,1,true
+Q7241760,Prestbury,"village and civil parish in Gloucestershire, UK",51.913900,-2.041670,1,true
+Q7567091,South Duxbury,"census-designated place in Plymouth County, Massachusetts",42.020300,-70.695300,1,true
+Q54140,Salem,"city in Massachusetts, United States",42.516845,-70.898503,1,true
+Q990616,Harwich,"town in Essex, England",51.944444,1.288333,1,true
+Q1912998,Rose Dell Township,"township in Rock County, Minnesota",43.808611,-96.382500,1,true
+Q6661943,Llay,"village and community in Wrexham County Borough, Wales, UK",53.098000,-2.995000,1,true
+Q2634,Naples,"capital city of Campania, Italy",40.835833,14.248611,1,true
+Q18970,Ambon,"city in Maluku Province, Indonesia",-3.696667,128.178333,1,true
+Q23306,Greater London,administrative area and ceremonial county in England,51.520000,-0.100000,1,true
+Q530296,Lanarkshire,"historic county of Scotland, UK",55.583333,-3.833333,1,true
+Q1012054,North Berwick,"town in East Lothian, Scotland, UK",56.058000,-2.717000,1,true
+Q179224,Dover,"town and major ferry port in Kent, South East England",51.127500,1.312222,1,true
+Q244025,Burnaby,"city in British Columbia, Canada",49.250000,-122.949167,1,true
+Q1011743,Tarbolton,"village in South Ayrshire, Scotland, UK",55.513200,-4.486600,1,true
+Q3997899,Dalmellington,"town in East Ayrshire, Scotland, UK",55.323889,-4.396944,1,true
+Q1011252,Ochiltree,"village in East Ayrshire, Scotland, UK",55.461700,-4.361510,1,true
+Q550606,Wigtownshire,"county of Scotland, registration county in Galloway",54.833333,-4.750000,1,true
+Q23115,Northamptonshire,"ceremonial county in England, UK",52.300000,-0.800000,1,true
+Q209096,Burnley,"market town in Lancashire, England, UK",53.788889,-2.248055,1,true
+Q2224012,Tendring,"village in the Tendring district of Essex, England, UK",51.874081,1.112511,1,true
+Q1900484,Cottingham,"village and civil parish in Northamptonshire, United Kingd",52.505900,-0.756500,1,true
+Q655874,Newbury,"town and civil parish in Berkshire, England",51.400900,-1.323500,1,true
+Q7084395,Old Luce,"Scottish parish in Dumfries and Galloway, Scotland, UK",54.878684,-4.778024,1,true
+Q135826723,Walham Green,"pub in Walham Green, London, England, UK",51.480321,-0.195278,1,true
+Q7800869,Tidewater,"unincorporated community in Richmond County, Virginia, Uni",37.855000,-76.698600,1,true
+Q640981,Maryport,"town and civil parish in Cumbria, England, UK",54.712800,-3.492600,1,true
+Q54174,Woburn,"City in Middlesex County, MA (inception 1640). Verified: P131 Middlesex County Q",42.479167,-71.152778,1,true
+Q202628,Oldham,Town in Greater Manchester. Verified: P7959 historic county Lancashire Q67311452,53.544722,-2.118333,1,true
+Q35775,Boise,capital city of the U.S. state of Idaho and seat of Ada County,43.613611,-116.237778,1,true
+Q1022943,Potsdam,"town in St. Lawrence County, New York, United States",44.669722,-74.981111,1,true
+Q2416483,Sunderland,"town in Franklin County, Massachusetts, United States",42.466667,-72.579167,1,true
+Q116723911,Underhill,"power station with capacity >1MW in Dutchess County, New York",41.716281,-73.884260,1,true
+Q1909760,Mound Township,"township in Rock County, Minnesota",43.715000,-96.240833,1,true
+Q375215,Seabrook,"town in New Hampshire, United States",42.893611,-70.873333,1,true
+Q2429659,East Bridgewater,"human settlement in Plymouth County, Massachusetts, United States of America",42.033333,-70.959722,1,true
+Q2076311,Scarborough,"town in Cumberland County, Maine, United States",43.578056,-70.321667,1,true
+Q3450596,Buckfield,"town in Oxford County, Maine, United States",44.289510,-70.365340,1,true
+Q2305817,Hingham,"town in Massachusetts, United States",42.241667,-70.890278,1,true
+Q2170053,Somerville,"town in Ohio, United States",39.561900,-84.638100,1,true
+Q973112,Kittery,"town in York County, Maine, United States",43.088055,-70.736111,1,true
+Q1742162,Kingston,"census-designated place in town of South Kingstown, Rhode Island, United States",41.483333,-71.533333,1,true
+Q54172,Watertown,"city in Middlesex County, Massachusetts, United States",42.370833,-71.183333,1,true
+Q990504,Exeter,"town in Rockingham County, New Hampshire, United States",42.981389,-70.947778,1,true
+Q3460753,Hannibal,"village in Oswego County, New York, United States",43.320800,-76.576100,1,true
+Q54438,Rockingham County,"county in New Hampshire, United States",42.962872,-71.077621,1,true
+Q109681,Nevada County,"county in California, United States",39.300000,-120.770000,1,true
+Q156613,Young County,"county in Texas, United States",33.180000,-98.700000,1,true
+Q3451632,East Machias,"town in Washington County, Maine, United States of America",44.739240,-67.389990,1,true
+Q3679877,Unity,"town in Maine, United States",44.611111,-69.334722,1,true
+Q3448405,New Vineyard,"human settlement in Franklin County, Maine, United States of America",44.804167,-70.121389,1,true
+Q2427167,Dunstable,"town in Middlesex County, Massachusetts, United States of America",42.675000,-71.483333,1,true
+Q7051012,Norfolk County,"former county in Virginia, United States (1691-1963)",36.770600,-76.464400,1,true
+Q486191,Pipestone County,"county in Minnesota, United States",44.020000,-96.250000,1,true
+Q1703681,Willamette Valley,"valley in Oregon, United States",44.900000,-123.100000,1,true
+Q748474,Corvallis,"city in and county seat of Benton County, Oregon, United States",44.570781,-123.275997,1,true
+Q753836,Suffield,"town in Connecticut, USA",41.983333,-72.691111,1,true
+Q1023553,Sterling,"town in Worcester County, Massachusetts, United States",42.437500,-71.761111,1,true
+Q3447949,Orland,"human settlement in Hancock County, Maine, United States of America",44.570278,-68.735833,1,true
+Q403428,Billerica,"town in Middlesex County, Massachusetts, United States",42.558333,-71.269444,1,true
+Q2318398,Chelmsford,"town in Middlesex County, Massachusetts, United States",42.599722,-71.367778,1,true
+Q2416989,Washington,town in New Hampshire,43.176389,-72.097500,1,true
+Q2446241,Wells,"town in York County, Maine, United States",43.320278,-70.611667,1,true
+Q122588908,Linebrook,"hamlet in Essex County, Massachusetts, United States",42.680093,-70.928664,1,true
+Q54238,Middlesex County,"county in Connecticut, United States",41.440000,-72.520000,1,true
+Q2417466,Hollis,"town in Hillsborough County, New Hampshire, United States",42.743056,-71.591667,1,true
+Q971430,Harwich,"town in Barnstable County, Massachusetts, United States",41.686100,-70.076400,1,true
+Q2572248,Willington,"town in Tolland County, Connecticut, United States of America",41.885278,-72.261389,1,true
+Q2302305,Chilmark,"town in Dukes County, Massachusetts, United States",41.343056,-70.745278,1,true
+Q54264,Newport,"city in and county seat of Newport County, Rhode Island, United States",41.491667,-71.311944,1,true
+Q2086280,Bridgewater,"town in Plymouth County, Massachusetts, United States",41.990278,-70.975556,1,true
+Q2536885,Wrentham,"town in Norfolk County, Massachusetts, United States",42.066667,-71.328611,1,true
+Q755250,East Windsor,"town in Hartford County, Connecticut, United States",41.916667,-72.557778,1,true
+Q2230598,Hatfield,"city in Pipestone County, Minnesota, United States",43.957500,-96.195278,1,true
+Q49241,Lexington,"city in and county seat of Fayette County, Kentucky, United States",38.049722,-84.458611,1,true
+Q340608,Chesterfield County,"county in Virginia, United States",37.380000,-77.590000,1,true
+Q5582373,Goochland,"census-designated place in and county seat of Goochland County, Virginia, United States",37.684400,-77.885300,1,true
+Q1009209,Dennis,"town in Barnstable County, Massachusetts, United States",41.735278,-70.194444,1,true
+Q109690,Merced County,"county in California, United States",37.190000,-120.710000,1,true
+Q376096,Barton County,"county in Kansas, United States",38.466700,-98.766700,1,true
+Q128114,Yonkers,"city in Westchester County, New York, United States",40.941389,-73.864444,1,true
+Q2837802,Hartwick,"town in Otsego County, New York, United States",42.659722,-75.048889,1,true
+Q10740771,Boone Township,"township in Sheridan County, North Dakota",47.544700,-100.086000,1,true
+Q498034,St. Louis County,"county in Missouri, United States",38.640000,-90.440000,1,true
+Q2122037,Qualicum First Nation,"First Nation reserve in British Columbia, Canada",49.399630,-124.619500,1,true
+Q2145,Quebec City,"capital city of the province of Quebec, Canada",46.816111,-71.224167,1,true
+Q619937,Swift Current,"city in Saskatchewan, Canada",50.288056,-107.793889,1,true
+Q5609343,Grimshaw,"town in Alberta, Canada",56.190800,-117.612000,1,true
+Q3365892,Saint George Parish,"parish in New Brunswick, Canada",45.222000,-66.852800,1,true
+Q3365759,Hampton Parish,"parish in New Brunswick, Canada",45.473400,-65.823500,1,true
+Q14875685,Hopewell,"human settlement in Nova Scotia, Canada",45.482700,-62.698500,1,true
+Q63243328,Kingsey,"township in Quebec, Canada",45.833300,-72.166700,1,true
+Q5507844,Fulford Harbour,"human settlement in British Columbia, Canada",48.766700,-123.450000,1,true
+Q985671,Vernon,"city in British Columbia, Canada",50.267000,-119.272000,1,true
+Q2415848,Tillsonburg,"town in Oxford County, Ontario, Canada",42.868056,-80.730833,1,true
+Q1265347,Duncan,"city in British Columbia, Canada",48.778611,-123.708056,1,true
+Q470594,Amherst,"shire town of Cumberland County, Nova Scotia, Canada",45.833333,-64.213056,1,true
+Q1007418,Cobourg,"town in Ontario, Canada",43.966667,-78.166667,1,true
+Q3482626,Shubenacadie,"human settlement in Nova Scotia, Canada",45.086521,-63.408315,1,true
+Q7911964,Valley,"human settlement in Colchester County, Nova Scotia, Canada",45.393100,-63.204200,1,true
+Q1904228,Melfort,"city in Saskatchewan, Canada",52.856389,-104.610000,1,true
+Q2096,Edmonton,"capital city of the province of Alberta, Canada",53.533333,-113.500000,1,true
+Q3365793,Campobello Parish,"parish in New Brunswick, Canada",44.898200,-66.934900,1,true
+Q1973829,Windsor,"human settlement in Nova Scotia, Canada",44.980278,-64.129167,1,true
+Q5598798,Great Boughton,"civil parish in Cheshire, UK",53.183300,-2.866670,1,true
+Q2525972,Aller,"village and parish in Somerset, England",51.059444,-2.857222,1,true
+Q2437595,Borden,"village and civil parish in Kent, England, UK",51.334319,0.700395,1,true
+Q663588,Biddenden,"village and civil parish in Kent, England, UK",51.113900,0.644100,1,true
+Q2602144,Old Romney,"village in Kent, England, UK",50.990000,0.895000,1,true
+Q2243052,Ivychurch,"village in Kent, England, UK",51.012800,0.889000,1,true
+Q1506093,Romney Marsh,"wetland area in Kent and East Sussex, England",51.023000,0.915000,1,true
+Q2585652,Frampton,"village and civil parish in Borough of Boston, Lincolnshire, England",52.934200,-0.032100,1,true
+Q12061434,Madron,"civil parish and village in west Cornwall, England",50.133000,-5.565000,1,true
+Q20128096,South Kirkby,"town in West Yorkshire, United Kingdom",53.595000,-1.306000,1,true
+Q2552430,Madeley,"town and civil parish in Shropshire, England, now part of the new town of Telford",52.637400,-2.448800,1,true
+Q1519568,Wootton,"village and civil parish in Bedfordshire, UK",52.098700,-0.531900,1,true
+Q2614059,Great Burstead,"suburb of Billericay, Essex, United Kingdom",51.604000,0.445000,1,true
+Q2834810,Bradford,"metropolitan borough with city status in West Yorkshire, England",53.792000,-1.754000,1,true
+Q209176,Ely,"city and civil parish in Cambridgeshire, England",52.398056,0.262222,1,true
+Q1520180,Henlow,"village and civil parish in Bedfordshire, UK",52.032450,-0.287139,1,true
+Q2568918,Hingham,"market town and civil parish in the South Norfolk district of Norfolk, England, UK",52.579100,0.982839,1,true
+Q2644943,Ardleigh,"village and civil parish in Essex, United Kingdom",51.926900,0.983100,1,true
+Q3090863,Headington,"suburb of Oxford, Oxfordshire, England, UK",51.765000,-1.212000,1,true
+Q1277828,East Dorset,"former non-metropolitan district in Dorset, England",50.816622,-1.981489,1,true
+Q2199636,Heacham,"village and civil parish in Norfolk, England, UK",52.906944,0.490000,1,true
+Q2117331,Rayleigh,"town in Essex, United Kingdom",51.586400,0.604900,1,true
+Q54134,Newburyport,"city in Essex County, Massachusetts, United States",42.812500,-70.877222,1,true
+Q967166,Hythe,"town in Kent, England",51.071600,1.084000,1,true
+Q1845392,Strathnaver,"valley of the River Naver, in Highland, Scotland, UK",58.528889,-4.239444,1,true
+Q68816313,Old Kilpatrick,Scottish parish,55.938922,-4.447701,1,true
+Q4667858,Abington,"village in South Lanarkshire, Scotland, UK",55.493600,-3.687230,1,true
+Q1018505,Cambuslang,"town in South Lanarkshire, Scotland, UK",55.810000,-4.160000,1,true
+Q7621158,Straiton,"village in South Ayrshire, Scotland, UK",55.311400,-4.551500,1,true
+Q1001935,Stranraer,"town in Wigtownshire, Dumfries and Galloway, Scotland, UK",54.901389,-5.035000,1,true
+Q6029303,Hillsdale Township,"township in Eddy County, North Dakota",47.797200,-98.856900,1,true
+Q2159501,Woodstock,"city in Pipestone County, Minnesota, United States",44.009167,-96.100556,1,true
+Q1986956,St. Clair,"city in Minnesota, United States",44.081111,-93.857778,1,true
+Q506398,Claremont,"city on the eastern edge of Los Angeles County, California, United States",34.110000,-117.719722,1,true
+Q648732,St Davids,"city in Pembrokeshire, Wales",51.882222,-5.268611,1,true
+Q1985810,Hope,"village and community in Flintshire, Wales",53.118820,-3.041380,1,true
+Q494192,Bucks County,"county in Pennsylvania, United States",40.340000,-75.110000,1,true
+Q980157,Hopkinton,"town in Merrimack County, New Hampshire, United States",43.191389,-71.675278,1,true
+Q1948,Manitoba,province of Canada,55.000000,-97.000000,1,true
+Q1563,Havana,capital and largest city of Cuba,23.136667,-82.358889,1,true
+Q318759,Vimy,"commune in Pas-de-Calais, France",50.372500,2.810556,1,true
+Q1247815,Petersfield,"town in Hampshire, England",51.003769,-0.934530,1,true
+Q575394,Winchester,"county seat of Scott County, Illinois, USA",39.629778,-90.455964,1,true
+Q2624434,Seaside,"city in Oregon, USA",45.992778,-123.922222,1,true
+Q115289,Delaware County,"county in New York, United States",42.200000,-74.960000,1,true
+Q266226,Springfield Township,"township in Hamilton County, Ohio, United States",39.244167,-84.526111,1,true
+Q2979739,Cloverdale,"district of Surrey in British Columbia, Canada",49.108333,-122.725000,1,true
+Q23157,Somerset,ceremonial county of England (use Q21694741 for administrative non-metropolitan county),51.300000,-3.000000,1,true
+Q1024742,Souchez,"commune in Pas-de-Calais, France",50.390833,2.742778,1,true
+Q20828924,St Quivox,"hamlet in South Ayrshire, Scotland, UK",55.483333,-4.573611,1,true
+Q3278338,Maine,tributary of the Seugne in France,45.493889,-0.516111,1,true
+Q1062361,La Rochelle-Normande,"The record itself says Manche, Basse-Normandie — this is La Rochelle-Normande (f",48.765000,-1.434445,1,true
+Q206221,Languedoc,historical province of France,43.666667,3.166667,1,true
+Q2560184,Southam,"town in Warwickshire, United Kingdom",52.252000,-1.390000,1,true
+Q43631,Leiden,'Lyden' is a misspelling of Leiden. Thomas Simmons b.1602 there — the Pilgrim congregation,52.160000,4.490000,1,true
+Q18389,New England,region of the northeasternmost United States,44.205556,-70.306425,1,true
+Q5468,Durban,"city in KwaZulu-Natal, South Africa",-29.858333,31.025000,1,true
+Q5430214,Fairfield,"district of Liverpool, Merseyside, England",53.404000,-2.935000,1,true
+Q2233365,Waterville,"city in Allamakee County, Iowa, United States",43.208056,-91.295000,1,true
+Q1428,Georgia,state of the United States of America,33.000000,-83.500000,1,true
+Q1215860,Marshfield,"village and civil parish in Gloucestershire, UK",51.462000,-2.317000,1,true
+Q5083,Seattle,"city in and county seat of King County, State of Washington, United States",47.605000,-122.330000,1,true
+Q8660,Karachi,"provincial capital of Sindh, Pakistan",24.860000,67.010000,1,true
+Q12439,Detroit,"city in and county seat of Wayne County, and largest city in State of Michigan, United States",42.331667,-83.047500,1,true
+Q1490,Tokyo,"Birthplace of Sato Fukuda (b.1858), who married Captain Robert Neill Walker. Verified: P31",35.689444,139.691667,1,true
+Q1770,Tallinn,capital and most populous city of Estonia,59.437222,24.745000,1,true
+Q991329,West Vancouver,"district municipality of British Columbia, Canada",49.366700,-123.167000,1,true
+Q385060,Camberwell,"area of south London, England, in the London Borough of Southwark and the London Borough of Lambeth",51.473600,-0.091200,1,true
+Q180652,Metropolitan Borough of St Marylebone,metropolitan borough of England,51.521300,-0.160100,1,true
+Q755748,Stonington,"town in New London County, Connecticut, United States",41.335930,-71.905900,1,true
+Q83475,Greenford,"suburb in the London Borough of Ealing in west London, England",51.529900,-0.362800,1,true
+Q1107717,Colchester,"town in New London County, Connecticut, United States",41.575650,-72.332030,1,true
+Q754630,Lyme,"town in New London County, Connecticut, United States",41.400000,-72.350000,1,true
+Q215354,Notting Hill,"area of London, England",51.509600,-0.204300,1,true
+Q108259039,Soper Lane,Historic street in the City of London,51.513300,-0.091967,1,true
+Q34779,Dumbarton,"PROVISIONAL — flagged for human review. The record says 'Dunbarton, Ayr' but the",55.948611,-4.547222,1,true
+Q496900,Philadelphia County,"county in Pennsylvania, United States",40.010000,-75.130000,1,true
+Q2192879,Raunds,PROVISIONAL. Was grounded to Q15637588 — a FAMILY NAME. 'Rounds' is a misspellin,52.340000,-0.550000,1,true
+Q652539,Argyll,Was grounded to Q17582128 — another Watsonian vice-county (botany grid). Q652539,56.250000,-5.250000,1,true
+Q23635,Bermuda,British overseas territory in the North Atlantic Ocean,32.320000,-64.740000,1,true
+Q485186,Key West,"county seat of Monroe County, Florida, United States",24.559722,-81.783611,1,true
+Q170263,Chester,"city in Cheshire, England",53.200000,-2.883333,1,true
+Q100166,Orkney Islands,"archipelago, county and council area in northern Scotland",59.000000,-3.000000,1,true
+Q1002124,Lanark,"town in South Lanarkshire, Scotland, UK",55.674900,-3.777020,1,true
+Q541348,Southsea,"town in Hampshire, England",50.785000,-1.070000,1,true
+Q62,San Francisco,"consolidated city and county in California, United States",37.775000,-122.419445,1,true
+Q3708729,Otsego,"town in Otsego County, New York, United States",42.734722,-74.958889,1,true
+Q991015,Okmulgee,"city in Oklahoma, United States",35.623472,-95.960333,1,true
+Q2174493,Hartley Wintney,"village and civil parish in Hampshire, England, UK",51.304300,-0.905400,1,true
+Q12070430,Symington,"village in South Ayrshire, Scotland, UK",55.549600,-4.562540,1,true
+Q2282019,Essex,"town in Essex County, Massachusetts, United States of America",42.631945,-70.783333,1,true
+Q49145,New Haven,"city in Connecticut, United States",41.308333,-72.925000,1,true
+Q2963862,Chipman,"human settlement in New Brunswick, Canada",46.177778,-65.877500,1,true
+Q5273898,Southwark,"district of Central London, England",51.498800,-0.090100,1,true
+Q270887,Lethbridge,"city in Alberta, Canada",49.694167,-112.832778,1,true
+Q16247922,St Giles,district in the London Borough of Camden,51.514300,-0.127000,1,true
+Q3997296,Galston,"town in East Ayrshire, Scotland, UK",55.583333,-4.383333,1,true
+Q4738319,Alviso,"neighborhood of San Jose, California, United States",37.425000,-121.966667,1,true
+Q3356676,Lawford,"village in Essex, England, UK",51.940000,1.045000,1,true
+Q8678,Rio de Janeiro,"city of Rio de Janeiro state, Brazil",-22.911111,-43.205555,1,true
+Q3365836,Kingston,"human settlement in Kingston Parish, New Brunswick, Canada",45.502500,-65.975300,1,true
+Q674940,North Devon,"non-metropolitan district in Devon, England, UK",51.081000,-4.058000,1,true
+Q33486,Hartford,"capital city of the U.S. state of Connecticut, located in Hartford County and the Capitol Planning Region",41.763333,-72.685000,1,true
+Q909993,Brentwood,"town in Essex, England, UK",51.620278,0.305000,1,true
+Q457334,Moncton,"city in New Brunswick, Canada",46.093333,-64.775000,1,true
+Q43301,Fresno,"county seat of Fresno County, California, United States",36.781667,-119.792222,1,true
+Q34713,Salzburg,"city in Austria, eponymous capital city of the federal state of Salzburg",47.800000,13.045000,1,true
+Q113068135,Lachine,"post office in Montréal, Quebec, Canada",45.434167,-73.684444,1,true
+Q2247131,Bollington,"town and civil parish in Cheshire, England",53.298000,-2.093000,1,true
+Q216638,Wakefield,"city in West Yorkshire, England",53.682500,-1.497500,1,true
+Q123709,Dundee,"city in Scotland, UK",56.460556,-2.970000,1,true
+Q5680222,Hastings,"human settlement in Northumberland County, Ontario, Canada",44.300000,-77.950000,1,true
+Q3365806,Dorchester Parish,"parish in New Brunswick, Canada",46.023700,-64.603700,1,true
+Q123360,Poplar,district of the London Borough of Tower Hamlets,51.506600,-0.017800,1,true
+Q184163,Colchester,"city in Essex, England, UK",51.888611,0.903611,1,true
+Q3335742,Nanoose Bay,"electoral area in British Columbia, Canada",49.250000,-124.183000,1,true
+Q112459182,Lakeville Corner,"human settlement in New Brunswick, Canada",45.908056,-66.253889,1,true
+Q122558658,South Hanson,"hamlet in Plymouth County, Massachusetts, United States",42.043157,-70.880042,1,true
+Q7586923,St Andrews,"human settlement in Nova Scotia, Canada",45.554900,-61.888400,1,true
+Q2839702,Stockholm,"town in New York, USA",44.759722,-74.853056,1,true
+Q1970183,Western,"village in Saline County, Nebraska, United States",40.391944,-97.198333,1,true
+Q16886623,Winsor,human settlement in Canada,49.147000,-53.551000,1,true
+Q7440403,Seaforth,"district in the Metropolitan Borough of Sefton, Merseyside",53.467800,-3.011100,1,true
+Q939025,Burlington,"city in and county seat of Kit Carson, Colorado, United St",39.304200,-102.269000,1,true
+Q3708396,Granville,"town in Washington County, New York, USA",43.422222,-73.305555,1,true
+Q20713711,Kirkmahoe,"Scottish parish in Dumfries and Galloway, Scotland, UK",55.153911,-3.632670,1,true
+Q12061902,Mitcham,"tramlink tram stop in London, England",51.397500,-0.171125,1,true
+Q2256,Birmingham,"city in the West Midlands, England",52.480000,-1.902500,1,true
+Q2571140,Bloxwich,"town in the Metropolitan Borough of Walsall, West Midlands",52.615800,-2.016200,1,true
+Q8033093,Woodmancott,"village and former civil parish in Hampshire, England, UK",51.178900,-1.195000,1,true
+Q474605,Rochdale,"town in Greater Manchester, England",53.613600,-2.161000,1,true
+Q4868365,Baston,"village in Lincolnshire, England",52.720770,-0.325970,1,true
+Q63939,Baden,"municipality in the canton Aargau, Switzerland",47.472910,8.307990,1,true
+Q28321471,Saint-Maurice,"human settlement in Saint-Étienne-des-Grès, Quebec, Canada",46.416667,-72.750000,1,true
+Q139208,Lévis,"city in Chaudière-Appalaches, Quebec, Canada",46.800000,-71.183300,1,true
+Q746718,Birkenhead,"town in Merseyside, England",53.383333,-3.016667,1,true
+Q5731363,Hensingham,"village in Cumbria, England, UK",54.533300,-3.566670,1,true
+Q868647,Southport,"town in the Metropolitan Borough of Sefton, England",53.646944,-3.008056,1,true
+Q122598612,Havenhill,"neighborhood in Durham County, North Carolina, United Stat",36.079587,-78.953898,1,true
+Q1615879,Blackrod,"town and civil parish in Greater Manchester, United Kingdo",53.589800,-2.580900,1,true
+Q20138,Roxbury,"dissolved municipality and current neighborhood of Boston,",42.325000,-71.095278,1,true
+Q4683707,Admiral Rock,"human settlement in Nova Scotia, Canada",45.165800,-63.398600,1,true
+Q2660843,Bedminster,"suburb of Bristol, England",51.439700,-2.603700,1,true
+Q7983543,Werneth,"suburb in Oldham, Greater Manchester, England, UK",53.535500,-2.132030,1,true
+Q1693101,Shelburne,"town in Shelburne County, Nova Scotia, Canada",43.763333,-65.323611,1,true
+Q511964,Petersburg,"independent city in Virginia, United States",37.212950,-77.400417,1,true
+Q122548335,Indian City,"hamlet in Caddo County, Oklahoma, United States",35.037285,-98.225884,1,true
+Q115174521,Rothsay,"human settlement in Ontario, Canada",43.811944,-80.704722,1,true
+Q179553,Saanich,"district municipality in British Columbia, Canada",48.484000,-123.381000,1,true
+Q2304556,Winchester,"town in Cheshire County, New Hampshire, United States",42.773333,-72.383056,1,true
+Q203645,Chalon-sur-Saône,Commune in Saône-et-Loire. Marie Magdelaine Barault b.1734; St Jean-de-Maizel is,46.781111,4.853889,1,true
+Q36091,Minneapolis,"City in Hennepin County, MN; no-comma census string.",44.981945,-93.269167,1,true
+Q179351,City of Westminster,"The city entity (ancient Westminster, historic Middlesex). Mary Ann Moore b.1831",51.497500,-0.137222,1,true
+Q5028549,Campsie,"Campsie civil parish (Lennoxtown), historic Stirlingshire. Margaret Bunten b.182",55.982958,-4.203277,1,true
+Q27416,Marblehead,New England town in Essex County (inception 1629). Verified: P131 Essex County Q,42.500000,-70.858333,1,true
+Q27840,Chester County,Adam Jack b.1728 predates the 1844 split of Brandywine Township into East (Q2879,39.970000,-75.750000,1,true
+Q23156,Devon,"'Devonshire' is a listed alias of Devon, ceremonial county. County-level groundi",50.700000,-3.800000,1,true
+Q337348,Charles City County,John Bolling b.1676. Charles City County (one of the original 1634 shires) is th,37.350000,-77.060000,1,true
+Q377720,Barking,"The historic market town / area of east London, P7959 historic county Essex. Ver",51.540000,0.080000,1,true
+Q205905,Lancaster,"County town of Lancashire. Verified: P31 city+county town, P7959 Lancashire, coo",54.048889,-2.801389,1,true
+Q3365926,Sheffield,"Misspelling of Sheffield, community in Sunbury County, NB. Verified: coords, P13",45.883000,-66.300000,1,true
+Q523335,Beauly,"Colin Mackay(II) b.1772. 'Beuly' = Beauly, town in Inverness-shire which lies in",57.484700,-4.462040,1,true
+Q805451,Ballymena,"Misspelling of Ballymena, town in County Antrim, Northern Ireland. Verified: P31",54.862000,-6.268000,1,true
+Q68815718,Inverkip,Adam Jack b.1800. 'Innerkip' is the older spelling of Inverkip; the Scottish par,55.914171,-4.832140,1,true
+Q23109,Norfolk,Mary Townley b.1603. Malformed string (England duplicated); grounded county-leve,52.672500,0.950000,1,true
+Q2218451,Stone-cum-Ebony,"Stone in Oxney lies in the civil parish of Stone-cum-Ebony, Kent. Verified: P31 ",51.016700,0.765400,1,true
+Q2570944,Old,"Ann Clark b.1802. The village of Old, Northamptonshire was historically named Wo",52.354000,-0.848900,1,true
+Q14875569,Sainte-Foy,"Former city (inception 1638), now an administrative sector of Quebec City. Verif",46.769444,-71.308333,1,true
+Q4965760,Briantspuddle,"'Bryants Puddle' is the historic spelling of Briantspuddle, village in Dorset. V",50.738300,-2.261400,1,true
+Q2801921,Fenstanton,"Village, P7959 historic county Huntingdonshire Q67266168 matches the record. Ver",52.300000,-0.070000,1,true
+Q1217609,Whitchurch Canonicorum,'Whitechurch Canonicorum' is a listed alias; the only Whit(e)church in Dorset. V,50.750000,-2.850000,1,true
+Q55584051,Conjurors Neck,Mary Kennon b.1679 - Conjurer's Neck was the Kennon family seat. Cape at the App,37.286667,-77.370556,1,true
+Q7915910,Varina Farms,Jane Rolfe b.1650 - the Rolfe family plantation; matches the historical record o,37.381700,-77.335800,1,true

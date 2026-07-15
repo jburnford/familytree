@@ -1,0 +1,926 @@
+[
+ {
+  "key": "channels-1748-1755",
+  "kind": "era",
+  "qids": [],
+  "qids_raw": "",
+  "period": "1748-1755",
+  "people": "",
+  "headline": "Pre-war migration channels to the St. Lawrence",
+  "analysis": "Total founding immigration across the whole French regime ~10,000; by the early 1750s a few hundred arrivals/yr, most returning. Channels: (1) troupes de la marine recruits — <200/yr to Canada+Île Royale, the ONE nationwide-recruited channel (delivers southerners/easterners); discharged men encouraged to settle. (2) engagés via La Rochelle/Bordeaux — modest, >2/3 from west of the Rouen–Toulouse line (39% NW, 19% Centre-W, 11% SW); interior/Mediterranean France rare; women from south of the Loire essentially only from the Charente valley. (3) clergy, artisans, fils de famille, deported faux-sauniers — negligible by the 1750s. Wartime 1755-60: regular battalions incl. RÉGIMENT DE LANGUEDOC; only ~400 soldiers of the whole regime stayed after the Conquest.",
+  "status": "sourced",
+  "sources": [
+   "https://www.historymuseum.ca/virtual-museum-of-new-france/population/immigration/",
+   "https://en.wikipedia.org/wiki/Compagnies_franches_de_la_marine",
+   "https://www.tfcg.ca/soldiers-new-france",
+   "https://francogene.com/quebec/immigrants.php"
+  ]
+ },
+ {
+  "key": "arc-languedoc-lotbiniere",
+  "kind": "arc",
+  "qids": [
+   "Q206221",
+   "Q3477842"
+  ],
+  "qids_raw": "Q206221->Q3477842",
+  "period": "1755-1765",
+  "people": "Jean Baptiste Cajolet (b.1735) -> Marie Anne Cajolet (b.1765)",
+  "headline": "Cajolet: soldier of the Régiment de Languedoc, or pre-war marine?",
+  "analysis": "b.1735 'Languedoc, France' (province-level, no parish), at Lotbinière by ~1764, m. Marie Françoise Faucher (established local family), d.1779. Two live readings: (A) wartime regular of the Régiment de Languedoc (in Canada 1755-60), stayed after 1760 — the province-as-birthplace is likely his REGIMENT ('soldat du régiment de Languedoc' in parish acts, converted to a birthplace by tree-builders); (B) pre-war troupes-de-la-marine recruit (the one channel open to southerners, age ≤20). TEST: PRDH marriage act / Fichier Origine — names parish of origin or regiment+company.",
+  "status": "hypothesis — Languedoc grounding flagged PROVISIONAL in place_overrides",
+  "sources": [
+   "see channels-1748-1755"
+  ]
+ },
+ {
+  "key": "arc-chalon-laprairie",
+  "kind": "arc",
+  "qids": [
+   "Q203645"
+  ],
+  "qids_raw": "Q203645->La Prairie",
+  "period": "~1750-1770",
+  "people": "Marie Magdelaine Barault (b.1734 Chalon-sur-Saône) m. Jean-Louis Leriger dit Laplante -> François Leriger LaPlante (b.1770 La Prairie)",
+  "headline": "Barault: Burgundian family cluster at La Prairie BEFORE the war",
+  "analysis": "Husband's line Canadian-rooted: founder Clément Leriger dit Laplante, military officer b.1662 France, m. La Prairie 1700 — so SHE is the immigrant. Anchor record: Marie Catherine Leriger m. FRANÇOIS BARRAULT 13 Jan 1755, St-Constant (La Prairie) — a second Barrault-Leriger marriage, i.e. an immigrant family exchanging marriages with an established one, placing Baraults at La Prairie pre-war. Female emigration from Burgundy ≈ nil in this era, so the family-cluster reading (or a tree-graft error on the Chalon birth) are the two candidates. TEST: PRDH act of Jean-Louis Leriger × Marie Magdelaine Barault — parents + parish of the bride settle it.",
+  "status": "hypothesis with one documented anchor (1755 Barrault-Leriger marriage)",
+  "sources": [
+   "http://ancestry.net/leriger/pleriger.reg.html",
+   "https://semperaltius.com/laplante_family_line.htm",
+   "https://en.geneanet.org/genealogy/leriger-dit-laplante/leriger-dit-laplante"
+  ]
+ },
+ {
+  "key": "era-great-migration",
+  "kind": "era",
+  "qids": [],
+  "qids_raw": "",
+  "period": "1620-1640",
+  "people": "~80 New England-born ancestors (Hart, Clifford), b.1615-1700",
+  "headline": "The Great Migration: 20,000 Puritans to New England, then a hard stop",
+  "analysis": "Roughly 20,000 Puritans emigrated 1620-1640, in family groups rather than as individuals, mainly for freedom to practice their beliefs; pressure intensified after Charles I's 1625 accession and his 1629 dissolution of Parliament. Nearly half came from East Anglia; New England toponyms (Boston, Dedham, Braintree) map the origins. Migration dropped sharply when Parliament reconvened in 1640, and some colonists sailed home to fight for the Puritan side in the Civil War. Every English-born 1580-1620 ancestor in the Hart and Clifford lines who appears again in Massachusetts rode this single 20-year window.",
+  "status": "wiki-mined",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Puritan_migration_to_New_England_(1620%E2%80%931640)"
+  ]
+ },
+ {
+  "key": "place-rowley-ma",
+  "kind": "place",
+  "qids": [
+   "Q2302509",
+   "Q1900484"
+  ],
+  "qids_raw": "Q1900484->Q2302509",
+  "period": "1638-1752",
+  "people": "23 Hart ancestors b.1635-1752 at Rowley MA; 2 b. Cottingham, Yorkshire 1606-1635; arcs Yorkshire->Rowley (x2), Bradford->Rowley (x2), Newbury->Rowley (x4)",
+  "headline": "Ezekiel Rogers' Yorkshire company: the tree's densest colonial town",
+  "analysis": "Rowley was planted in spring 1638 by Rev. Ezekiel Rogers, who arrived on the John of London with about twenty families and had been pastor of Rowley, East Riding of Yorkshire for twenty years before suspension for non-conformist Puritan beliefs. Incorporated 4 Sept 1639 and named for the Yorkshire parish; the John of London also carried the first printing press in the colonies. The town became known for hemp, flax and cotton cloth, with a fulling mill by 1643 and North America's first stone arch bridge (1642). The family's Cottingham births (1606-35) sit in the East Riding beside Rogers' recruitment pool, and the tree's Yorkshire->Rowley arcs land exactly in the foundation years — this is the single deepest place in the ancestry: 23 people across five generations.",
+  "status": "wiki-mined",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rowley,_Massachusetts"
+  ]
+ },
+ {
+  "key": "arc-ipswich-ipswich",
+  "kind": "arc",
+  "qids": [
+   "Q184775",
+   "Q376786"
+  ],
+  "qids_raw": "Q184775->Q376786",
+  "period": "1633-1767",
+  "people": "3 Hart b. Ipswich, Suffolk 1558-1578; 8 Hart b. Ipswich MA 1648-1767",
+  "headline": "Ipswich to Ipswich: a name carried across the Atlantic",
+  "analysis": "Agawam was settled in 1633 by John Winthrop the Younger and twelve men, and incorporated 5 Aug 1634 as Ipswich, named after Ipswich in Suffolk 'in acknowledgment of the great honor and kindness done to our people which took shipping there.' In 1687 residents led by Rev. John Wise refused a tax imposed by Governor Andros — taxation without representation — and were jailed; the town styles itself the 'Birthplace of American Independence.' The family holds births in both Ipswiches: the Suffolk county town in the 1550s-70s and the Massachusetts town from 1648.",
+  "status": "wiki-mined",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ipswich,_Massachusetts"
+  ]
+ },
+ {
+  "key": "place-newbury-ma",
+  "kind": "place",
+  "qids": [
+   "Q2302285"
+  ],
+  "qids_raw": "",
+  "period": "1635-1713",
+  "people": "8 Hart b.1641-1713; arc Cottingham->Newbury; 4 arcs Newbury->Rowley",
+  "headline": "Newbury: Wiltshire pioneers on the Parker River",
+  "analysis": "Settled and incorporated in 1635 by about 100 pioneers from Wiltshire led by Rev. Thomas Parker and Rev. James Noyes, who had sailed on the Mary and John in 1634 and wintered at Ipswich; named after Newbury, Berkshire. First water-powered mill at the falls in 1636; the town lived on cattle, salt-marsh hay, tanning and shipbuilding. In the tree Newbury is a staging town: a Cottingham-born ancestor arrives here, and four arcs move on to neighbouring Rowley.",
+  "status": "wiki-mined",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Newbury,_Massachusetts"
+  ]
+ },
+ {
+  "key": "place-plymouth-colony",
+  "kind": "place",
+  "qids": [
+   "Q326295"
+  ],
+  "qids_raw": "",
+  "period": "1620-1691",
+  "people": "7 ancestors b.1629-1691 (Clifford, Hart); inbound arcs from Droitwich Spa, Dedham, Fenstanton, Henlow, Madron",
+  "headline": "Plymouth: the Mayflower colony the family funnelled through",
+  "analysis": "Plymouth was established in December 1620 by separatist Puritans on the site of Patuxet, a Wampanoag village emptied by the epidemics of 1614 and 1617 that killed 90-95% of the coastal population — their cleared fields were what the Pilgrims occupied. The town was capital of Plymouth Colony until the 1691 merger with Massachusetts Bay. Five different English origin points in the tree (Worcestershire, Essex, Huntingdonshire, Bedfordshire, Cornwall) converge here before fanning out to Marshfield, Yarmouth and Barnstable.",
+  "status": "wiki-mined",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Plymouth,_Massachusetts"
+  ]
+ },
+ {
+  "key": "place-scituate",
+  "kind": "place",
+  "qids": [
+   "Q2415936"
+  ],
+  "qids_raw": "",
+  "period": "1628-1697",
+  "people": "10 ancestors b.1637-1697 (Clifford, Hart); 8 distinct inbound arcs incl. Leiden, Taunton (Somerset), Hingham, Charlestown, Boston",
+  "headline": "Scituate: 'men of Kent' town wrecked in King Philip's War",
+  "analysis": "English settlement began around 1627-28 with a group from Plymouth Colony joined by settlers from the county of Kent; incorporated 5 Oct 1636. Twelve homes and a sawmill were destroyed in King Philip's War in 1676 — inside the window when seven of the family's ten Scituate births occurred. The town later seeded the family's moves to Rochester, Pembroke, Taunton and Hanover, all visible as outbound arcs. The Whitcomb thread (1904 genealogy): immigrant John Whetcombe farmed 108 acres at the North River mouth from 1640, served as constable and Conihasset Partner; his son ROBERT — the direct ancestor — was fined ten pounds with Mary Cudworth in 1660 'for disorderly coming together without consent of parents and lawfull marriage' (a Quaker preacher was separately charged with 'counterfeiting the solemnising' of their marriage), and was 'frequently in trouble for attending Quaker meetings.' Mary was daughter of Gen. James Cudworth — Plymouth Colony's commander-in-chief in King Philip's War, himself deposed from office for Quaker sympathies and later Deputy Governor. Dissent, in other words, runs straight down this line.",
+  "status": "wiki-mined",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scituate,_Massachusetts",
+   "https://archive.org/details/whitcombfamilyin00whit"
+  ]
+ },
+ {
+  "key": "place-barnstable",
+  "kind": "place",
+  "qids": [
+   "Q808535"
+  ],
+  "qids_raw": "",
+  "period": "1638-1722",
+  "people": "9 Hart b.1615-1722 (NB: births before 1638 predate the town — England-born people with the American town pasted in; audit flag)",
+  "headline": "Barnstable: Rev. Joseph Hull's Cape Cod farming town",
+  "analysis": "Settled in 1638 as one of the first Plymouth Colony towns on Cape Cod and incorporated 4 Sept 1639 (the same day as Sandwich and Yarmouth); named for Barnstaple, Devon; the early settlers were farmers led by Rev. Joseph Hull. Agriculture, fishing and salt works were the founding industries. Tree caution: the family's 1615 and 1620s 'Barnstable' births are impossible — those generations were born in England (arcs from Devon and Dorset point the same way), and the tree has projected the destination back onto them.",
+  "status": "wiki-mined",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Barnstable,_Massachusetts"
+  ]
+ },
+ {
+  "key": "place-pembroke",
+  "kind": "place",
+  "qids": [
+   "Q2536875"
+  ],
+  "qids_raw": "",
+  "period": "1650-1784",
+  "people": "4 Hart b.1715-1784; arc in from Scituate",
+  "headline": "Pembroke: bog iron and North River shipyards",
+  "analysis": "First settled by Robert Barker and Dolor Davis at Herring Brook in 1650 on land of the Major's Purchase; part of Duxbury until incorporated in 1712, named for Pembroke, Wales. The Pembroke Iron Works (1720) worked bog iron from the ponds, and the North River yards built 1,025 vessels between 1678 and 1871 — the town's herring runs were regulated from 1741. The family's four births there span the iron-and-shipbuilding decades.",
+  "status": "wiki-mined",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pembroke,_Massachusetts"
+  ]
+ },
+ {
+  "key": "place-chiltern-origins",
+  "kind": "place",
+  "qids": [
+   "Q962767",
+   "Q2569184"
+  ],
+  "qids_raw": "",
+  "period": "1580-1607",
+  "people": "3 Hart b. Chesham 1580-1607 (incl. William Chase b.1607, PROVISIONAL grounding); 2 b. Wendover 1602; arcs Chesham->Yarmouth MA, Wendover->Weymouth MA (x2)",
+  "headline": "Chiltern market towns that fed the migration",
+  "analysis": "Chesham, a Chess Valley market town chartered 1257, is traditionally known for its 'four Bs — boots, beer, brushes and Baptists'; Wendover, a coaching town on the London-Aylesbury road, was a borough by 1228. Both were small Buckinghamshire market economies in the family's generation. The tree carries both towns' children straight into the Great Migration: Chesham to Yarmouth on Cape Cod, Wendover to Weymouth.",
+  "status": "wiki-mined",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chesham",
+   "https://en.wikipedia.org/wiki/Wendover"
+  ]
+ },
+ {
+  "key": "place-dedham-essex",
+  "kind": "place",
+  "qids": [
+   "Q2037687"
+  ],
+  "qids_raw": "",
+  "period": "1573-1609",
+  "people": "3 Hart b.1573-1609; arcs Dedham->Plymouth, Dedham->Portsmouth RI",
+  "headline": "Dedham, Essex: a wool town in the Puritan heartland",
+  "analysis": "Dedham on the Stour was formerly a rich wool and market town in the Essex-Suffolk cloth country. It is one of the East Anglian towns whose names the Great Migration carried over — Dedham, Massachusetts is named for it — and East Anglia supplied nearly half of all New England immigrants. The family's Dedham births (1573-1609) are exactly the generation that left; the tree's arcs take them to Plymouth and Portsmouth, Rhode Island.",
+  "status": "wiki-mined",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dedham,_Essex",
+   "https://en.wikipedia.org/wiki/Puritan_migration_to_New_England_(1620%E2%80%931640)"
+  ]
+ },
+ {
+  "key": "place-droitwich",
+  "kind": "place",
+  "qids": [
+   "Q1260116"
+  ],
+  "qids_raw": "",
+  "period": "1560-1599",
+  "people": "3 Clifford b.1560-1599; arc Droitwich->Plymouth MA",
+  "headline": "Droitwich: the salt town generation before emigration",
+  "analysis": "Droitwich was Roman Salinae, an Anglo-Saxon 'Saltwich' of the Hwicce, chartered by King John in 1215 — a town whose whole identity was brine springs and salt works. The Clifford line's three births there (1560-99) are the last English generation before the line appears at Plymouth in New England.",
+  "status": "wiki-mined",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Droitwich_Spa"
+  ]
+ },
+ {
+  "key": "place-taunton-somerset",
+  "kind": "place",
+  "qids": [
+   "Q845619",
+   "Q127506"
+  ],
+  "qids_raw": "",
+  "period": "1569-1797",
+  "people": "3 Clifford b. Taunton, Somerset 1569-1629; 3 Hart b. Taunton MA 1648-1797; arcs London->Taunton Som. (x2), Taunton Som.->Scituate, Scituate->Taunton MA, Taunton MA<->Freetown",
+  "headline": "Two Tauntons: Somerset county town and its Massachusetts namesake",
+  "analysis": "Taunton, Somerset — county town from about 1366, minster town, scene of the 1497 Warbeck surrender, Civil War sieges (1644-45) and Monmouth's 1685 self-coronation followed by the Bloody Assizes — holds the family's 1569-1629 births. The line then crosses via Scituate into Taunton, Massachusetts, where three more ancestors are born 1648-1797, with local moves to neighbouring Freetown.",
+  "status": "wiki-mined",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Taunton",
+   "https://en.wikipedia.org/wiki/Taunton,_Massachusetts"
+  ]
+ },
+ {
+  "key": "place-wellington-shropshire",
+  "kind": "place",
+  "qids": [
+   "Q1898698"
+  ],
+  "qids_raw": "",
+  "period": "1723-1849",
+  "people": "8 Clifford b.1723-1843; arcs to/from neighbouring Dawley, Stafford",
+  "headline": "Wellington: the Clifford line's Shropshire market town",
+  "analysis": "Wellington, at the foot of The Wrekin, held a market charter from 1244 and remained a working market town — an open-sided market hall by 1680, a market company and covered butter market by 1848, railway from 1849. Eight Clifford ancestors were born there across 120 years (1723-1843), with short-range arcs to Dawley and Stafford: a settled Shropshire artisan/market family in the generations before emigration.",
+  "status": "wiki-mined",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wellington,_Shropshire"
+  ]
+ },
+ {
+  "key": "place-lotbiniere",
+  "kind": "place",
+  "qids": [
+   "Q3477842"
+  ],
+  "qids_raw": "",
+  "period": "1672-1765",
+  "people": "3 Clifford b.1698-1765; inbound arcs from Portneuf, Trois-Rivières, Sainte-Foy, Lévis, Languedoc; outbound Lotbinière->Yamaska (x2)",
+  "headline": "Seigneurie de Lotbinière: censitaires under the Chartier seigneurs",
+  "analysis": "The seigneurie was established in 1672 under René-Louis Chartier de Lotbinière (1641-1709) and stayed in the Chartier/Joly de Lotbinière family for its whole life; the seigneurial regime was formally abolished in 1854, but the family kept conceding land, running the mills and collecting cens from censitaire families until 1967. The Clifford line's births there (1698-1765) are censitaire-era: tenant farm families on the south-shore seigneurie, arriving from older seigneuries downriver (Portneuf, Sainte-Foy, Trois-Rivières) and later moving up to Yamaska.",
+  "status": "wiki-mined",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Seigneurie_de_Lotbini%C3%A8re"
+  ]
+ },
+ {
+  "key": "place-portneuf",
+  "kind": "place",
+  "qids": [
+   "Q25080132"
+  ],
+  "qids_raw": "",
+  "period": "1647-1706",
+  "people": "3 Clifford b.1674-1706; arc Portneuf->Lotbinière",
+  "headline": "Baronnie de Portneuf: one of three baronies in Canada",
+  "analysis": "The seigneurie was conceded by the Compagnie de la Nouvelle-France to Jacques Leneuf de La Poterie on 16 April 1647 — a lieue and a half of river frontage, three deep. In March 1681 René Robinau de Portneuf had it erected into a barony, one of only three in Canada (with Longueuil and L'Islet). The family's births there (1674-1706) fall exactly in the Robinau barony era, before the line moved upriver to Lotbinière.",
+  "status": "wiki-mined",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Baronnie_de_Portneuf"
+  ]
+ },
+ {
+  "key": "place-laprairie",
+  "kind": "place",
+  "qids": [
+   "Q142092"
+  ],
+  "qids_raw": "",
+  "period": "1647-1770",
+  "people": "2 Clifford b.1741-1770 (Leriger dit Laplante line); links to [[arc-chalon-laprairie]] Barault case",
+  "headline": "La Prairie: Jesuit seigneurie and gateway to Lake Champlain",
+  "analysis": "The land was given to the Jesuits in 1647 (La Prairie de la Magdelaine); the site was called Kentaké, 'at the prairie', in Iroquois, and was raided in Pieter Schuyler's Anglo-Iroquois expedition of 1691. It was the transfer point between Montreal ferries and the land route to Saint-Jean-sur-Richelieu — gateway to Lake Champlain and the Hudson — and in 1836 got the first railway in British North America on exactly that portage. The family's births (1741-1770) are French-regime and Conquest-transition; the Leriger dit Laplante and Barault families' marriages here anchor the documented 1755 cluster (see arc-chalon-laprairie).",
+  "status": "wiki-mined",
+  "sources": [
+   "https://en.wikipedia.org/wiki/La_Prairie,_Quebec"
+  ]
+ },
+ {
+  "key": "place-virginia-rolfe",
+  "kind": "place",
+  "qids": [
+   "Q7915910",
+   "Q337348",
+   "Q55584051",
+   "Q31547925"
+  ],
+  "qids_raw": "",
+  "period": "1611-1746",
+  "people": "Col Thomas Rolfe b.1615; Jane Rolfe b.1650 Varina; John Bolling b.1676 Charles City; Mary Kennon b.1679 Conjurers Neck; Cobbs births 1716-18",
+  "headline": "Varina and Henrico: Wikipedia independently names the tree's own people",
+  "analysis": "Varina plantation was established across the James from Henricus (founded by Thomas Dale, 1611); after the 1622 massacre ended Henricus, the village of Varina became the seat of Henrico, with church and courthouse built by 1640. Wikipedia states the plantation was split in the mid-1600s, part remaining with the Rolfe family and 'ultimately owned by the great-grandson of John Rolfe, Col. John Bolling (1676-1729), the son of Jane Rolfe and Colonel Robert Bolling' — Jane Rolfe (b.1650, Varina) and John Bolling (b.1676, Charles City) are both in this tree with matching dates, so the article independently corroborates the line back to John Rolfe and Pocahontas. Charles City itself was one of the four original 1619 boroughs, made Charles City Shire 1634. Mary Kennon's birthplace Conjurers Neck and the later Cobbs births continue the same James/Appomattox planter network.",
+  "status": "wiki-mined",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Varina_Farms",
+   "https://en.wikipedia.org/wiki/Charles_City_County,_Virginia"
+  ]
+ },
+ {
+  "key": "place-galloway-parishes",
+  "kind": "place",
+  "qids": [
+   "Q1017196",
+   "Q6415778",
+   "Q68815964"
+  ],
+  "qids_raw": "",
+  "period": "1736-1834",
+  "people": "3 Hart b. Wigtown 1736-96; 4 b. Kirkmaiden 1746-1834; arcs Wigtown->Kirkmaiden, Kirkmaiden->Sorbie (x2), Sorbie->Kirkoswald",
+  "headline": "Galloway: the Machars and the Rhinns before the move north",
+  "analysis": "Wigtown is the county town of Wigtownshire on the Machars peninsula, a royal burgh with medieval castle and friary; Kirkmaiden parish covers the southern tip of the Rhinns of Galloway — traditionally Scotland's southernmost point ('John o' Groats to Maidenkirk'). The Hart line's Galloway births (1736-1834) trace an agrarian parish-to-parish drift across Wigtownshire (Wigtown, Kirkmaiden, Sorbie) before the family surfaces up the coast in Ayrshire.",
+  "status": "wiki-mined",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wigtown",
+   "https://en.wikipedia.org/wiki/Kirkmaiden_(village)"
+  ]
+ },
+ {
+  "key": "place-carrick-ayrshire",
+  "kind": "place",
+  "qids": [
+   "Q1011787",
+   "Q6415798"
+  ],
+  "qids_raw": "",
+  "period": "1825-1888",
+  "people": "2 Hart b. Girvan 1825-27; 2 b. Kirkoswald 1852-88; arcs Ireland->Girvan (x2), Girvan->Kirkoswald (x2), Kirkoswald->Regina",
+  "headline": "Carrick coast: Irish arrivals, Burns country, then the prairies",
+  "analysis": "Girvan is a harbour burgh on the Firth of Clyde in Carrick, on the short sea route from Ulster (Stranraer ferries to Northern Ireland just south); Kirkoswald, 4 miles inland, is the parish of Robert Burns' maternal ancestors, the Brouns, with its 1777 Robert Adam church. The tree shows the family arriving in Girvan from Ireland in the 1820s, shifting to Kirkoswald mid-century, and a generation later leaping to Regina — an Ulster-Ayrshire-prairie chain typical of the era's labour migration.",
+  "status": "wiki-mined",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Girvan",
+   "https://en.wikipedia.org/wiki/Kirkoswald,_South_Ayrshire"
+  ]
+ },
+ {
+  "key": "place-mull-parish",
+  "kind": "place",
+  "qids": [
+   "Q68815839"
+  ],
+  "qids_raw": "",
+  "period": "1688-1837",
+  "people": "2 Hart (Mary McDonald b.1809 \"Kilmore\", Mary McDonald b.1837 Kilninian); arc Kilninian and Kilmore->Rothesay parish (Bute)",
+  "headline": "Kilninian and Kilmore: north Mull parish of the McDonalds",
+  "analysis": "The parish covers north-west Mull and was created in 1688 when the single post-Reformation Parish of Mull was divided at the isthmus near Aros Castle. Its two churches — Kilninian on Loch Tuath and Kilmore at Dervaig — were both built in 1754; settlements include Tobermory, Dervaig and Calgary. The two Mary McDonalds' births (1809, 1837) name the parish's two halves, which is what justified the provisional 'Kilmore, Argyleshire' grounding; the line's next arc is to Rothesay on Bute, the classic Hebridean step toward the Clyde.",
+  "status": "wiki-mined",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kilninian_and_Kilmore"
+  ]
+ },
+ {
+  "key": "place-belfast-1798",
+  "kind": "place",
+  "qids": [
+   "Q10686",
+   "Q805451"
+  ],
+  "qids_raw": "",
+  "period": "1776-1810",
+  "people": "3 Hart b. Belfast 1776-1810; 1 b. Ballymena 1762; arcs Ballymena->Belfast, Belfast->Cincinnati (x2)",
+  "headline": "Belfast around 1798: Presbyterian disaffection and departure",
+  "analysis": "Belfast was chartered as an English settlement in 1613, but its early growth came from Scottish Presbyterians — and their descendants' disaffection with Ireland's Anglican establishment contributed to the rebellion of 1798 and the 1801 union with Great Britain. The family's Belfast births (1776-1810) bracket the rebellion exactly, with the previous generation up-country in Ballymena (an Adair market town on the Braid, chartered under Charles I in 1626). The line then leaves for America: two arcs run Belfast->Cincinnati, and on to Saint John, New Brunswick.",
+  "status": "wiki-mined",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Belfast",
+   "https://en.wikipedia.org/wiki/Ballymena"
+  ]
+ },
+ {
+  "key": "place-saintjohn-nb",
+  "kind": "place",
+  "qids": [
+   "Q203403"
+  ],
+  "qids_raw": "",
+  "period": "1783-1889",
+  "people": "5 Hart b.1817-1889; inbound arcs from Cincinnati (x2), Inverkip, Chester County PA, Taunton MA, Eastport, Liverpool, South Hanson; outbound to Rothesay NB, Fredericton",
+  "headline": "Saint John: the Loyalist port where the Hart lines converge",
+  "analysis": "Over 10,000 United Empire Loyalists landed at the harbour within months of May 1783, and the city was chartered 18 May 1785 — Canada's oldest incorporated city. Immigration pressure built North America's first quarantine station at Partridge Island. In this tree Saint John is the great 19th-century funnel: eight separate inbound arcs (Ulster-via-Cincinnati, Scottish, Pennsylvanian, New England) meet here between the 1810s and 1880s before the line disperses to Rothesay and Fredericton.",
+  "status": "wiki-mined",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint_John,_New_Brunswick"
+  ]
+ },
+ {
+  "key": "place-sheffield-parish-nb",
+  "kind": "place",
+  "qids": [
+   "Q7492719"
+  ],
+  "qids_raw": "",
+  "period": "1777-1857",
+  "people": "5 Hart b.1777-1850; inbound arcs Rowley MA (x2), Marblehead, Haverhill MA; outbound to Fredericton",
+  "headline": "Sheffield Parish: Massachusetts families on the lower St. John River",
+  "analysis": "Sheffield was erected in 1786 as one of Sunbury County's original parishes, extended to the county line in 1850, and split in 1855-57 (the eastern district becoming Northfield). The tree's inbound arcs are the striking part: they come from Rowley, Marblehead and Haverhill — Essex County, Massachusetts — the classic New England Planter/pre-Loyalist stream onto the lower St. John, with births at Sheffield beginning 1777, nine years before the parish formally existed. The parish's long arc: Henry Seabury Bridges grew up on the family farm here before becoming UNB Classics professor and Saint John's 30-year schools superintendent — the launch point of the education dynasty in [[era-education-contrast]].",
+  "status": "wiki-mined",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sheffield_Parish,_New_Brunswick"
+  ]
+ },
+ {
+  "key": "place-pictou",
+  "kind": "place",
+  "qids": [
+   "Q1018711"
+  ],
+  "qids_raw": "",
+  "period": "1773-1801",
+  "people": "2 Hart b.1783-1801; arc Beauly->Pictou = the Hector crossing (CONFIRMED by user); onward arc Pictou->Liverpool (Eng.)",
+  "headline": "Pictou: the Hector's 'Birthplace of New Scotland'",
+  "analysis": "Pictou was the receiving point for Scottish immigrants to northern Nova Scotia and Cape Breton during the Highland Clearances era; the first wave arrived 15 Sept 1773 on the Hector, recognized as the first immigrant ship to sail directly from Scotland to what is now Canada — the town styles itself 'The Birthplace of New Scotland.' User-CONFIRMED: the Mackays were on the Hector itself — Colin Mackay (b.1730 Strathnaver), a Battle of Quebec veteran, sailed with his family including infant Colin(II) (b.1772 Beauly) — the tree's Beauly->Pictou arc is the Hector crossing, and the Pictou births 1783-1801 are the settler generation (see service-colin-mackay-quebec-1759). Full voyage narrative in [[era-hector-voyage]].",
+  "status": "wiki-mined",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pictou"
+  ]
+ },
+ {
+  "key": "place-sydney-mines",
+  "kind": "place",
+  "qids": [
+   "Q7660041",
+   "Q6753874"
+  ],
+  "qids_raw": "",
+  "period": "1766-1950",
+  "people": "2 Burns b. Sydney Mines 1928-50; 2 b. Maple Grove 1875-1918; arcs Admiral Rock->Maple Grove, Maple Grove->Sydney Mines, Sydney Mines->Maitland NS->Saskatoon",
+  "headline": "Cape Breton coal: the Burns line in the steel-and-coal decades",
+  "analysis": "Mining at Sydney Mines began in 1766, with the British developing the site from 1777 to fuel wartime Halifax; the town incorporated in 1889, and the Nova Scotia Steel and Coal plant (1902) helped Cape Breton produce more than half of Canada's steel during World War I — mining has since ceased entirely. The Burns line steps from the East Hants farming hamlet of Maple Grove (land-granted 1813 to Patterson and Dennison) into Sydney Mines for the peak coal generation (births 1928-50), then back out through Maitland and west to Saskatoon as the industry died.",
+  "status": "wiki-mined",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sydney_Mines",
+   "https://en.wikipedia.org/wiki/Maple_Grove,_Nova_Scotia"
+  ]
+ },
+ {
+  "key": "place-erie-township",
+  "kind": "place",
+  "qids": [
+   "Q5388344"
+  ],
+  "qids_raw": "",
+  "period": "1790-1844",
+  "people": "2 Clifford b.1804-1844; inbound arcs La Prairie->Erie Twp, Yamaska->Erie Twp, Detroit->Erie Twp; outbound Erie Twp->Oshawa (Nicollet Co., MN)",
+  "headline": "Erie Township: the French-Canadian corridor into Michigan",
+  "analysis": "Erie was started in 1790 by Métis people moving south from Monroe, with the log church of St. Joseph sur la Baie Miami where Father Gabriel Richard often said mass; it organized in 1827 as one of Monroe County's first five townships (post office 'Bay Settlement', renamed Erie 1835). The tree's arcs into it come straight from the St. Lawrence — La Prairie and Yamaska — making the family part of that francophone drift down the Detroit River shore; the line later jumps west again to Nicollet County, Minnesota.",
+  "status": "wiki-mined",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Erie_Township,_Michigan"
+  ]
+ },
+ {
+  "key": "place-stepney",
+  "kind": "place",
+  "qids": [
+   "Q123627"
+  ],
+  "qids_raw": "",
+  "period": "1836-1890",
+  "people": "2 (Clifford, Meekins) b.1836-1890; arcs Old (Northants)->Stepney, Stepney->Rochester, Stepney->London",
+  "headline": "Stepney: the Victorian East End interlude",
+  "analysis": "Stepney — historically a manor and parish covering most of the inner East End — was built up rapidly during the 19th century, mainly to accommodate immigrant workers and poor families displaced from London, and developed a reputation for poverty, overcrowding, violence and political dissent. Both the Clifford and Meekins lines pass through it in exactly that build-up era (births 1836-90), arriving from rural Northamptonshire — the classic countryside-to-East-End labour move.",
+  "status": "wiki-mined",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stepney"
+  ]
+ },
+ {
+  "key": "place-saskatoon",
+  "kind": "place",
+  "qids": [
+   "Q10566"
+  ],
+  "qids_raw": "",
+  "period": "1882-2014",
+  "people": "Cameron b.2014; inbound arcs Maitland NS->Saskatoon, White Rock->Saskatoon",
+  "headline": "Saskatoon: temperance colony to the tree's terminal city",
+  "analysis": "Saskatoon began in 1882 when the Toronto-based Temperance Colonization Society was granted 21 sections straddling the South Saskatchewan, with John Lake's settlers arriving 1883 by rail to Moose Jaw and cart the rest of the way; the 1885 North-West Resistance passed through, and city status came in 1906 at population 4,500. Both grandparental streams of the tree — Maritime (via Maitland NS) and BC (via White Rock) — converge here, where the root of the tree was born in 2014.",
+  "status": "wiki-mined",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saskatoon"
+  ]
+ },
+ {
+  "key": "service-colin-mackay-ww1",
+  "kind": "service",
+  "qids": [
+   "Q203403"
+  ],
+  "qids_raw": "",
+  "period": "1914-1918",
+  "people": "Colin Mackay (I_719320980), b. 6 Sep 1889 Saint John NB, gen 4",
+  "headline": "Colin Mackay: artillery, First World War",
+  "analysis": "Served in the artillery in WWI (family-confirmed). The GEDCOM carries a _MILT event dated 20 Mar 1915 with place St. Lucia — Saint John artillery detachments garrisoned St. Lucia in WWI. His youngest brother Reay was killed in France 27 Aug 1918 and is buried at Vimy (see service-reay-mackay-kia). Further details pending from the user.",
+  "status": "family-confirmed — details pending",
+  "sources": []
+ },
+ {
+  "key": "service-colin-b-mackay-navy",
+  "kind": "service",
+  "qids": [],
+  "qids_raw": "",
+  "period": "1939-1945",
+  "people": "Colin B. Mackay (I_719320978), b. 27 Jul 1920",
+  "headline": "Colin B. Mackay: landing-craft commander at Juno Beach, later UNB president",
+  "analysis": "Served in the navy in WWII — per his Wikipedia biography, commanding a landing craft on Juno Beach on D-Day; so two men of this family generation were at Juno on the same morning: Colin B. Mackay bringing troops ashore, and Gerard Clifford landing with the Canadian Scottish (see service-gerard-clifford-dday). Son of the WWI service couple Colin Mackay (artillery) and Jeanette Drysdale Bridges (nurse); his sister Janet also served in the WWII navy. After the war: law at UBC, then president of the University of New Brunswick 1953-1969 — appointed at 33, then Canada's youngest university president (see era-education-contrast).",
+  "status": "biography sourced (Wikipedia/UNB)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Colin_B._Mackay",
+   "https://www.unb.ca/fredericton/law/library/about/colin-mackay/index.html"
+  ]
+ },
+ {
+  "key": "service-gerard-clifford-dday",
+  "kind": "service",
+  "qids": [
+   "Q4683624"
+  ],
+  "qids_raw": "",
+  "period": "1944",
+  "people": "Gerard Raymond Clifford (I_719320875), b. 17 Apr 1921 Admiral SK, gen 3",
+  "headline": "Gerard Clifford: Canadian Scottish Regiment, D-Day",
+  "analysis": "Landed on D-Day with the Canadian Scottish (family-confirmed; user wrote 'Gereald' — the tree's person is Gerard Raymond Clifford, b. Admiral, Saskatchewan, age 23 on 6 June 1944). Married Phyllis Mabel Clarke, who served in the navy in England — a wartime match that brought a Portsmouth war bride to White Rock. Note: Colin B. Mackay of the other side of the family commanded a landing craft at Juno the same morning. Details pending from the user.",
+  "status": "family-confirmed — details pending",
+  "sources": []
+ },
+ {
+  "key": "service-alexander-hart-staff",
+  "kind": "service",
+  "qids": [],
+  "qids_raw": "",
+  "period": "1939-1945",
+  "people": "Alexander Hendry Hart QC (I_719320985), b. 17 Jul 1916 Regina, gen 3",
+  "headline": "Alexander Hart: staff officer in Europe",
+  "analysis": "Served as a staff officer in Europe (family-confirmed); WWII by his dates (b.1916). Post-war: law, QC, and vice-president of CN Rail — see era-education-contrast. Service details pending from the user.",
+  "status": "family-confirmed — details pending",
+  "sources": []
+ },
+ {
+  "key": "service-early-wars-pending",
+  "kind": "service",
+  "qids": [],
+  "qids_raw": "",
+  "period": "1759-1865",
+  "people": "unidentified — user will provide details",
+  "headline": "Earlier wars: Revolution, Civil War, probably the Battle of Quebec",
+  "analysis": "User reports relatives in the American Revolution and the American Civil War, and probably at the Battle of Quebec (which battle — 1759 Plains of Abraham or 1775 — to be clarified; both the New France lines at Sainte-Foy/Lotbinière and the New England lines were positioned for 1759, and the tree's Massachusetts and New Brunswick Planter families for 1775). Placeholder until the user provides names.",
+  "status": "pending user details",
+  "sources": []
+ },
+ {
+  "key": "service-jeanette-bridges-nurse",
+  "kind": "service",
+  "qids": [
+   "Q2138"
+  ],
+  "qids_raw": "",
+  "period": "1914-1920",
+  "people": "Jeanette Drysdale Bridges (I_719320979), b. 20 Aug 1889 Fredericton NB, d. 1973 Rothesay",
+  "headline": "Jeanette Drysdale Bridges: nursing service, First World War",
+  "analysis": "Served as a nurse in WWI (family-confirmed); the GEDCOM carries _MILT 1914-1920 for her. She married Colin Mackay, the WWI artilleryman — a wartime service couple. Her brothers Henry Atwood and Edwin Stanley Bridges also carry _MILT 1914-1920 events: three Bridges siblings in the war.",
+  "status": "family-confirmed",
+  "sources": []
+ },
+ {
+  "key": "service-janet-mackay-navy",
+  "kind": "service",
+  "qids": [],
+  "qids_raw": "",
+  "period": "1939-1945",
+  "people": "Janet McMillan Mackay (I_719320984), b. 22 Jun 1923 Rothesay NB, d. 2016 Surrey BC, gen 3",
+  "headline": "Janet McMillan Mackay: navy, Second World War",
+  "analysis": "Served in the navy in WWII (family-confirmed; by service era and nationality presumably the Women's Royal Canadian Naval Service, formed 1942 — unit unconfirmed). Daughter of the WWI couple Colin Mackay (artillery) and Jeanette Bridges (nurse); sister of naval officer Colin B. Mackay; married Alexander Hendry Hart QC, the staff officer in Europe — the whole household served.",
+  "status": "family-confirmed — details pending",
+  "sources": []
+ },
+ {
+  "key": "service-phyllis-clarke-navy",
+  "kind": "service",
+  "qids": [
+   "Q72259",
+   "Q629056"
+  ],
+  "qids_raw": "",
+  "period": "1939-1945",
+  "people": "Phyllis Mabel Clarke (I_719320874), b. 15 Jan 1925 Portsmouth, England, d. 2018 White Rock BC, gen 3",
+  "headline": "Phyllis Clarke: navy service in England, then a war bride to Canada",
+  "analysis": "Served in the navy in England in WWII (family-confirmed; by era and place presumably the Women's Royal Naval Service — unit unconfirmed). Born in Portsmouth, the Royal Navy's home port; her father Victor Septimus Clark carries three GEDCOM _MILT events (28 Jun 1917, 8 Mar 1919, 1930-35). She married Gerard Raymond Clifford, the Canadian Scottish D-Day soldier, and the couple settled in White Rock BC — the tree's Portsmouth->White Rock arc is her crossing.",
+  "status": "family-confirmed — details pending",
+  "sources": []
+ },
+ {
+  "key": "service-reay-mackay-kia",
+  "kind": "service",
+  "qids": [
+   "Q203403"
+  ],
+  "qids_raw": "",
+  "period": "1918",
+  "people": "Reay MacKay (I_719320925), b. 14 May 1895 Saint John NB, d. 27 Aug 1918 France; youngest brother of Colin Mackay",
+  "headline": "Reay MacKay: killed in France 1918, buried at Vimy",
+  "analysis": "Family memory: 'Colin's youngest brother died at Vimy or sometime around then.' The GEDCOM confirms and refines: Reay, youngest of the five Mackay brothers, died 27 August 1918 in France and is buried at Vimy, Pas-de-Calais — so 'Vimy' is his cemetery, not his battle. 27 Aug 1918 falls in the Second Battle of Arras (Battle of the Scarpe, 26-30 Aug), the Canadian Corps' attack east of Arras opening the Hundred Days Offensive, fought near the 1917 Vimy ground. Age 23. His brother Colin's own _MILT event (20 Mar 1915) carries the place St. Lucia, where Saint John artillery detachments garrisoned in WWI.",
+  "status": "family-confirmed + GEDCOM dates",
+  "sources": []
+ },
+ {
+  "key": "service-colin-mackay-quebec-1759",
+  "kind": "service",
+  "qids": [
+   "Q1845392",
+   "Q523335",
+   "Q1018711"
+  ],
+  "qids_raw": "",
+  "period": "1758-1804",
+  "people": "Colin Mackay (I_719320920), b.1730 Strathnaver, Scotland, gen 8; son Colin(II) b.1772 Beauly; grandchildren b. Pictou 1783-1801",
+  "headline": "Private Colin McKay, 78th Fraser Highlanders — traced to the 1763 discharge roll",
+  "analysis": "Three-rung evidence ladder, each ~100 years older than the last. (1) Family word-of-mouth (2026): the Hector Colin was at the Battle of Quebec. (2) Patterson, 'History of the County of Pictou' (1877), annotated Hector list (compiled ~1837): 'Colin McKay and Family. Served in the Fraser Highlanders at the taking of Louisburg and Quebec. Settled on the East River below the Mines... \"McKay brothers\" of Liverpool, G.B., his grandsons' — the Liverpool grandsons are the tree's own arc chain Hugh (Pictou) -> William Malcolm Mackay (b.1851 Liverpool) -> Colin (b.1889 Saint John). (3) PRIMARY DOCUMENT: Treasury Board Papers, Subsistence Rolls of Fraser's Highlanders, TNA T.1 vol. 422 — entry 48 of the COLONEL'S (Simon Fraser's own) COMPANY roll, 23 Aug 1763, 21 days victualled at the regiment's discharge in Quebec: 'Private Colin McKay'. He is the ONLY Colin McKay in any company's transcribed roll (transcriptions: Jeffrey Campbell, frasers78th.blogspot.com). Rank is PRIVATE — the 'Sergeant' in circulating AI/WikiTree versions is contradicted. Timeline fits perfectly: discharged Quebec Aug 1763 -> back to Scotland (son b. Beauly 1772) -> Hector 1773 -> East River, d. 30 Jan 1804. Remaining gap for battle-level proof: the Sept 1759 muster (TNA WO 12 series, not digitized — orderable from Kew); the 1763 roll proves regimental service to disbandment, and Patterson carries the battle tradition. Coda (Patterson, Mines chapter): in 1827 the General Mining Association's Richard Smith 'purchased the farms of Dr. McGregor, William McKay, and Colin McKay' at the East River to sink the Albion Mines shafts (first coal 6 Sept 1827; that December, the first steam engine ever erected in the Province) — the veteran's family land became Stellarton's coal works, which explains Patterson's 'few of his descendants there.' The same GMA simultaneously held the Sydney Mines lease, where the Burns side of the family would mine a century later.",
+  "status": "DOCUMENTED: TNA T.1/422 discharge roll (Private, Colonel's Coy, Aug 1763) + Patterson 1877 + tree; battle-level muster (WO 12) unchecked; 'Sergeant' refuted",
+  "sources": [
+   "https://frasers78th.blogspot.com/2018/01/the-colonels-company.html",
+   "https://archive.org/details/historyofcountyo00patt"
+  ]
+ },
+ {
+  "key": "service-william-whitcomb-drummer",
+  "kind": "service",
+  "qids": [],
+  "qids_raw": "",
+  "period": "1861-1865",
+  "people": "William Rasellas Whitcomb (I_719320853), b. 15 Aug 1848 Binghamton NY; father of Florence Ruth Whitcomb",
+  "headline": "William Rasselas Whitcomb: enlisted at 15, Co. I, 11th Illinois Cavalry",
+  "analysis": "BOOK-CONFIRMED (Whitcomb 1904, entry #850, which also lists his daughter 'Florence R., born June 14, 1888, Crary, N.D.' — the tree's Florence Ruth): 'at fifteen years of age enlisted in Company I, Eleventh Illinois Cavalry for service in the Civil War.' Family memory says drummer boy; the book gives cavalry enlistment at 15 — a boy that age in a cavalry company was typically the company musician/bugler, so the two accounts are compatible; his muster abstract would give the rank. Born Binghamton NY 1848, he was in Illinois (Springfield, Decatur) before homesteading at Crary, Dakota Territory; m. Ruth Ann Orr (b. Peoria) 1880. Primary records: Illinois State Archives' free online Civil War Muster and Descriptive Rolls Database; NARA compiled service record and pension file.",
+  "status": "CONFIRMED by 1904 family genealogy (Co. I, 11th Illinois Cavalry, age 15); rank pending muster abstract",
+  "sources": [
+   "https://archive.org/details/whitcombfamilyin00whit",
+   "https://www.ilsos.gov/isavital/idotVeteransSearch.do"
+  ]
+ },
+ {
+  "key": "service-robert-whitcomb-revolution",
+  "kind": "service",
+  "qids": [
+   "Q1118954"
+  ],
+  "qids_raw": "",
+  "period": "1775-1783",
+  "people": "Robert Whitcomb (I_719320840), b. 1 May 1741 Rochester, Plymouth Co. MA, d. 26 Apr 1817 Bolton, Chittenden Co. VT",
+  "headline": "Robert Whitcomb: multiple Revolutionary enlistments, American side",
+  "analysis": "BOOK-CONFIRMED (Charlotte Whitcomb, 'The Whitcomb Family in America', 1904, entry #64 — same pedigree Robert5/James4/James3/Robert2/John1, wife Eunice Sheldon m.1763, son Winslow b. 29 Sep 1773 Sharon, d. Bolton VT 26 Apr 1817, all matching the tree): enlisted 2 Feb 1776 in Capt. Stoddard's Company, Col. Burrall's Regiment; sergeant in Capt. Matthew Smith's company, Gen. David Waterbury's Regiment, joining at its formation 31 Mar 1781 (residence on the roll: Sharon, Conn.) — the brigade defended the coast at Horseneck, joined Washington at Phillipsburg July 1781, then served under Heath on the Westchester lines. So his service was CONNECTICUT, not Massachusetts; the book cites 'Record of Connecticut Men in the Revolution', pp. 564-569 (digitized on Archive.org). Moves per book: Greenwich MA -> Sharon CT -> Sunderland MA -> Richmond VT -> Bolton VT — 'ends up in Vermont after a few moves' exactly as the family remembers.",
+  "status": "CONFIRMED by 1904 family genealogy (service dates, units, sergeant rank); primary rolls: Record of Connecticut Men in the Revolution",
+  "sources": [
+   "https://archive.org/details/whitcombfamilyin00whit",
+   "https://archive.org/search?query=%22record+of+connecticut+men%22+revolution"
+  ]
+ },
+ {
+  "key": "arc-whitcomb-immigrant",
+  "kind": "arc",
+  "qids": [
+   "Q2415936"
+  ],
+  "qids_raw": "",
+  "period": "1633-1662",
+  "people": "John Whitcomb/Whetcombe (tree: d. Lancaster 1662) -> Robert (Scituate) -> James b.1668 -> James b.1697 — the direct Whitcomb line",
+  "headline": "John Whetcombe: Dorchester 1633 -> Scituate 1640 -> Lancaster, d.1662",
+  "analysis": "Per the 1904 family genealogy: John appeared in Dorchester, Mass. by 1633 (possibly with Winthrop's 1630 fleet — no passenger list survives), church member 1635, 'well-to-do for the times... much given to buying and selling land', with an educated hand. Removed 1640 to Scituate: a 108-acre farm at the mouth of the North River (Marshfield side), town constable ('one of the most remunerative... offices'), one of the 27 Conihasset Partners from 1646, freeman of Plymouth Colony 3 June 1652. Spent his last eight years at Lancaster, the frontier town — log houses, bladder-skin windows, corn/tobacco/flax, every family grinding its own corn until a miller arrived 'to general rejoicing'. Died 24 Sept 1662, aged about 74, grave unmarked; widow Frances d.1671. English origins: as of 1904 the book could find no proven pedigree (it guessed Dorset/Somerset Whetcombes, Sherborne area). The tree's English generations — 'John b.1558 London', the Taunton births — go beyond the book, but the family's genealogist (the user's mother) worked with internet-era sources, Ancestry, and research visits to the UK, so these may rest on parish-register evidence unavailable in 1904. Treat the book's silence as a research boundary of its time, not a refutation; Citation check (2026-07-15, from the GEDCOM export): John b.1558 London carries NO citations; John b.1588 'Taunton' cites only Find A Grave; Robert b.1629 'Taunton' cites only 'Ancestry Family Trees'. So the attached evidence for these three is the weak source class — but her working evidence may exist unattached (papers, UK research notes). Open question for the family, not a verdict. The book also notes the 1676 destruction of Lancaster (King Philip's War) 'must have destroyed every article of luxury possessed by the early settlers, John Whetcombe's family not excepted.'",
+  "status": "wiki-mined (Whitcomb 1904); English generations predate the book's reach — possibly documented by the family's own later UK research",
+  "sources": [
+   "https://archive.org/details/whitcombfamilyin00whit"
+  ]
+ },
+ {
+  "key": "era-hector-voyage",
+  "kind": "era",
+  "qids": [
+   "Q1018711"
+  ],
+  "qids_raw": "",
+  "period": "1773-1774",
+  "people": "Colin McKay (78th veteran) + family incl. infant Colin(II); ~189 souls, 33 families + 25 unmarried men",
+  "headline": "The Hector, July-September 1773: eleven weeks, eighteen dead, pipes and kilts at anchor",
+  "analysis": "Patterson's account: chartered to carry Loch Broom emigrants to Pictou, the Hector was 'an old Dutch ship, and a dull sailor' — passengers 'could with their hands pick the rotten wood out of her sides.' She sailed at the beginning of July 1773 (a stowaway piper was kept aboard after passengers offered to share rations for his music); a gale off Newfoundland cost a fortnight; smallpox and dysentery killed eighteen, most of them children, buried at sea; water and mouldy oatcake were rationed at the end (Hugh McLeod's sack of gathered scraps fed them the last two days). She anchored at Pictou 15 September. The young men came ashore in proscribed kilts with the piper playing full power — settlers had told the Mi'kmaq 'the Highlanders were coming — the same men they had seen in petticoats at the taking of Quebec': for the family's Colin McKay, discharged from the 78th at Quebec ten years earlier, that line was literal. The first winter was destitution: the shore lots were taken, the back lots 'an utter mockery' of forest to men unskilled with the axe; the agents refused provisions and abandoned them; the Highlanders finally seized the company stores by force — weighing, recording and promising to pay for every article — under the leadership of Roderick McKay of the Beauly Mackay cluster.",
+  "status": "wiki-mined (Patterson 1877, ch. Arrival of the Hector)",
+  "sources": [
+   "https://archive.org/details/historyofcountyo00patt"
+  ]
+ },
+ {
+  "key": "indigenous-framing",
+  "kind": "indigenous",
+  "qids": [],
+  "qids_raw": "",
+  "period": "all",
+  "people": "",
+  "headline": "Scope and voice of this layer",
+  "analysis": "This layer records which Indigenous nations the family's ancestors lived near — and, in many cases, whose dispossession their settlement was part of. Constraints chosen with the user: it documents PROXIMITY and DOCUMENTED EVENTS from cited sources; it does not narrate or interpret Indigenous experience, which is not this project's (or an LLM's) story to tell. Nations are named with their present-day names alongside historical ones. Where the sources at hand don't identify the nation for a locality, the row says so rather than guessing. For living nations' own accounts, their official histories and the sources cited per row are the starting points.",
+  "status": "framing",
+  "sources": []
+ },
+ {
+  "key": "indigenous-new-england",
+  "kind": "indigenous",
+  "qids": [
+   "Q2302509",
+   "Q376786",
+   "Q2302285",
+   "Q326295",
+   "Q2415936",
+   "Q808535",
+   "Q2536875"
+  ],
+  "qids_raw": "",
+  "period": "1620-1700",
+  "people": "~80 New England-born ancestors, 1620s-1700s",
+  "headline": "Agawam, Pennacook, Wampanoag, Massachusett: the emptied coast the family settled",
+  "analysis": "The family's Essex County towns sat in Agawam territory under sachem Masconomet: Ipswich records 'devastating virgin soil epidemics... around 1617 and again in 1633' and 'ghost towns encountered by early English settlers'; Plymouth was built on Patuxet, a Wampanoag town whose people were 90-95% killed by the 1614-1617 epidemics — 'their cornfields and cleared areas being vacant for the Pilgrims to occupy.' Land formalities lagged settlement by generations: Masconomet's heirs were paid nine pounds for a Rowley quitclaim in 1700 (settled 1638) and ten pounds for Newbury in 1700 (settled 1635); Winthrop paid twenty pounds for Ipswich in 1638, five years after taking up residence. South of Boston, Scituate and Duxbury were Wampanoag territory (Mattakeesett, 'place of many fish'); Pembroke sat on the Major's Purchase from Josias Wampatuck of the Massachusett. King Philip's War (1675-76) ran directly through the family's geography: twelve homes and a sawmill destroyed at Scituate; Lancaster destroyed ('John Whetcombe's family not excepted'); and the direct-line Whitcombs' father-in-law, Gen. James Cudworth, commanded the colonies' forces.",
+  "status": "wiki-mined (town articles + Whitcomb 1904)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rowley,_Massachusetts",
+   "https://en.wikipedia.org/wiki/Ipswich,_Massachusetts",
+   "https://en.wikipedia.org/wiki/Plymouth,_Massachusetts",
+   "https://en.wikipedia.org/wiki/Pembroke,_Massachusetts"
+  ]
+ },
+ {
+  "key": "indigenous-powhatan-descent",
+  "kind": "indigenous",
+  "qids": [
+   "Q7915910",
+   "Q337348",
+   "Q55584051"
+  ],
+  "qids_raw": "",
+  "period": "1596-1746",
+  "people": "Matoaka (Pocahontas) IS in the tree (I24060757899) -> Thomas Rolfe b.1615 -> Jane Rolfe b.1650 -> John Bolling b.1676",
+  "headline": "Not proximity but descent: the Powhatan ancestor",
+  "analysis": "Here the relationship is not settlement near a nation — the family descends from one of its people, and the descent is documented (Patterson-style corroboration via the Varina Farms article naming Jane Rolfe and John Bolling). Matoaka (born Amonute, known as Pocahontas, baptized Rebecca; c.1596-1617) was a Powhatan woman, daughter of Wahunsenacawh, the Mamanatowick of Tsenacommacah — a network of some thirty Algonquian-speaking polities across Tidewater Virginia. The sourced record is harder than the romance: she was captured and held for ransom by English colonists in 1613, converted and married John Rolfe during captivity in 1614, and died at Gravesend in 1617, aged about 21. Her son Thomas Rolfe (b.1615, in this tree) returned to Virginia; the family's Varina, Charles City and Conjurers Neck plantations all sat within Tsenacommacah, in the generation after the 1622 war ended Henricus. Her story is among the most mythologized in North America — this layer records the documented facts and the descent, nothing more.",
+  "status": "descent documented in tree + Varina article; biography per Wikipedia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pocahontas",
+   "https://en.wikipedia.org/wiki/Varina_Farms"
+  ]
+ },
+ {
+  "key": "indigenous-mikmaki-wabanaki",
+  "kind": "indigenous",
+  "qids": [
+   "Q1018711",
+   "Q203403",
+   "Q7660041",
+   "Q7492719"
+  ],
+  "qids_raw": "",
+  "period": "1725-1950",
+  "people": "Hector settlers (1773) at Piktuk; Planter/Loyalist lines at Menahkwesk/Saint John and the Wolastoq valley; Burns line at Cape Breton",
+  "headline": "Mi'kma'ki and the Wabanaki homelands under the Peace and Friendship Treaties",
+  "analysis": "Every Maritime place in the tree carries its Mi'kmaw or Wolastoqey name in the sources: Pictou is Piktuk ('explosive place'), part of the Mi'kma'ki district of Epekwitk aq Piktuk; Sydney Mines is Klmuejuapskwe'katik, 'place of the coal'; Saint John harbour is Menahkwesk, home ground of the Wolastoqiyik 'who continue to reside in and around the city,' with Passamaquoddy territory on the Fundy shore — all Wabanaki Confederacy. The legal frame differs fundamentally from New England: the Peace and Friendship Treaties (1725-1779, including the Halifax Treaties of 1760-61 with the Mi'kmaq) were negotiated 'to reaffirm the peace... and to facilitate trade' — not land cessions — and they remain in effect today. The family's Hector landing (1773), the Planter farms on the lower Wolastoq/St. John (Sheffield, 1760s-80s), the Loyalist city (1783-85), and the Cape Breton coal towns all sit on that never-ceded ground. Patterson's own account of the Hector arrival records the settlers invoking the Highlanders' Quebec service to intimidate the Mi'kmaq — and his own conclusion that the rumoured 'plot' was invented.",
+  "status": "wiki-mined (place articles + Peace and Friendship Treaties) + Patterson 1877",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Peace_and_Friendship_Treaties",
+   "https://en.wikipedia.org/wiki/Pictou",
+   "https://en.wikipedia.org/wiki/Saint_John,_New_Brunswick",
+   "https://en.wikipedia.org/wiki/Sydney_Mines"
+  ]
+ },
+ {
+  "key": "indigenous-st-lawrence",
+  "kind": "indigenous",
+  "qids": [
+   "Q142092",
+   "Q3571458",
+   "Q3477842",
+   "Q25080132"
+  ],
+  "qids_raw": "",
+  "period": "1647-1794",
+  "people": "French-Canadian lines at La Prairie (1741-70), Yamaska (1751-94), Lotbinière and Portneuf (1674-1765)",
+  "headline": "Kentaké, Kahnawake and Odanak: the family's seigneuries among mission communities",
+  "analysis": "The Jesuit seigneurie where the Leriger/Barault line lived was Kentaké — 'at the prairie' in the Kanien'kehá:ka (Mohawk) language, the name recorded in 1668 — and the La Prairie article notes it is where the story of Kateri Tekakwitha, the first North American Indigenous saint, took place. Today's Kanien'kehá:ka community of Kahnawake lies immediately upriver of La Prairie. At Yamaska (family births 1751-94), the neighbouring community is Odanak — the Abenaki First Nation at the mouth of the Saint-François, whose people had absorbed Wabanaki refugees from the New England wars; the same river country had earlier been home to the St. Lawrence Iroquoians, whose fortified villages were gone by the end of the 16th century. The censitaire farms at Lotbinière and Portneuf sat on the same corridor. Note the 1691 Schuyler raid at La Prairie in [[place-laprairie]] — the seigneurie was itself a battleground of the Anglo-Haudenosaunee wars.",
+  "status": "wiki-mined (La Prairie, Odanak)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/La_Prairie,_Quebec",
+   "https://en.wikipedia.org/wiki/Odanak"
+  ]
+ },
+ {
+  "key": "indigenous-michigan-gap",
+  "kind": "indigenous",
+  "qids": [
+   "Q5388344"
+  ],
+  "qids_raw": "",
+  "period": "1790-1844",
+  "people": "Brown/Lemarey corridor at Erie Township, 1804-1844",
+  "headline": "Erie Township: a Métis-founded settlement — and an honest research gap",
+  "analysis": "The one documented Indigenous connection in the sources at hand: Erie 'was started in 1790 by Métis people moving south from Monroe,' with the log church of St. Joseph sur la Baie Miami — the family's French-Canadian line joined a Métis-founded francophone community. Which First Nations' homelands Monroe County occupies (the region's Anishinaabe peoples — Potawatomi, Odawa, Ojibwe — and Wyandot are the candidates), and how the 1830s removal era touched this specific township while the family lived there, is NOT stated in the articles mined so far. Recorded as a gap to research rather than filled by inference — Michigan treaty maps and Monroe County histories would answer it.",
+  "status": "partial — Métis founding sourced; nation identification flagged as open",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Erie_Township,_Michigan"
+  ]
+ },
+ {
+  "key": "indigenous-dakota-minnesota",
+  "kind": "indigenous",
+  "qids": [
+   "Q20707870",
+   "Q1931467"
+  ],
+  "qids_raw": "",
+  "period": "1851-1870s",
+  "people": "Brown/Lemarey corridor at Oshawa Twp & St. Peter, Nicollet Co. — present by 1870 (Annie Marie Brown b.1870 Oshawa, gen 5)",
+  "headline": "The Dakota homeland: Traverse des Sioux, the 1862 war, and the exile that preceded the family",
+  "analysis": "The family's Minnesota townships sit at the exact centre of the Dakota dispossession the user named. The Treaty of Traverse des Sioux was signed 23 July 1851 AT the family's later doorstep (Traverse des Sioux/St. Peter): the Sisseton and Wahpeton Dakota ceded 21 million acres for $1,665,000 — after Governor Ramsey's initial offer of under three cents an acre, and with much of the payment diverted to traders' claimed 'Indian debts.' Eleven years later the US-Dakota War of 1862 ran up this same Minnesota River valley. Its aftermath: 38 Dakota men hanged at Mankato on 26 December 1862, the largest one-day mass execution in US history; Congress abolished the Dakota and Ho-Chunk reservations; in May 1863 the eastern Dakota were exiled from Minnesota, the state confiscating and selling their remaining land; Ramsey had called for the Dakota to 'be exterminated or driven forever beyond the borders of the state.' The family's corridor arrived into that emptied valley — documented at Oshawa township by Annie Marie Brown's 1870 birth, within eight years of the exile. Their farms were possible because of it.",
+  "status": "wiki-mined (Dakota War of 1862, Treaty of Traverse des Sioux)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dakota_War_of_1862",
+   "https://en.wikipedia.org/wiki/Treaty_of_Traverse_des_Sioux"
+  ]
+ },
+ {
+  "key": "indigenous-prairies-treaties",
+  "kind": "indigenous",
+  "qids": [
+   "Q4683624",
+   "Q2123",
+   "Q10566"
+  ],
+  "qids_raw": "",
+  "period": "1874-present",
+  "people": "Hart line at Regina (from Kirkoswald); Cliffords at Admiral (Gerard b.1921); Cameron b.2014 Saskatoon",
+  "headline": "Treaty 4 and Treaty 6 lands: homesteads one generation after the clearing",
+  "analysis": "Admiral and Regina sit in Treaty 4 territory (the Qu'Appelle Treaty, first signed 15 Sept 1874 with Cree and Saulteaux nations, covering most of southern Saskatchewan — negotiated after Rupert's Land was sold to Canada 'without the Indigenous peoples whose traditional territories were sold' being included). Saskatoon is Treaty 6 territory (1876, Plains and Woods Cree): its distinctive clauses — the medicine chest, and 'protection from famine and pestilence' — were negotiated by chiefs facing starvation after the bison collapse and the 1870-74 smallpox epidemic. What followed is documented in James Daschuk's 'Clearing the Plains' (2013): federal policies 'designed to displace Indigenous populations from their traditional territories to make way for the settlement of the Prairies, including policies that amounted to forced starvation,' with Macdonald himself implicated — Daschuk calls the process ethnic cleansing and genocide. The family's homesteads (Regina by the 1890s, Admiral by the 1910s) belong to the settlement wave those policies cleared the way for; Wanuskewin, just outside Cameron's birth city, holds 6,000 years of Northern Plains Indigenous history. The 1885 North-West Resistance context is in [[place-saskatoon]].",
+  "status": "wiki-mined (Treaty 4, Treaty 6, Clearing the Plains)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Treaty_4",
+   "https://en.wikipedia.org/wiki/Treaty_6",
+   "https://en.wikipedia.org/wiki/Clearing_the_Plains"
+  ]
+ },
+ {
+  "key": "indigenous-residential-schools",
+  "kind": "indigenous",
+  "qids": [],
+  "qids_raw": "",
+  "period": "1880s-1996",
+  "people": "the family's entire western-Canadian residence (Regina 1890s -> Saskatoon 2014+) falls inside the system's operating years",
+  "headline": "The residential school system operated throughout the family's Canadian West",
+  "analysis": "Basic awareness, as the user asked: across more than 160 years, around 150,000 First Nations, Métis and Inuit children were taken into residential schools; physical and sexual abuse are documented; the Truth and Reconciliation Commission (2015) named the system a cultural genocide, the House of Commons and Pope Francis (2022) have since used the word genocide, and identification of unmarked graves at former school sites is ongoing. The last school closed in 1996 — within living memory of everyone in the tree's recent generations. Every prairie and BC community the family lived in existed alongside this system; the TRC's reports and the National Centre for Truth and Reconciliation are the sources to consult beyond this one-paragraph awareness note. UPGRADED with the Orlandini georeferenced dataset (Locations of Indian Residential Schools in Canada, York University, DOI 10.5683/SP2/FJG5TG; 181 school-location records; copy in context/irs_locations/): named schools near the family's homes, with era overlap. REGINA: the Regina Indian Industrial School (Presbyterian, 1891-1910) stood 6 km from the family's Regina addresses, operating through the exact years the Kirkoswald Harts arrived and Alexander Hart was born (1916 - just after its closure); Lebret/Qu'Appelle (1884-1998, Wa-Pii Moos-toosis) was 72 km. MAITLAND NS: Shubenacadie (Roman Catholic, 1929-1967, at Sipekne'katik) — the only residential school in the Maritimes — was 26 km from the Burns family's Maitland and Maple Grove homes, in operation throughout their residence; Mi'kmaw children from across the region were taken there. SASKATOON: St. Michael's at Duck Lake (1894-1996, Beardy's & Okemasis Willow Cree First Nation) 80 km, still operating when the family's Saskatoon era began. WHITE ROCK: St. Mary's Mission (1867-1984, Pekw'xe:yles) and St. Paul's North Vancouver (1899-1959, Eslha7an) both ~40 km, St. Mary's open for the first three decades of the Clifford household's residence. Admiral SK had no school within 250 km — recorded as measured, not assumed.",
+  "status": "wiki-mined (system overview only; see TRC/NCTR for the record itself)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Canadian_Indian_residential_school_system",
+   "https://doi.org/10.5683/SP2/FJG5TG"
+  ]
+ },
+ {
+  "key": "indigenous-semiahmoo",
+  "kind": "indigenous",
+  "qids": [
+   "Q629056"
+  ],
+  "qids_raw": "",
+  "period": "1791-present",
+  "people": "Clifford household in White Rock, 1950s-1980s (Rodney, Phyllis d.2018 White Rock)",
+  "headline": "White Rock beside the Semiahmoo: a nation at its smallest while the family lived there",
+  "analysis": "White Rock's waterfront was Semiahmoo (Coast Salish) home ground — permanent encampments stood at both ends of the present city's shore between first European contact (1791) and the 1850s, within Straits Salish territory running from Boundary Bay to Birch Bay. The Semiahmoo First Nation's reserve is today sandwiched between White Rock's boundary and the Canada-US border. The documented population line is stark: about 300 people in 1790; 250 by 1854 after smallpox and warfare; 38 members in 1909; 28 in 1963; 25 in 1971 — the very decades the Clifford household lived in White Rock correspond to the nation's smallest recorded numbers. The Semiahmoo people remain, one of the smallest First Nations in the region.",
+  "status": "wiki-mined (White Rock, Semiahmoo First Nation)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/White_Rock,_British_Columbia",
+   "https://en.wikipedia.org/wiki/Semiahmoo_First_Nation"
+  ]
+ },
+ {
+  "key": "era-education-contrast",
+  "kind": "era",
+  "qids": [],
+  "qids_raw": "",
+  "period": "1870s-present",
+  "people": "Burpee/Bridges educators -> Jeanette (nurse) -> Colin B. Mackay (UNB president) & Janet -> Alexander Hendry Hart QC -> the present generations; continuing: father (school principal), wife (two MAs, City of Saskatoon), the user (historian)",
+  "headline": "Two systems called school: the family ladder and the parallel institution",
+  "analysis": "The user's observation, which this row exists to hold: from at least the Burpee/Bridges generation onward, this family's story is one of social mobility through education — while in the same country, in the same decades, schooling was the instrument of the residential system the TRC named a cultural genocide. The documented ladder runs in one unbroken line from the layer's own rows: Henry Seabury Bridges grew up on the family's Planter farm at Sheffield on the St. John River (see place-sheffield-parish-nb — the farms the family reached from Rowley, Marblehead and Haverhill), took his degrees (B.A., M.A., Ph.D., LL.D.; family recollection says Oxford or Cambridge — institution unverified), and became Professor of Classics at UNB 1881-95 — living on the campus, where his daughter Jeanette was born in 1889 (family-confirmed; tree: b. Fredericton 20 Aug 1889) — then Superintendent of Saint John city schools 1896-1926; his brother Hedley Vicars Burpee Bridges, Principal of the Provincial Normal School 1906-33, trainer of New Brunswick's teachers — UNB's Bridges House is named for them both. Henry's daughter Jeanette trained as a nurse (WWI service); her son Colin B. Mackay (UNB '42, UBC law) was president of UNB 1953-69, Canada's youngest, growing it from 800 to 5,000 students — with the honest caveat (user, 2026-07-15) that his path ran through privilege as much as schooling: he was grandson of William Malcolm Mackay, the Liverpool-born Saint John lumber baron and one of New Brunswick's richest men (the same 'McKay brothers of Liverpool' Patterson traced to the Hector veteran), and the presidency came via family networks — Beaverbrook chose him 'over the objections of many.' What he did with it is the other half: he was a champion of education as social mobility in Canada and in Africa. So the ladder is not a pure meritocratic story — inherited wealth built some rungs — which only sharpens the underlying contrast this row exists to hold; her daughter Janet married Alexander Hendry Hart QC — Regina-born son of a Scottish-immigrant engineer in the oil sector back when that was a working-class trade (Alexander Hart b.1883 Lanark, gen 4), he went through university and law school, took silk, and rose to vice-president of CN Rail (user, 2026-07-15). Laura Louise Burpee taught as far afield as South Africa (1935 crossing in the tree). And the pattern continues in the living generations on BOTH sides (user, 2026-07-15): his father — raised in the working-class household of the D-Day veteran and the war bride — became an elementary school principal; his mother came from the same Mackay wealth background as Colin B. — though not wealthy enough to be spared working — and both his parents were teachers/principals with a great deal of university between them, so the user's own upbringing was professional-class, not working-class: he is precise about which rungs were his family's climbing and which were already built. He works as a university historian; his wife, from a working-class Burns household out of the Cape Breton coal towns, holds two master's degrees and serves in management at the City of Saskatoon — the freshest first-generation climb in the family is hers. Her mother achieved a university degree out of a very working-class upbringing. (user, 2026-07-15) His father's brother Wayne (Victor) Clifford rose to be a top official in the Alberta government — four children of that one working-class White Rock household between them producing a principal, a senior official, and their children's degrees beyond. All of it through public education. The timeline against the other system, from this layer's own rows: while H.S. Bridges superintended Saint John's schools (1896-1926), the Regina Indian Industrial School operated 6 km from the family's Regina homes (1891-1910); while Colin B. Mackay presided over UNB (1953-69), Shubenacadie — the Maritimes' one residential school, 26 km from the Burns farms — ran until 1967, taking Mi'kmaw children from Sipekne'katik and beyond. From the Planter farm at Sheffield to a birth on the university campus to the president's office in three generations — same state, same decades, same word 'school': for one family a ladder, for the nations around them an instrument of removal. The contrast is stated structurally and left there — the other side of it is not this project's story to tell (see indigenous-framing).",
+  "status": "user reflection + sourced family careers (UNB, Wikipedia) + this layer's own IRS rows",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Colin_B._Mackay",
+   "https://lib.unb.ca/archives/unbhistory/buildings/bridges-house",
+   "https://doi.org/10.5683/SP2/FJG5TG"
+  ]
+ }
+]

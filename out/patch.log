@@ -1,0 +1,12 @@
+affected place strings: 6 of 1206  (terms: ['isle of wight', 'argyllshire', 'kilninian'])
+
+  review    1ev  Isle of Wight                                -> 2 candidates
+  AUTO     11ev  Kilninian and Kilmore, Argyll, Scotland      -> Q68815839 Kilninian and Kilmore
+  HUMAN     1ev  Kilninian & Kilmore, Argyllshire             -> Q68815839 Kilninian and Kilmore
+  HUMAN     1ev  Kilninian, Argyllshire                       -> Q68815839 Kilninian and Kilmore
+  HUMAN     1ev  Argyllshire                                  -> Q652539 Argyll
+  HUMAN     1ev  Isle of Wight, England                       -> Q9679 Isle of Wight
+
+  re-grounded : 5 auto, 1 review, 0 miss
+  verified set: 470 -> 474 rows
+  wrote out/place_qid_verified.csv

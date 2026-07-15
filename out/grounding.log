@@ -1,0 +1,6 @@
+distinct containers: 480
+  containers 40/480  (52s, 60 queries)
+  containers 80/480  (143s, 149 queries)
+  containers 120/480  (242s, 242 queries)
+  containers 160/480  (382s, 384 queries)
+  containers 200/480  (490s, 480 queries)

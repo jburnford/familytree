@@ -1,0 +1,1362 @@
+{
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"City of Massachusetts\"@en \"Town of Massachusetts\"@en \"Massachusetts Township\"@en \"Massachusetts\"@en \"Massachusetts Parish\"@en \"County of Massachusetts\"@en \"Massachusetts County\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q30 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q771",
+   "coord": "Point(-71.8 42.3)",
+   "itemLabel": "Massachusetts",
+   "desc": "state of the United States of America",
+   "classLabel": "U.S. state"
+  }
+ ],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Minnesota Parish\"@en \"Town of Minnesota\"@en \"County of Minnesota\"@en \"Minnesota Township\"@en \"Minnesota County\"@en \"City of Minnesota\"@en \"Minnesota\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q30 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q1527",
+   "coord": "Point(-94.0 46.0)",
+   "itemLabel": "Minnesota",
+   "desc": "state of the United States of America",
+   "classLabel": "U.S. state"
+  }
+ ],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Essex Parish\"@en \"Essex County\"@en \"County of Essex\"@en \"Essex\"@en \"City of Essex\"@en \"Essex Township\"@en \"Town of Essex\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q771 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q54076",
+   "coord": "Point(-70.970825 42.635475)",
+   "itemLabel": "Essex County",
+   "desc": "county in Massachusetts, United States",
+   "classLabel": "county of Massachusetts"
+  }
+ ],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"County of New Brunswick\"@en \"Town of New Brunswick\"@en \"New Brunswick County\"@en \"City of New Brunswick\"@en \"New Brunswick Township\"@en \"New Brunswick\"@en \"New Brunswick Parish\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q16 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q1965",
+   "coord": "Point(-66.0 46.6)",
+   "itemLabel": "New Brunswick",
+   "desc": "province of Canada",
+   "classLabel": "province of Canada"
+  }
+ ],
+ "cont:United States": {
+  "qid": "Q30",
+  "label": "United States"
+ },
+ "cont:Massachusetts|United States": {
+  "qid": "Q771",
+  "label": "Massachusetts"
+ },
+ "cont:Essex|Massachusetts|United States": {
+  "qid": "Q54076",
+  "label": "Essex County"
+ },
+ "cont:Canada": {
+  "qid": "Q16",
+  "label": "Canada"
+ },
+ "cont:New Brunswick|Canada": {
+  "qid": "Q1965",
+  "label": "New Brunswick"
+ },
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Sunbury\"@en \"Sunbury County\"@en \"County of Sunbury\"@en \"City of Sunbury\"@en \"Sunbury Township\"@en \"Sunbury Parish\"@en \"Town of Sunbury\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q1965 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q3503808",
+   "itemLabel": "Sunbury",
+   "desc": "former federal electoral district in New Brunswick, Canada (1867\u20131896)",
+   "classLabel": "federal electoral district in New Brunswick"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q3503808",
+   "itemLabel": "Sunbury",
+   "desc": "former federal electoral district in New Brunswick, Canada (1867\u20131896)",
+   "classLabel": "federal electoral district of Canada"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q7638970",
+   "itemLabel": "Sunbury",
+   "desc": "former provincial electoral district in New Brunswick, Canada",
+   "classLabel": "electoral unit"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q7638970",
+   "itemLabel": "Sunbury",
+   "desc": "former provincial electoral district in New Brunswick, Canada",
+   "classLabel": "provincial electoral district of New Brunswick"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q543098",
+   "itemLabel": "Sunbury County",
+   "desc": "county in New Brunswick, Canada",
+   "classLabel": "census division of Canada",
+   "coord": "Point(-66.333333333 45.916666666)"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q543098",
+   "itemLabel": "Sunbury County",
+   "desc": "county in New Brunswick, Canada",
+   "classLabel": "county of New Brunswick",
+   "coord": "Point(-66.333333333 45.916666666)"
+  }
+ ],
+ "cont:Sunbury|New Brunswick|Canada": {
+  "qid": "Q543098",
+  "label": "Sunbury County"
+ },
+ "cont:Scotland": {
+  "qid": "Q22",
+  "label": "Scotland"
+ },
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Ayrshire Township\"@en \"City of Ayrshire\"@en \"County of Ayrshire\"@en \"Ayrshire County\"@en \"Ayrshire Parish\"@en \"Town of Ayrshire\"@en \"Ayrshire\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q22 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q793283",
+   "coord": "Point(-4.635836 55.461053)",
+   "itemLabel": "Ayrshire",
+   "desc": "county in Scotland",
+   "classLabel": "shire of Scotland"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q17582099",
+   "itemLabel": "Ayrshire",
+   "desc": "Watsonian vice-county",
+   "classLabel": "vice-county"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q793283",
+   "coord": "Point(-4.635836 55.461053)",
+   "itemLabel": "Ayrshire",
+   "desc": "county in Scotland",
+   "classLabel": "historic county of the United Kingdom"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q793283",
+   "coord": "Point(-4.635836 55.461053)",
+   "itemLabel": "Ayrshire",
+   "desc": "county in Scotland",
+   "classLabel": "registration county"
+  }
+ ],
+ "cont:Ayrshire|Scotland": null,
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"County of Nova Scotia\"@en \"Nova Scotia\"@en \"Nova Scotia Township\"@en \"City of Nova Scotia\"@en \"Nova Scotia County\"@en \"Nova Scotia Parish\"@en \"Town of Nova Scotia\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q16 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q1952",
+   "coord": "Point(-63.0 45.0)",
+   "itemLabel": "Nova Scotia",
+   "desc": "province of Canada",
+   "classLabel": "province of Canada"
+  }
+ ],
+ "cont:Nova Scotia|Canada": {
+  "qid": "Q1952",
+  "label": "Nova Scotia"
+ },
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"City of Hants\"@en \"Hants Township\"@en \"Hants County\"@en \"Town of Hants\"@en \"Hants\"@en \"Hants Parish\"@en \"County of Hants\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q1952 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q5651307",
+   "itemLabel": "Hants",
+   "desc": "former provincial electoral district in Nova Scotia, Canada (1933-1949)",
+   "classLabel": "provincial electoral district of Nova Scotia"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q3127085",
+   "itemLabel": "Hants",
+   "desc": "former federal electoral district in Nova Scotia, Canada (1867\u20131925)",
+   "classLabel": "federal electoral district in Nova Scotia"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q3127085",
+   "itemLabel": "Hants",
+   "desc": "former federal electoral district in Nova Scotia, Canada (1867\u20131925)",
+   "classLabel": "federal electoral district of Canada"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q2630239",
+   "itemLabel": "Hants County",
+   "desc": "county in the Canadian province of Nova Scotia",
+   "classLabel": "region",
+   "coord": "Point(-63.9 45.1)"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q2630239",
+   "itemLabel": "Hants County",
+   "desc": "county in the Canadian province of Nova Scotia",
+   "classLabel": "county of Nova Scotia",
+   "coord": "Point(-63.9 45.1)"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q2630239",
+   "itemLabel": "Hants County",
+   "desc": "county in the Canadian province of Nova Scotia",
+   "classLabel": "census division of Canada",
+   "coord": "Point(-63.9 45.1)"
+  }
+ ],
+ "cont:Hants|Nova Scotia|Canada": {
+  "qid": "Q2630239",
+  "label": "Hants County"
+ },
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Rowley County\"@en \"City of Rowley\"@en \"Town of Rowley\"@en \"County of Rowley\"@en \"Rowley Township\"@en \"Rowley\"@en \"Rowley Parish\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131+ wd:Q54076 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q7372222",
+   "coord": "Point(-70.8772 42.7186)",
+   "itemLabel": "Rowley",
+   "desc": "census-designated place in Essex County, Massachusetts",
+   "classLabel": "unincorporated community"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q2302509",
+   "coord": "Point(-70.879166666 42.716666666)",
+   "itemLabel": "Rowley",
+   "desc": "town in Essex County, Massachusetts, United States of America",
+   "classLabel": "New England town"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q7372222",
+   "coord": "Point(-70.8772 42.7186)",
+   "itemLabel": "Rowley",
+   "desc": "census-designated place in Essex County, Massachusetts",
+   "classLabel": "census-designated place in the United States"
+  }
+ ],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"County of Rowley\"@en \"Town of Rowley\"@en \"Rowley\"@en \"Rowley County\"@en \"Rowley Township\"@en \"Rowley Parish\"@en \"City of Rowley\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131+ wd:Q54076 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q7372222",
+   "coord": "Point(-70.8772 42.7186)",
+   "itemLabel": "Rowley",
+   "desc": "census-designated place in Essex County, Massachusetts",
+   "classLabel": "unincorporated community"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q2302509",
+   "coord": "Point(-70.879166666 42.716666666)",
+   "itemLabel": "Rowley",
+   "desc": "town in Essex County, Massachusetts, United States of America",
+   "classLabel": "New England town"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q7372222",
+   "coord": "Point(-70.8772 42.7186)",
+   "itemLabel": "Rowley",
+   "desc": "census-designated place in Essex County, Massachusetts",
+   "classLabel": "census-designated place in the United States"
+  }
+ ],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Town of Barnstable\"@en \"Barnstable County\"@en \"Barnstable\"@en \"Barnstable Parish\"@en \"City of Barnstable\"@en \"County of Barnstable\"@en \"Barnstable Township\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q771 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q4861946",
+   "coord": "Point(-70.303055555 41.701416666)",
+   "itemLabel": "Barnstable",
+   "desc": "village in Massachusetts, United States of America",
+   "classLabel": "unincorporated community"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q4861946",
+   "coord": "Point(-70.303055555 41.701416666)",
+   "itemLabel": "Barnstable",
+   "desc": "village in Massachusetts, United States of America",
+   "classLabel": "village in the United States"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q54089",
+   "coord": "Point(-70.301811 41.698997)",
+   "itemLabel": "Barnstable County",
+   "desc": "county in Massachusetts, United States",
+   "classLabel": "county of Massachusetts"
+  }
+ ],
+ "cont:Barnstable|Massachusetts|United States": null,
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Town of Barnstable\"@en \"Barnstable County\"@en \"Barnstable\"@en \"Barnstable Parish\"@en \"City of Barnstable\"@en \"County of Barnstable\"@en \"Barnstable Township\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131+ wd:Q771 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q4861946",
+   "coord": "Point(-70.303055555 41.701416666)",
+   "itemLabel": "Barnstable",
+   "desc": "village in Massachusetts, United States of America",
+   "classLabel": "unincorporated community"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q4861946",
+   "coord": "Point(-70.303055555 41.701416666)",
+   "itemLabel": "Barnstable",
+   "desc": "village in Massachusetts, United States of America",
+   "classLabel": "village in the United States"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q54089",
+   "coord": "Point(-70.301811 41.698997)",
+   "itemLabel": "Barnstable County",
+   "desc": "county in Massachusetts, United States",
+   "classLabel": "county of Massachusetts"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q808535",
+   "coord": "Point(-70.3 41.7)",
+   "itemLabel": "Barnstable",
+   "desc": "town in Massachusetts, United States",
+   "classLabel": "New England town"
+  }
+ ],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Plymouth Township\"@en \"Plymouth Parish\"@en \"County of Plymouth\"@en \"Town of Plymouth\"@en \"Plymouth\"@en \"Plymouth County\"@en \"City of Plymouth\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q771 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q54086",
+   "coord": "Point(-70.818954 41.978878)",
+   "itemLabel": "Plymouth County",
+   "desc": "county in Massachusetts, United States",
+   "classLabel": "county of Massachusetts"
+  }
+ ],
+ "cont:Plymouth|Massachusetts|United States": {
+  "qid": "Q54086",
+  "label": "Plymouth County"
+ },
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Scituate Township\"@en \"Scituate\"@en \"Town of Scituate\"@en \"County of Scituate\"@en \"City of Scituate\"@en \"Scituate Parish\"@en \"Scituate County\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131+ wd:Q54086 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q7434110",
+   "coord": "Point(-70.7339 42.1892)",
+   "itemLabel": "Scituate",
+   "desc": "census-designated place in Plymouth County, Massachusetts",
+   "classLabel": "unincorporated community"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q7434110",
+   "coord": "Point(-70.7339 42.1892)",
+   "itemLabel": "Scituate",
+   "desc": "census-designated place in Plymouth County, Massachusetts",
+   "classLabel": "census-designated place in the United States"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q2415936",
+   "coord": "Point(-70.726388888 42.195833333)",
+   "itemLabel": "Scituate",
+   "desc": "seacoast town in Plymouth County, Massachusetts",
+   "classLabel": "town in the United States"
+  }
+ ],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Bristol Parish\"@en \"City of Bristol\"@en \"Bristol Township\"@en \"Town of Bristol\"@en \"Bristol County\"@en \"County of Bristol\"@en \"Bristol\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q771 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q54082",
+   "coord": "Point(-71.09 41.75)",
+   "itemLabel": "Bristol County",
+   "desc": "county in Massachusetts, United States",
+   "classLabel": "county of Massachusetts"
+  }
+ ],
+ "cont:Bristol|Massachusetts|United States": {
+  "qid": "Q54082",
+  "label": "Bristol County"
+ },
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Freetown\"@en \"County of Freetown\"@en \"Town of Freetown\"@en \"Freetown County\"@en \"Freetown Parish\"@en \"Freetown Township\"@en \"City of Freetown\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131+ wd:Q54082 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q304284",
+   "coord": "Point(-71.027222222 41.772777777)",
+   "itemLabel": "Freetown",
+   "desc": "town in Massachusetts",
+   "classLabel": "New England town"
+  }
+ ],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Town of Sheffield\"@en \"Sheffield County\"@en \"City of Sheffield\"@en \"Sheffield Township\"@en \"Sheffield\"@en \"Sheffield Parish\"@en \"County of Sheffield\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131+ wd:Q543098 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q7492719",
+   "coord": "Point(-66.2224 45.9955)",
+   "itemLabel": "Sheffield Parish",
+   "desc": "parish in New Brunswick, Canada",
+   "classLabel": "parish of New Brunswick"
+  }
+ ],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Saint John County\"@en \"County of Saint John County\"@en \"Saint John County Township\"@en \"Saint John County County\"@en \"Saint John County Parish\"@en \"City of Saint John County\"@en \"Town of Saint John County\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q1965 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q1786989",
+   "coord": "Point(-66.0 45.3)",
+   "itemLabel": "Saint John County",
+   "desc": "county in New Brunswick, Canada",
+   "classLabel": "census division of Canada"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q1786989",
+   "coord": "Point(-66.0 45.3)",
+   "itemLabel": "Saint John County",
+   "desc": "county in New Brunswick, Canada",
+   "classLabel": "county of New Brunswick"
+  }
+ ],
+ "cont:Saint John County|New Brunswick|Canada": {
+  "qid": "Q1786989",
+  "label": "Saint John County"
+ },
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Saint John County\"@en \"County of Saint John\"@en \"Town of Saint John\"@en \"Saint John Parish\"@en \"Saint John Township\"@en \"Saint John\"@en \"City of Saint John\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131+ wd:Q1786989 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q203403",
+   "coord": "Point(-66.0628 45.2796)",
+   "itemLabel": "Saint John",
+   "desc": "city in New Brunswick, Canada",
+   "classLabel": "city in New Brunswick"
+  }
+ ],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Saint John County\"@en \"County of Saint John\"@en \"Town of Saint John\"@en \"Saint John Parish\"@en \"Saint John Township\"@en \"Saint John\"@en \"City of Saint John\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131+ wd:Q1965 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q136528703",
+   "itemLabel": "Saint John",
+   "desc": "former federal electoral district in New Brunswick, Canada (1979\u20131988)",
+   "classLabel": "federal electoral district in New Brunswick"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q136528703",
+   "itemLabel": "Saint John",
+   "desc": "former federal electoral district in New Brunswick, Canada (1979\u20131988)",
+   "classLabel": "federal electoral district of Canada"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q60882735",
+   "itemLabel": "Saint John",
+   "desc": "Meteorological Service of Canada's station for Saint John (MSC ID: 8104800), New Brunswick, Canada",
+   "classLabel": "weather station",
+   "coord": "Point(-66.08 45.28)"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q21854796",
+   "itemLabel": "Saint John",
+   "desc": "provincial electoral district in New Brunswick, Canada",
+   "classLabel": "provincial electoral district of New Brunswick"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q1786989",
+   "itemLabel": "Saint John County",
+   "desc": "county in New Brunswick, Canada",
+   "classLabel": "census division of Canada",
+   "coord": "Point(-66.0 45.3)"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q1786989",
+   "itemLabel": "Saint John County",
+   "desc": "county in New Brunswick, Canada",
+   "classLabel": "county of New Brunswick",
+   "coord": "Point(-66.0 45.3)"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q3463895",
+   "itemLabel": "Saint John",
+   "desc": "former federal electoral district in New Brunswick, Canada (1988\u20132015)",
+   "classLabel": "federal electoral district in New Brunswick"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q203403",
+   "itemLabel": "Saint John",
+   "desc": "city in New Brunswick, Canada",
+   "classLabel": "city in New Brunswick",
+   "coord": "Point(-66.0628 45.2796)"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q3463895",
+   "itemLabel": "Saint John",
+   "desc": "former federal electoral district in New Brunswick, Canada (1988\u20132015)",
+   "classLabel": "federal electoral district of Canada"
+  }
+ ],
+ "cont:England": {
+  "qid": "Q21",
+  "label": "England"
+ },
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"County of London\"@en \"City of London\"@en \"Town of London\"@en \"London County\"@en \"London Parish\"@en \"London Township\"@en \"London\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q21 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q23939248",
+   "coord": "Point(-0.083333333 51.483333333)",
+   "itemLabel": "London",
+   "desc": "region of England containing the City of London and the rest of Greater London",
+   "classLabel": "region of England"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q23939248",
+   "coord": "Point(-0.083333333 51.483333333)",
+   "itemLabel": "London",
+   "desc": "region of England containing the City of London and the rest of Greater London",
+   "classLabel": "ITL 1 statistical regions of England"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q1137312",
+   "coord": "Point(-0.0922 51.5155)",
+   "itemLabel": "County of London",
+   "desc": "county of England between 1889 and 1965",
+   "classLabel": "ceremonial county of England"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q1137312",
+   "coord": "Point(-0.0922 51.5155)",
+   "itemLabel": "County of London",
+   "desc": "county of England between 1889 and 1965",
+   "classLabel": "former administrative territorial entity"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q1137312",
+   "coord": "Point(-0.0922 51.5155)",
+   "itemLabel": "County of London",
+   "desc": "county of England between 1889 and 1965",
+   "classLabel": "county council area"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q1137312",
+   "coord": "Point(-0.0922 51.5155)",
+   "itemLabel": "County of London",
+   "desc": "county of England between 1889 and 1965",
+   "classLabel": "administrative county"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q1137312",
+   "coord": "Point(-0.0922 51.5155)",
+   "itemLabel": "County of London",
+   "desc": "county of England between 1889 and 1965",
+   "classLabel": "historic county of the United Kingdom"
+  }
+ ],
+ "cont:London|England": null,
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Newbury County\"@en \"Newbury\"@en \"Newbury Township\"@en \"County of Newbury\"@en \"Newbury Parish\"@en \"City of Newbury\"@en \"Town of Newbury\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131+ wd:Q54076 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q2302285",
+   "coord": "Point(-70.845833333 42.766666666)",
+   "itemLabel": "Newbury",
+   "desc": "town in Essex County, Massachusetts, United States",
+   "classLabel": "New England town"
+  }
+ ],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"North Dakota\"@en \"City of North Dakota\"@en \"North Dakota Township\"@en \"North Dakota County\"@en \"Town of North Dakota\"@en \"County of North Dakota\"@en \"North Dakota Parish\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q16 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"North Dakota\"@en \"City of North Dakota\"@en \"North Dakota Township\"@en \"North Dakota County\"@en \"Town of North Dakota\"@en \"County of North Dakota\"@en \"North Dakota Parish\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q21 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"North Dakota\"@en \"City of North Dakota\"@en \"North Dakota Township\"@en \"North Dakota County\"@en \"Town of North Dakota\"@en \"County of North Dakota\"@en \"North Dakota Parish\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q22 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"North Dakota\"@en \"City of North Dakota\"@en \"North Dakota Township\"@en \"North Dakota County\"@en \"Town of North Dakota\"@en \"County of North Dakota\"@en \"North Dakota Parish\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q30 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q1207",
+   "coord": "Point(-100.5 47.5)",
+   "itemLabel": "North Dakota",
+   "desc": "state of the United States of America",
+   "classLabel": "U.S. state"
+  }
+ ],
+ "cont:North Dakota": {
+  "qid": "Q1207",
+  "label": "North Dakota"
+ },
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Ramsey County\"@en \"Ramsey\"@en \"County of Ramsey\"@en \"City of Ramsey\"@en \"Town of Ramsey\"@en \"Ramsey Township\"@en \"Ramsey Parish\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q1207 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q48937",
+   "coord": "Point(-98.72 48.25)",
+   "itemLabel": "Ramsey County",
+   "desc": "county in North Dakota, United States",
+   "classLabel": "county of North Dakota"
+  }
+ ],
+ "cont:Ramsey|North Dakota": {
+  "qid": "Q48937",
+  "label": "Ramsey County"
+ },
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"County of Stevens\"@en \"Stevens Township\"@en \"Stevens\"@en \"City of Stevens\"@en \"Town of Stevens\"@en \"Stevens Parish\"@en \"Stevens County\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131+ wd:Q48937 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q969495",
+   "coord": "Point(-98.6144 48.0644)",
+   "itemLabel": "Stevens Township",
+   "desc": "township in the United States",
+   "classLabel": "township in the United States"
+  }
+ ],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Hampshire Township\"@en \"Hampshire County\"@en \"County of Hampshire\"@en \"Town of Hampshire\"@en \"City of Hampshire\"@en \"Hampshire Parish\"@en \"Hampshire\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q21 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [],
+ "cont:Hampshire|England": null,
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"City of Basingstoke\"@en \"Town of Basingstoke\"@en \"Basingstoke Parish\"@en \"Basingstoke Township\"@en \"Basingstoke\"@en \"Basingstoke County\"@en \"County of Basingstoke\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131+ wd:Q21 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q1080350",
+   "coord": "Point(-1.084 51.262)",
+   "itemLabel": "Basingstoke",
+   "desc": "Parliamentary constituency in the United Kingdom, 1885 onwards",
+   "classLabel": "constituency of the House of Commons"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q810196",
+   "coord": "Point(-1.0861976 51.262826)",
+   "itemLabel": "Basingstoke",
+   "desc": "town in Hampshire, England",
+   "classLabel": "big city"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q810196",
+   "coord": "Point(-1.0861976 51.262826)",
+   "itemLabel": "Basingstoke",
+   "desc": "town in Hampshire, England",
+   "classLabel": "small town"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q810185",
+   "coord": "Point(-1.111 51.256)",
+   "itemLabel": "Basingstoke and Deane",
+   "desc": "local government district with borough status in Hampshire, England",
+   "classLabel": "borough in the United Kingdom"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q810185",
+   "coord": "Point(-1.111 51.256)",
+   "itemLabel": "Basingstoke and Deane",
+   "desc": "local government district with borough status in Hampshire, England",
+   "classLabel": "non-metropolitan district"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q810196",
+   "coord": "Point(-1.0861976 51.262826)",
+   "itemLabel": "Basingstoke",
+   "desc": "town in Hampshire, England",
+   "classLabel": "unparished area"
+  }
+ ],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Kirkoswald Parish\"@en \"Town of Kirkoswald\"@en \"County of Kirkoswald\"@en \"Kirkoswald\"@en \"Kirkoswald Township\"@en \"City of Kirkoswald\"@en \"Kirkoswald County\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131+ wd:Q22 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q68815976",
+   "coord": "Point(-4.771282753 55.31978846)",
+   "itemLabel": "Kirkoswald",
+   "desc": "Scottish parish in South Ayrshire, Scotland, UK",
+   "classLabel": "civil parish"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q6415798",
+   "coord": "Point(-4.76667 55.33)",
+   "itemLabel": "Kirkoswald",
+   "desc": "village in South Ayrshire, Scotland, UK",
+   "classLabel": "village"
+  }
+ ],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"City of Quebec\"@en \"Quebec Parish\"@en \"Quebec County\"@en \"Quebec Township\"@en \"Quebec\"@en \"County of Quebec\"@en \"Town of Quebec\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q16 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q176",
+   "coord": "Point(-72.0 52.0)",
+   "itemLabel": "Quebec",
+   "desc": "province of Canada",
+   "classLabel": "province of Canada"
+  }
+ ],
+ "cont:Quebec|Canada": {
+  "qid": "Q176",
+  "label": "Quebec"
+ },
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Yamaska Township\"@en \"County of Yamaska\"@en \"Yamaska Parish\"@en \"Yamaska County\"@en \"Town of Yamaska\"@en \"City of Yamaska\"@en \"Yamaska\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131+ wd:Q176 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q3571458",
+   "itemLabel": "Yamaska",
+   "desc": "municipality in Mont\u00e9r\u00e9gie, Quebec, Canada",
+   "classLabel": "municipality",
+   "coord": "Point(-72.916666666 46.008055555)"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q3571456",
+   "itemLabel": "Yamaska",
+   "desc": "former federal electoral district in Quebec, Canada (1867\u20131935)",
+   "classLabel": "federal electoral district of Canada"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q3571456",
+   "itemLabel": "Yamaska",
+   "desc": "former federal electoral district in Quebec, Canada (1867\u20131935)",
+   "classLabel": "federal electoral district in Quebec"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q113069289",
+   "itemLabel": "Yamaska",
+   "desc": "post office in Yamaska, Quebec, Canada",
+   "classLabel": "post office",
+   "coord": "Point(-72.914444444 46.004722222)"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q3571457",
+   "itemLabel": "Yamaska",
+   "desc": "former provincial electoral district in Quebec, Canada",
+   "classLabel": "provincial electoral district of Quebec",
+   "coord": "Point(-72.808 46.089)"
+  }
+ ],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Saint John City\"@en \"County of Saint John City\"@en \"Town of Saint John City\"@en \"Saint John City Township\"@en \"City of Saint John City\"@en \"Saint John City County\"@en \"Saint John City Parish\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131+ wd:Q1965 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Saint John City\"@en \"County of Saint John City\"@en \"Town of Saint John City\"@en \"Saint John City Township\"@en \"City of Saint John City\"@en \"Saint John City County\"@en \"Saint John City Parish\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131+ wd:Q16 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Ipswich Parish\"@en \"Ipswich\"@en \"Ipswich Township\"@en \"Town of Ipswich\"@en \"County of Ipswich\"@en \"City of Ipswich\"@en \"Ipswich County\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131+ wd:Q54076 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q6065497",
+   "coord": "Point(-70.8378 42.6794)",
+   "itemLabel": "Ipswich",
+   "desc": "census-designated place in Essex County, Massachusetts",
+   "classLabel": "unincorporated community"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q376786",
+   "coord": "Point(-70.841666666 42.679166666)",
+   "itemLabel": "Ipswich",
+   "desc": "town in Essex County, Massachusetts, United States",
+   "classLabel": "New England town"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q6065497",
+   "coord": "Point(-70.8378 42.6794)",
+   "itemLabel": "Ipswich",
+   "desc": "census-designated place in Essex County, Massachusetts",
+   "classLabel": "census-designated place in the United States"
+  }
+ ],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"County of Plympton\"@en \"Plympton\"@en \"Plympton County\"@en \"Plympton Parish\"@en \"Town of Plympton\"@en \"City of Plympton\"@en \"Plympton Township\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131+ wd:Q54086 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q2536988",
+   "coord": "Point(-70.815 41.952777777)",
+   "itemLabel": "Plympton",
+   "desc": "town in Massachusetts, United States",
+   "classLabel": "town in the United States"
+  }
+ ],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Shropshire Parish\"@en \"Town of Shropshire\"@en \"Shropshire County\"@en \"County of Shropshire\"@en \"City of Shropshire\"@en \"Shropshire Township\"@en \"Shropshire\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q21 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q17581864",
+   "itemLabel": "Shropshire",
+   "desc": "Watsonian vice-county",
+   "classLabel": "vice-county"
+  }
+ ],
+ "cont:Shropshire|England": {
+  "qid": "Q17581864",
+  "label": "Shropshire"
+ },
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"County of Wellington\"@en \"Wellington Parish\"@en \"Wellington Township\"@en \"Wellington County\"@en \"City of Wellington\"@en \"Town of Wellington\"@en \"Wellington\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131+ wd:Q17581864 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"County of Kent\"@en \"Kent County\"@en \"Town of Kent\"@en \"Kent Parish\"@en \"Kent\"@en \"City of Kent\"@en \"Kent Township\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q21 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [],
+ "cont:Kent|England": null,
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Rochester Parish\"@en \"County of Rochester\"@en \"Rochester County\"@en \"City of Rochester\"@en \"Rochester Township\"@en \"Rochester\"@en \"Town of Rochester\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131+ wd:Q54086 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q1118954",
+   "coord": "Point(-70.820555555 41.731666666)",
+   "itemLabel": "Rochester",
+   "desc": "town in Plymouth County, Massachusetts, United States",
+   "classLabel": "town in the United States"
+  }
+ ],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"City of Lancashire\"@en \"Lancashire Township\"@en \"County of Lancashire\"@en \"Town of Lancashire\"@en \"Lancashire Parish\"@en \"Lancashire\"@en \"Lancashire County\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q21 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q23077",
+   "coord": "Point(-2.6 53.8)",
+   "itemLabel": "Lancashire",
+   "desc": "ceremonial county in North-West England, United Kingdom",
+   "classLabel": "ceremonial county of England"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q67311452",
+   "coord": "Point(-2.659903989 53.777825134)",
+   "itemLabel": "Lancashire",
+   "desc": "historic county of England",
+   "classLabel": "historic county of England"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q67311452",
+   "coord": "Point(-2.659903989 53.777825134)",
+   "itemLabel": "Lancashire",
+   "desc": "historic county of England",
+   "classLabel": "county palatine"
+  }
+ ],
+ "cont:Lancashire|England": null,
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Liverpool\"@en \"Liverpool County\"@en \"County of Liverpool\"@en \"City of Liverpool\"@en \"Liverpool Township\"@en \"Town of Liverpool\"@en \"Liverpool Parish\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131+ wd:Q21 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q21665571",
+   "itemLabel": "Liverpool",
+   "desc": "local government district in Merseyside, England, UK",
+   "classLabel": "county borough",
+   "coord": "Point(-2.91667 53.41667)"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q21665571",
+   "itemLabel": "Liverpool",
+   "desc": "local government district in Merseyside, England, UK",
+   "classLabel": "district with city status",
+   "coord": "Point(-2.91667 53.41667)"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q24826",
+   "itemLabel": "Liverpool",
+   "desc": "city in Merseyside, England, United Kingdom",
+   "classLabel": "city",
+   "coord": "Point(-2.991666666 53.407222222)"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q24826",
+   "itemLabel": "Liverpool",
+   "desc": "city in Merseyside, England, United Kingdom",
+   "classLabel": "big city",
+   "coord": "Point(-2.991666666 53.407222222)"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q21665571",
+   "itemLabel": "Liverpool",
+   "desc": "local government district in Merseyside, England, UK",
+   "classLabel": "municipal borough",
+   "coord": "Point(-2.91667 53.41667)"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q21665571",
+   "itemLabel": "Liverpool",
+   "desc": "local government district in Merseyside, England, UK",
+   "classLabel": "unparished area",
+   "coord": "Point(-2.91667 53.41667)"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q6658297",
+   "itemLabel": "Liverpool",
+   "desc": "Parliamentary constituency in the United Kingdom, 1868-1885",
+   "classLabel": "constituency of the House of Commons"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q60595446",
+   "itemLabel": "Liverpool",
+   "desc": "Parliamentary constituency in the Parliament of England (to 1707)",
+   "classLabel": "Constituency of the Parliament of England",
+   "coord": "Point(-2.991944444 53.4075)"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q21665571",
+   "itemLabel": "Liverpool",
+   "desc": "local government district in Merseyside, England, UK",
+   "classLabel": "metropolitan borough",
+   "coord": "Point(-2.91667 53.41667)"
+  }
+ ],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Ayrshire Township\"@en \"City of Ayrshire\"@en \"Ayrshire\"@en \"Ayrshire County\"@en \"Town of Ayrshire\"@en \"Ayrshire Parish\"@en \"County of Ayrshire\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q16 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Ayrshire Township\"@en \"City of Ayrshire\"@en \"Ayrshire\"@en \"Ayrshire County\"@en \"Town of Ayrshire\"@en \"Ayrshire Parish\"@en \"County of Ayrshire\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q21 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Ayrshire Township\"@en \"City of Ayrshire\"@en \"Ayrshire\"@en \"Ayrshire County\"@en \"Town of Ayrshire\"@en \"Ayrshire Parish\"@en \"County of Ayrshire\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q22 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q793283",
+   "coord": "Point(-4.635836 55.461053)",
+   "itemLabel": "Ayrshire",
+   "desc": "county in Scotland",
+   "classLabel": "shire of Scotland"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q17582099",
+   "itemLabel": "Ayrshire",
+   "desc": "Watsonian vice-county",
+   "classLabel": "vice-county"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q793283",
+   "coord": "Point(-4.635836 55.461053)",
+   "itemLabel": "Ayrshire",
+   "desc": "county in Scotland",
+   "classLabel": "historic county of the United Kingdom"
+  },
+  {
+   "item": "http://www.wikidata.org/entity/Q793283",
+   "coord": "Point(-4.635836 55.461053)",
+   "itemLabel": "Ayrshire",
+   "desc": "county in Scotland",
+   "classLabel": "registration county"
+  }
+ ],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"Ayrshire Township\"@en \"City of Ayrshire\"@en \"Ayrshire\"@en \"Ayrshire County\"@en \"Town of Ayrshire\"@en \"Ayrshire Parish\"@en \"County of Ayrshire\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q30 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [],
+ "cont:Ayrshire": null,
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"County of New Brunswick\"@en \"New Brunswick Township\"@en \"City of New Brunswick\"@en \"New Brunswick County\"@en \"New Brunswick Parish\"@en \"New Brunswick\"@en \"Town of New Brunswick\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q16 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [
+  {
+   "item": "http://www.wikidata.org/entity/Q1965",
+   "coord": "Point(-66.0 46.6)",
+   "itemLabel": "New Brunswick",
+   "desc": "province of Canada",
+   "classLabel": "province of Canada"
+  }
+ ],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"County of New Brunswick\"@en \"New Brunswick Township\"@en \"City of New Brunswick\"@en \"New Brunswick County\"@en \"New Brunswick Parish\"@en \"New Brunswick\"@en \"Town of New Brunswick\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q21 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"County of New Brunswick\"@en \"New Brunswick Township\"@en \"City of New Brunswick\"@en \"New Brunswick County\"@en \"New Brunswick Parish\"@en \"New Brunswick\"@en \"Town of New Brunswick\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q22 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [],
+ "sparql:\n    SELECT DISTINCT ?item ?itemLabel ?desc ?coord ?classLabel WHERE {\n      { SELECT DISTINCT ?item WHERE {\n           VALUES ?nm { \"County of New Brunswick\"@en \"New Brunswick Township\"@en \"City of New Brunswick\"@en \"New Brunswick County\"@en \"New Brunswick Parish\"@en \"New Brunswick\"@en \"Town of New Brunswick\"@en }\n           { ?item rdfs:label ?nm } UNION { ?item skos:altLabel ?nm }\n      } }\n      ?item wdt:P131 wd:Q30 .\n      OPTIONAL { ?item wdt:P625 ?coord }\n      OPTIONAL { ?item wdt:P31 ?class }\n      SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\".\n        ?item rdfs:label ?itemLabel . ?item schema:description ?desc .\n        ?class rdfs:label ?classLabel . }\n    } LIMIT 25\n    ": [],
+ "cont:NB": {
+  "qid": "Q1965",
+  "label": "New Brunswick"
+ },
+ "mcp:Kirkoswald, Ayrshire, Scotland (historical place, settlement)": [
+  {
+   "qid": "Q17842591",
+   "label": "Old Parish Church and Graveyard, Kirkoswald",
+   "desc": "church building in Kirkoswald, South Ayrshire, Scotland, UK"
+  },
+  {
+   "qid": "Q68815976",
+   "label": "Kirkoswald",
+   "desc": "Scottish parish in South Ayrshire, Scotland, UK"
+  },
+  {
+   "qid": "Q6415798",
+   "label": "Kirkoswald",
+   "desc": "village in South Ayrshire, Scotland, UK"
+  },
+  {
+   "qid": "Q6415890",
+   "label": "Kirkwood Estate",
+   "desc": "estate in East Ayrshire, Scotland, UK"
+  },
+  {
+   "qid": "Q6415801",
+   "label": "Kirkoswald Parish Church",
+   "desc": "church in South Ayrshire, Scotland, UK"
+  },
+  {
+   "qid": "Q24665464",
+   "label": "Kirkoswald",
+   "desc": "Wikimedia duplicated page"
+  },
+  {
+   "qid": "Q25248218",
+   "label": "Kirkurd",
+   "desc": "human settlement in Peeblesshire"
+  },
+  {
+   "qid": "Q96744881",
+   "label": "Kirktown",
+   "desc": "human settlement in Aberdeenshire, Scotland, UK"
+  },
+  {
+   "qid": "Q17326227",
+   "label": "Souter Johnnie's Cottage",
+   "desc": "cottage now housing a museum, in Kirkoswald, South Ayrshire, Scotland, UK"
+  },
+  {
+   "qid": "Q5117057",
+   "label": "Church of Saint Oswald, King and Martyr, Oswaldkirk",
+   "desc": "church in Oswaldkirk, Ryedale, North Yorkshire, England, UK"
+  },
+  {
+   "qid": "Q6626163",
+   "label": "list of listed buildings in Kirkoswald, South Ayrshire",
+   "desc": "Wikimedia list article"
+  },
+  {
+   "qid": "Q68816658",
+   "label": "Tinwald",
+   "desc": "Scottish parish in Dumfries and Galloway, Scotland, UK"
+  },
+  {
+   "qid": "Q137612170",
+   "label": "St Olaf's Kirk plaque, Kirkwall",
+   "desc": ""
+  },
+  {
+   "qid": "Q24993866",
+   "label": "Kirkcaldy",
+   "desc": "Scottish parish in Fife, Scotland, UK"
+  },
+  {
+   "qid": "Q4916035",
+   "label": "Birdoswald",
+   "desc": "farmhouse in Waterhead, Carlisle, Cumbria, England, UK"
+  },
+  {
+   "qid": "Q108837819",
+   "label": "Kirktown of Alvah",
+   "desc": "village in Alvah, Moray, Scotland"
+  },
+  {
+   "qid": "Q18154093",
+   "label": "Kirkwood",
+   "desc": "human settlement in Crawford County, Kansas, United States"
+  },
+  {
+   "qid": "Q48743264",
+   "label": "Kirkbride, Durisdeer",
+   "desc": "an ancient parish close to the village of Enterkinfoot In Scotland"
+  },
+  {
+   "qid": "Q17568823",
+   "label": "Kirkdale Church And Burial-ground",
+   "desc": "architectural structure in Dumfries and Galloway, Scotland, UK"
+  },
+  {
+   "qid": "Q6415638",
+   "label": "Kirkdale",
+   "desc": "valley near Kirkbymoorside in North Yorkshire, England, UK"
+  },
+  {
+   "qid": "Q17838068",
+   "label": "The West Kirk",
+   "desc": "pub in Ayr, South Ayrshire, Scotland, UK"
+  },
+  {
+   "qid": "Q17805709",
+   "label": "Kirkcaldy Old Parish Church, Kirk Wynd, Kirkcaldy",
+   "desc": "church in Fife, Scotland, UK"
+  },
+  {
+   "qid": "Q4696989",
+   "label": "Aikwood Tower",
+   "desc": "castle in Scottish Borders, Scotland, UK"
+  },
+  {
+   "qid": "Q56618744",
+   "label": "Friockheim And Kinnel Quoad Sacra Parish Church, Friockheim",
+   "desc": "architectural structure in Angus, Scotland, UK"
+  },
+  {
+   "qid": "Q10499565",
+   "label": "Frykeruds kyrka",
+   "desc": "church building in Kil Municipality, Sweden"
+  },
+  {
+   "qid": "Q16852577",
+   "label": "Kirk's (Pensioner) Cottage",
+   "desc": "House in Toodyay, Western Australia"
+  },
+  {
+   "qid": "Q17839422",
+   "label": "Kilmadock, St Aedh's Church",
+   "desc": "ruined church building in Stirling, Scotland, UK"
+  },
+  {
+   "qid": "Q68815937",
+   "label": "Kirkcudbright",
+   "desc": "Scottish parish in Dumfries and Galloway, Scotland, UK"
+  },
+  {
+   "qid": "Q17825600",
+   "label": "Old West Kirk",
+   "desc": "church building in Inverclyde, Scotland, UK"
+  },
+  {
+   "qid": "Q51202722",
+   "label": "Cross Slab from Loch Kinord",
+   "desc": "cross slab in Aberdeenshire, Scotland, UK"
+  },
+  {
+   "qid": "Q56618012",
+   "label": "Kelloside, Kirkconnel",
+   "desc": "architectural structure in Dumfries and Galloway, Scotland, UK"
+  },
+  {
+   "qid": "Q22430753",
+   "label": "Kirkvold Lake",
+   "desc": "lake in Saskatchewan, Canada"
+  },
+  {
+   "qid": "Q2870664",
+   "label": "Kirkton of Auchterless",
+   "desc": "village in Aberdeenshire, Scotland, UK"
+  },
+  {
+   "qid": "Q26316636",
+   "label": "Kirkdale Community Centre",
+   "desc": "community centre on Stanley Road, Kirkdale, Liverpool, Merseyside, England, UK"
+  },
+  {
+   "qid": "Q6414085",
+   "label": "Kinnesswood",
+   "desc": "village in Perth and Kinross, Scotland, UK"
+  },
+  {
+   "qid": "Q26442001",
+   "label": "Kirkham Manor Farmhouse",
+   "desc": "farmhouse in Westow, Ryedale, North Yorkshire, England, UK"
+  },
+  {
+   "qid": "Q17852737",
+   "label": "Birkwood House",
+   "desc": "house in Lesmahagow, South Lanarkshire, Scotland, UK"
+  },
+  {
+   "qid": "Q68826167",
+   "label": "Kirkmichael",
+   "desc": "Scottish parish in South Ayrshire"
+  },
+  {
+   "qid": "Q2048973",
+   "label": "Kyrkdal",
+   "desc": "settlement in Kramfors Municipality, Sweden"
+  },
+  {
+   "qid": "Q27789917",
+   "label": "Kirkstall Forge",
+   "desc": "mixed-use development located in Kirkstall in Leeds, West Yorkshire"
+  },
+  {
+   "qid": "Q3198013",
+   "label": "Knightswood",
+   "desc": "area in Glasgow, Scotland, UK"
+  },
+  {
+   "qid": "Q56618530",
+   "label": "Kingoldrum Parish Church",
+   "desc": "architectural structure in Angus, Scotland, UK"
+  },
+  {
+   "qid": "Q17807218",
+   "label": "Kirkcaldy War Memorial",
+   "desc": "war memorial in Fife, Scotland, UK"
+  },
+  {
+   "qid": "Q18388406",
+   "label": "Kirkcaldy",
+   "desc": "constituency of the Old Parliament of Scotland in Fife, Scotland, UK"
+  },
+  {
+   "qid": "Q629359",
+   "label": "Kirchwald",
+   "desc": "municipality of Germany"
+  },
+  {
+   "qid": "Q111992714",
+   "label": "Kirkcaldy Central",
+   "desc": "electoral ward of Fife, in Scotland, UK"
+  },
+  {
+   "qid": "Q1810528",
+   "label": "Kirkhill",
+   "desc": "village in Highland, Scotland, UK"
+  },
+  {
+   "qid": "Q136784016",
+   "label": "The Kirkfield",
+   "desc": "pub in St Helens, Merseyside, England, UK"
+  },
+  {
+   "qid": "Q4698590",
+   "label": "Aird of Kinloch",
+   "desc": "rocky headland on Mull, Argyll and Bute, Scotland, UK"
+  },
+  {
+   "qid": "Q17538070",
+   "label": "Church of St Oswald",
+   "desc": "church in Horton in Ribblesdale, North Yorkshire, England, UK"
+  }
+ ],
+ "mcp:White Rock. BC (historical place, settlement)": [
+  {
+   "qid": "Q7995320",
+   "label": "White Rock",
+   "desc": "human settlement in Richland County, South Carolina, United States"
+  },
+  {
+   "qid": "Q49580050",
+   "label": "White Rock School Historical Marker",
+   "desc": ""
+  },
+  {
+   "qid": "Q629056",
+   "label": "White Rock",
+   "desc": "city in British Columbia, Canada"
+  },
+  {
+   "qid": "Q22609160",
+   "label": "White Rock",
+   "desc": "submerged rock in Metro Vancouver Regional District, British Columbia, Canada"
+  },
+  {
+   "qid": "Q22609169",
+   "label": "White Rock",
+   "desc": "submerged rock in Strathcona Regional District, British Columbia, Canada"
+  },
+  {
+   "qid": "Q22609466",
+   "label": "White Rock",
+   "desc": "submerged rock in Bruce County, Ontario, Canada (lat 45.92, lon -81.08)"
+  },
+  {
+   "qid": "Q113990319",
+   "label": "White Rock Beach",
+   "desc": "beach in White Rock, British Columbia, Canada"
+  },
+  {
+   "qid": "Q1330850",
+   "label": "Great White",
+   "desc": "American rock band"
+  },
+  {
+   "qid": "Q22609601",
+   "label": "White Rocks",
+   "desc": "group of rocks in British Columbia, Canada"
+  },
+  {
+   "qid": "Q268160",
+   "label": "The White Stripes",
+   "desc": "American rock band"
+  },
+  {
+   "qid": "Q22609282",
+   "label": "White Rock",
+   "desc": "submerged rock in Newfoundland and Labrador, Canada (lat 47.63, lon -58.58)"
+  },
+  {
+   "qid": "Q22609995",
+   "label": "White Top Rock",
+   "desc": "submerged rock in British Columbia, Canada"
+  },
+  {
+   "qid": "Q22609471",
+   "label": "White Rock",
+   "desc": "cliff in Ontario, Canada"
+  },
+  {
+   "qid": "Q7995317",
+   "label": "White Rock",
+   "desc": "human settlement in Kansas, United States of America"
+  },
+  {
+   "qid": "Q22609512",
+   "label": "White Rock Creek",
+   "desc": "watercourse in Peace River Regional District, British Columbia, Canada"
+  },
+  {
+   "qid": "Q22608962",
+   "label": "White Point Rock",
+   "desc": "shoals in Canada"
+  },
+  {
+   "qid": "Q22609486",
+   "label": "White Rock Cliff",
+   "desc": "cliff in Newfoundland and Labrador, Canada"
+  },
+  {
+   "qid": "Q21898993",
+   "label": "White Rock",
+   "desc": "mountain in Victoria, Australia"
+  },
+  {
+   "qid": "Q22609575",
+   "label": "White Rock Shoal",
+   "desc": "shoal in Newfoundland and Labrador, Canada"
+  },
+  {
+   "qid": "Q22609571",
+   "label": "White Rock Ledge",
+   "desc": "shoal in Ontario, Canada"
+  },
+  {
+   "qid": "Q22609414",
+   "label": "White Rock",
+   "desc": ""
+  },
+  {
+   "qid": "Q22609395",
+   "label": "White Rock",
+   "desc": ""
+  },
+  {
+   "qid": "Q22609435",
+   "label": "White Rock",
+   "desc": ""
+  },
+  {
+   "qid": "Q22609407",
+   "label": "White Rock",
+   "desc": ""
+  },
+  {
+   "qid": "Q42842728",
+   "label": "White Rock",
+   "desc": "locality in Ipswich, Queensland, Australia"
+  },
+  {
+   "qid": "Q21951332",
+   "label": "White Rock Anchorage",
+   "desc": "bight in Australia"
+  },
+  {
+   "qid": "Q22609505",
+   "label": "White Rock Creek",
+   "desc": "watercourse in Thompson-Nicola Regional District, British Columbia, Canada"
+  },
+  {
+   "qid": "Q22609480",
+   "label": "White Rock",
+   "desc": "peninsula in Nova Scotia, Canada"
+  },
+  {
+   "qid": "Q22609610",
+   "label": "White Rocks",
+   "desc": "shoal in New Brunswick, Canada"
+  },
+  {
+   "qid": "Q18711689",
+   "label": "White Rock Plantation",
+   "desc": "historic house in North Carolina, United States"
+  },
+  {
+   "qid": "Q21964760",
+   "label": "White Rock",
+   "desc": "mountain in Queensland, Australia; geonames ID = 8852019"
+  },
+  {
+   "qid": "Q126186346",
+   "label": "White Rock",
+   "desc": "island near Stewart Island, New Zealand"
+  },
+  {
+   "qid": "Q21898990",
+   "label": "White Rock",
+   "desc": "mountain in Queensland, Australia"
+  },
+  {
+   "qid": "Q108803601",
+   "label": "White Rock Colony",
+   "desc": "census-designated place in South Dakota, United States"
+  },
+  {
+   "qid": "Q125873060",
+   "label": "White Rock",
+   "desc": "island in Humboldt County, California, United States"
+  },
+  {
+   "qid": "Q2905458",
+   "label": "Black Rock",
+   "desc": "human settlement in New Brunswick, Canada"
+  },
+  {
+   "qid": "Q21896456",
+   "label": "White Rock",
+   "desc": "islet in Western Australia"
+  },
+  {
+   "qid": "Q125873086",
+   "label": "White Rock",
+   "desc": "island in Mendocino County, California, United States (39.09, -123.72)"
+  },
+  {
+   "qid": "Q21962275",
+   "label": "White Rock",
+   "desc": "mountain in Queensland, Australia; geonames ID = 8850306"
+  },
+  {
+   "qid": "Q21882703",
+   "label": "White Rock",
+   "desc": "hydrographic rock in the Northern Territory, Australia"
+  },
+  {
+   "qid": "Q22609498",
+   "label": "White Rock Coul\u00e9e",
+   "desc": "valley in Alberta, Canada"
+  },
+  {
+   "qid": "Q138934302",
+   "label": "Ka'kan Coast Salish House Post, White Rock, British Columbia",
+   "desc": "\"Ka-kan\" Coast Salish Housepost carved by Susan A. Point located at the Grand Chief Bernard Robert Charles (Pa-Kwatch-Tun) Memorial Plaza in White Rock, British Columbia, Canada"
+  },
+  {
+   "qid": "Q7995324",
+   "label": "White Rock",
+   "desc": "unincorporated community in Washington County, Arkansas"
+  },
+  {
+   "qid": "Q27984303",
+   "label": "White Rock",
+   "desc": "unincorporated community in Missouri"
+  },
+  {
+   "qid": "Q30641302",
+   "label": "White Rock Bluffs Archeological Pictograph Site",
+   "desc": "archaeological site in Texas County, Missouri, United States"
+  },
+  {
+   "qid": "Q21898991",
+   "label": "White Rock",
+   "desc": "mountain in Queensland' Australia"
+  },
+  {
+   "qid": "Q22609553",
+   "label": "White Rock Lake",
+   "desc": "lake in Algoma District, Ontario, Canada"
+  },
+  {
+   "qid": "Q125873114",
+   "label": "White Rock",
+   "desc": "island in San Luis Obispo County, California, United States (35.53, -121.09)"
+  },
+  {
+   "qid": "Q22609186",
+   "label": "White Rock",
+   "desc": ""
+  },
+  {
+   "qid": "Q65431000",
+   "label": "Whiterock",
+   "desc": "locality in Waimakariri District, Canterbury Region, New Zealand"
+  }
+ ]
+}

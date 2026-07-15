@@ -1,0 +1,37 @@
+tail: 732 place strings, 2050 events (verified set holds 474)
+overrides=17 rejected=1 established-anchors=344
+
+  100/732  auto=30 review=47 miss=23
+  200/732  auto=59 review=84 miss=57
+  300/732  auto=85 review=123 miss=92
+  400/732  auto=115 review=151 miss=134
+  500/732  auto=132 review=185 miss=183
+  600/732  auto=145 review=226 miss=229
+  700/732  auto=169 review=258 miss=273
+
+==============================================================
+  newly grounded    170 strings  (649 events)
+  P131-refuted        2  -> demoted to review
+  still in review   271  (835 events)
+  still unmatched   291  (566 events)
+  verified set     474 -> 644 strings
+  rule usage (auditable):
+       71  settlement-over-admin
+       52  matches-established-entity
+       15  prefer-current
+       11  name-stripped
+        2  cdp-demoted
+
+  top newly grounded:
+    38ev  Saint John, New Brunswick, Canada            -> Q203403 Saint John  [matches-established-entity]
+    36ev  Battersea, London, England                   -> Q1138912 Battersea  [prefer-current]
+    29ev  Kirkoswald, Ayrshire, Scotland               -> Q6415798 Kirkoswald  [settlement-over-admin]
+    29ev  Basingstoke, Hampshire, England              -> Q810196 Basingstoke  [matches-established-entity]
+    27ev  Saint John City, New Brunswick, Canada       -> Q203403 Saint John  [name-stripped+matches-established-entity]
+    22ev  Kirkoswald, Ayrshire                         -> Q6415798 Kirkoswald  [settlement-over-admin]
+    21ev  Saint John, NB                               -> Q203403 Saint John  [matches-established-entity]
+    20ev  Sheffield, New Brunswick, Canada             -> Q7492719 Sheffield Parish  [matches-established-entity]
+    18ev  Rothesay, New Brunswick, Canada              -> Q240864 Rothesay  [settlement-over-admin]
+    17ev  White Rock, British Columbia, Canada         -> Q629056 White Rock  [matches-established-entity]
+    15ev  Liverpool, England                           -> Q24826 Liverpool  [settlement-over-admin]
+    15ev  Pictou, Nova Scotia, Canada                  -> Q1018711 Pictou  [settlement-over-admin]

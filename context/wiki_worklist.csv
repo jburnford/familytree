@@ -1,0 +1,181 @@
+qid,label,people,y_min,y_max,branches,title,chars,has_history
+Q2302509,Rowley,23,1635,1752,Hart,"Rowley, Massachusetts",9269,1
+Q2415936,Scituate,10,1637,1697,"Clifford,Hart","Scituate, Massachusetts",19488,1
+Q808535,Barnstable,9,1615,1722,Hart,"Barnstable, Massachusetts",13569,1
+Q1898698,Wellington,8,1723,1843,Clifford,"Wellington, Shropshire",15803,1
+Q376786,Ipswich,8,1648,1767,Hart,"Ipswich, Massachusetts",16380,1
+Q2302285,Newbury,8,1641,1713,Hart,"Newbury, Massachusetts",10599,1
+Q84,London,7,1558,1920,"Clifford,Hart,Meekins",London,59761,1
+Q2414159,Marshfield,7,1586,1676,Hart,"Marshfield, Massachusetts",10368,1
+Q326295,Plymouth,7,1629,1691,"Clifford,Hart","Plymouth, Massachusetts",29720,1
+Q523240,Concord,6,1669,1724,Hart,"Concord, Massachusetts",18341,1
+Q203403,City of Saint John,5,1817,1889,Hart,"Saint John, New Brunswick",47076,1
+Q7492719,Sheffield Parish,5,1777,1850,Hart,Sheffield Parish,2305,1
+Q22890,Ireland (island),5,1781,1833,"Clifford,Hart",Ireland,89416,1
+Q2536875,Pembroke,4,1715,1784,Hart,"Pembroke, Massachusetts",17986,1
+Q1118954,Rochester,4,1682,1745,Clifford,"Rochester, Massachusetts",8970,1
+Q21,England,4,1563,1620,"Clifford,Hart",England,90192,1
+Q1017196,Wigtown,3,1736,1796,Hart,Wigtown,15266,1
+Q10686,Belfast,3,1776,1810,Hart,Belfast,76180,1
+Q127506,Taunton,3,1648,1797,Hart,"Taunton, Massachusetts",31476,1
+Q3477842,Seigneurie de Lotbinière,3,1698,1765,Clifford,,0,0
+Q304284,Freetown,3,1682,1750,Hart,"Freetown, Massachusetts",20569,1
+Q25080132,Baronnie de Portneuf,3,1674,1706,Clifford,,0,0
+Q2305730,Yarmouth,3,1639,1681,"Clifford,Hart","Yarmouth, Massachusetts",13805,1
+Q1756813,Charlestown,3,1632,1693,Hart,"Charlestown, Boston",22393,1
+Q845619,Taunton,3,1569,1629,Clifford,Taunton,36813,1
+Q1260116,Droitwich Spa,3,1560,1599,Clifford,Droitwich Spa,17225,1
+Q184775,Ipswich,3,1558,1578,Hart,Ipswich,36577,1
+Q2037687,Dedham,3,1573,1609,Hart,"Dedham, Essex",9439,1
+Q962767,Chesham,3,1580,1607,Hart,Chesham,54671,1
+Q629056,White Rock,2,1951,1980,Clifford,"White Rock, British Columbia",14547,1
+Q7660041,Sydney Mines,2,1928,1950,Burns,Sydney Mines,6759,1
+Q6753874,Maple Grove,2,1875,1918,Burns,"Maple Grove, Nova Scotia",414,0
+Q123627,Stepney,2,1836,1890,"Clifford,Meekins",Stepney,24886,1
+Q6415798,Kirkoswald,2,1852,1888,Hart,"Kirkoswald, South Ayrshire",1447,0
+Q148780,Reiningue,2,1793,1831,Clifford,Reiningue,401,0
+Q5388344,Erie Township,2,1804,1844,Clifford,"Erie Township, Michigan",7453,1
+Q68815839,Kilninian and Kilmore,2,1809,1837,Hart,Kilninian and Kilmore,3782,1
+Q68815964,Kirkmaiden,2,1829,1834,Hart,Kirkmaiden,9861,0
+Q1011787,Girvan,2,1825,1827,Hart,Girvan,9432,1
+Q1018711,Pictou,2,1783,1801,Hart,Pictou,11342,1
+Q43196,Cincinnati,2,1833,1833,Hart,Cincinnati,63088,1
+Q3571458,Yamaska,2,1751,1794,Clifford,Yamaska,460,0
+Q6414892,Kirby-le-Soken,2,1814,1814,Clifford,Kirby-le-Soken,1443,1
+Q22,Scotland,2,1762,1776,Hart,Scotland,95791,1
+Q6415778,Kirkmaiden,2,1746,1799,Hart,Kirkmaiden (village),585,0
+Q1345,Philadelphia,2,1744,1812,Hart,Philadelphia,92242,1
+Q142092,La Prairie,2,1741,1770,Clifford,"La Prairie, Quebec",4479,1
+Q54132,Haverhill,2,1666,1757,Hart,"Haverhill, Massachusetts",28378,1
+Q2536988,Plympton,2,1721,1743,Hart,"Plympton, Massachusetts",6332,1
+Q1370,Virginia,2,1615,1746,Hart,Virginia,91064,1
+Q100,Boston,2,1609,1728,Hart,Boston,68035,1
+Q31547925,Cobbs,2,1716,1718,Hart,,0,0
+Q2429627,Town of Duxbury,2,1638,1669,Hart,"Duxbury, Massachusetts",19793,1
+Q203000,Perth,2,1668,1672,Hart,"Perth, Scotland",42245,1
+Q1900484,Cottingham,2,1606,1635,Hart,"Cottingham, Northamptonshire",1443,0
+Q54195,Weymouth,2,1642,1650,Hart,"Weymouth, Massachusetts",22539,1
+Q163,Yorkshire,2,1614,1627,Hart,Yorkshire,74018,1
+Q54174,Woburn,2,1646,1646,Hart,"Woburn, Massachusetts",15593,1
+Q2569184,Wendover,2,1602,1602,Hart,Wendover,13884,1
+Q10566,Saskatoon,1,2014,2014,,Saskatoon,41231,1
+Q6737132,Maitland,1,1981,1981,,"Maitland, Nova Scotia",4354,1
+Q283064,Truro,1,,,Meekins,"Truro, Nova Scotia",8748,1
+Q340,Montreal,1,1950,1950,Hart,Montreal,65802,1
+Q984084,Sussex,1,1922,1922,Meekins,"Sussex, New Brunswick",9904,1
+Q4683624,Admiral,1,1921,1921,Clifford,"Admiral, Saskatchewan",1496,0
+Q72259,Portsmouth,1,1925,1925,Clifford,Portsmouth,73171,1
+Q2123,Regina,1,1916,1916,Hart,"Regina, Saskatchewan",48502,1
+Q240864,Rothesay,1,1923,1923,Hart,"Rothesay, New Brunswick",8218,1
+Q4683707,Admiral Rock,1,1886,1886,Burns,"Admiral Rock, Nova Scotia",377,0
+Q1952,Nova Scotia,1,1893,1893,Burns,Nova Scotia,38586,1
+Q3365806,Dorchester Parish,1,1900,1900,Meekins,Dorchester Parish,2824,0
+Q202628,Oldham,1,1896,1896,Meekins,Oldham,54066,1
+Q184163,Colchester,1,1890,1890,Meekins,Colchester,39646,1
+Q1004353,Osakis,1,1889,1889,Clifford,"Osakis, Minnesota",5186,1
+Q631196,Crary,1,1888,1888,Clifford,"Crary, North Dakota",3629,1
+Q810196,Basingstoke,1,1900,1900,Clifford,Basingstoke,28064,1
+Q3367868,Fulham,1,1897,1897,Clifford,Fulham,41294,1
+Q1002124,Lanark,1,1883,1883,Hart,Lanark,10183,1
+Q2138,Fredericton,1,1889,1889,Hart,Fredericton,17363,1
+Q20707870,Oshawa,1,1870,1870,Clifford,"Oshawa, Nicollet County, Minnesota",397,0
+Q1901521,Gray Township,1,1861,1861,Clifford,"Gray Township, Pipestone County, Minnesota",2164,0
+Q213814,Binghamton,1,1848,1848,Clifford,"Binghamton, New York",43173,1
+Q506325,Decatur,1,1857,1857,Clifford,"Decatur, Illinois",29533,1
+Q826782,Stafford,1,1865,1865,Clifford,Stafford,47248,1
+Q4879314,Bednall,1,1870,1870,Clifford,Bednall,1882,0
+Q507517,Rochester,1,1864,1864,Clifford,"Rochester, Kent",26670,1
+Q1138912,Battersea,1,1864,1864,Clifford,Battersea,28102,1
+Q65643665,Barony,1,1859,1859,Hart,,0,0
+Q68816447,Rothesay,1,1856,1856,Hart,,0,0
+Q7563326,Sorbie,1,1858,1858,Hart,Sorbie,3719,1
+Q24826,Liverpool,1,1851,1851,Hart,Liverpool,114652,1
+Q2839702,Stockholm,1,1816,1816,Clifford,"Stockholm, New York",4142,1
+Q1384,New York,1,1825,1825,Clifford,New York (state),81581,1
+Q5348255,Egremont,1,1819,1819,Clifford,"Egremont, Merseyside",3854,1
+Q124129,Clerkenwell,1,1829,1829,Clifford,Clerkenwell,24639,1
+Q181071,New Romney,1,1840,1840,Clifford,New Romney,7415,1
+Q967166,Hythe,1,1841,1841,Clifford,"Hythe, Kent",10917,1
+Q990616,Harwich,1,1837,1837,Clifford,Harwich,16312,1
+Q6820704,Merton,1,1836,1836,Clifford,"Merton, London (parish)",15538,1
+Q179351,City of Westminster,1,1831,1831,Clifford,City of Westminster,14972,1
+Q5028549,Campsie,1,1821,1821,Hart,"Campsie, East Dunbartonshire",523,0
+Q6781187,Maryhill,1,1820,1820,Hart,Maryhill,12231,1
+Q5598798,Great Boughton,1,1824,1824,Hart,Great Boughton,1381,0
+Q122558658,South Hanson,1,1818,1818,Hart,,0,0
+Q63939,Baden,1,1802,1802,Clifford,"Baden, Switzerland",20075,1
+Q6126900,Sharon,1,1773,1773,Clifford,"Sharon (CDP), Connecticut",2667,0
+Q6500961,Laurens,1,1798,1798,Clifford,"Laurens, New York",4297,1
+Q2837802,Hartwick,1,1800,1800,Clifford,"Hartwick, New York",6471,1
+Q663588,Biddenden,1,1803,1803,Clifford,Biddenden,4710,1
+Q179224,Dover,1,1811,1811,Clifford,Dover,22816,1
+Q648732,St Davids,1,1796,1796,Clifford,St Davids,17842,1
+Q2570944,Old,1,1802,1802,Clifford,"Old, Northamptonshire",1887,1
+Q954764,Thames Ditton,1,1800,1800,Clifford,Thames Ditton,28508,1
+Q637482,Esher,1,1802,1802,Clifford,Esher,8882,1
+Q523335,Beauly,1,1772,1772,Hart,Beauly,6008,1
+Q8033093,Woodmancott,1,1798,1798,Hart,Woodmancott,497,0
+Q496900,Philadelphia County,1,1812,1812,Hart,"Philadelphia County, Pennsylvania",17915,1
+Q3365886,Saint Andrews Parish,1,1807,1807,Hart,"Saint Andrews Parish, New Brunswick",4548,1
+Q68815718,Inverkip,1,1800,1800,Hart,,0,0
+Q27840,Chester County,1,1728,1728,Hart,"Chester County, Pennsylvania",20623,1
+Q3365926,Sheffield,1,1790,1790,Hart,"Sheffield, New Brunswick",404,1
+Q1965,New Brunswick,1,1795,1795,Hart,New Brunswick,50481,1
+Q771,Massachusetts,1,1784,1784,Hart,Massachusetts,84938,1
+Q785669,Eastport,1,1801,1801,Hart,"Eastport, Maine",10576,1
+Q12439,Detroit,1,1781,1781,Clifford,Detroit,84382,1
+Q2569308,Dawley,1,1777,1777,Clifford,Dawley,8857,1
+Q2218451,Stone-cum-Ebony,1,1776,1776,Clifford,Stone-cum-Ebony,1825,1
+Q550606,Wigtownshire,1,1771,1771,Hart,Wigtownshire,11554,1
+Q1845392,Strathnaver,1,1730,1730,Hart,Strathnaver,12175,1
+Q805451,Ballymena,1,1762,1762,Hart,Ballymena,16838,1
+Q510885,Mecklenburg County,1,1775,1775,Hart,"Mecklenburg County, Virginia",8207,1
+Q100166,Orkney Islands,1,1748,1748,Hart,Orkney,51823,1
+Q27416,Marblehead,1,1751,1751,Hart,"Marblehead, Massachusetts",31241,1
+Q2086280,Bridgewater,1,1760,1760,Hart,"Bridgewater, Massachusetts",14868,1
+Q23157,Somerset,1,,,Hart,Somerset,46500,1
+Q28321471,Saint-Maurice,1,1734,1734,Clifford,,0,0
+Q206221,Languedoc,1,1735,1735,Clifford,Languedoc,20705,1
+Q14875569,Sainte-Foy,1,1737,1737,Clifford,"Sainte-Foy, Quebec City",7134,1
+Q203645,Chalon-sur-Saône,1,1734,1734,Clifford,Chalon-sur-Saône,8326,1
+Q1001935,Stranraer,1,1740,1740,Hart,Stranraer,15553,1
+Q340608,Chesterfield County,1,1744,1744,Hart,"Chesterfield County, Virginia",39880,1
+Q49111,Cambridge,1,1700,1700,Hart,"Cambridge, Massachusetts",55860,1
+Q2559706,Hanover,1,1715,1715,Hart,"Hanover, Massachusetts",18909,1
+Q344431,Acton,1,1689,1689,Hart,"Acton, Massachusetts",32812,1
+Q139208,Lévis,1,1660,1660,Clifford,Lévis,9505,1
+Q44012,Trois-Rivières,1,1666,1666,Clifford,Trois-Rivières,20414,1
+Q2614059,Great Burstead,1,1613,1613,Clifford,Great Burstead,5086,1
+Q2318398,Chelmsford,1,1626,1626,Clifford,"Chelmsford, Massachusetts",14175,1
+Q337348,Charles City County,1,1676,1676,Hart,"Charles City County, Virginia",22398,1
+Q55584051,Conjurors Neck,1,1679,1679,Hart,,0,0
+Q54438,Rockingham County,1,1685,1685,Hart,"Rockingham County, New Hampshire",11013,1
+Q2305817,Hingham,1,1652,1652,Hart,"Hingham, Massachusetts",15729,1
+Q1787188,Portsmouth,1,1652,1652,Hart,"Portsmouth, Rhode Island",9340,1
+Q2536810,Middleboro,1,1634,1634,Hart,"Middleborough, Massachusetts",16102,1
+Q2525972,Aller,1,1604,1604,Clifford,"Aller, Somerset",4426,1
+Q377720,Barking,1,1646,1646,Hart,"Barking, London",21135,1
+Q7915910,Varina Farms,1,1650,1650,Hart,Varina Farms,6977,1
+Q49191,Portsmouth,1,1659,1659,Hart,"Portsmouth, New Hampshire",21793,1
+Q2002947,Salisbury,1,1645,1645,Hart,"Salisbury, Massachusetts",9951,1
+Q2585652,Frampton,1,1592,1592,Hart,"Frampton, Lincolnshire",2487,0
+Q2834810,Bradford,1,1607,1607,Hart,City of Bradford,28312,1
+Q12061434,Madron,1,1609,1609,Hart,Madron,11326,1
+Q205905,Lancaster,1,1615,1615,Hart,"Lancaster, Lancashire",34839,1
+Q2117331,Rayleigh,1,1633,1633,Hart,"Rayleigh, Essex",12372,1
+Q23156,Devon,1,1608,1608,Hart,Devon,46759,1
+Q4965760,Briantspuddle,1,1621,1621,Hart,Briantspuddle,5353,1
+Q23115,Northamptonshire,1,1520,1520,Hart,Northamptonshire,40797,1
+Q2192879,Raunds,1,1630,1630,Hart,Raunds,9299,1
+Q2568918,Hingham,1,1636,1636,Hart,"Hingham, Norfolk",8567,1
+Q23109,Norfolk,1,1603,1603,Hart,Norfolk,45319,1
+Q43631,Leiden,1,1602,1602,Hart,Leiden,27714,1
+Q2660843,Bedminster,1,1566,1566,Clifford,"Bedminster, Bristol",11749,1
+Q323813,Jamestown,1,1615,1615,Hart,Jamestown,36655,0
+Q1217609,Whitchurch Canonicorum,1,1583,1583,Hart,Whitchurch Canonicorum,2598,0
+Q503331,Dorchester,1,1600,1600,Hart,"Dorchester, Dorset",31509,1
+Q2801921,Fenstanton,1,1592,1592,Hart,Fenstanton,6556,1
+Q1520180,Henlow,1,1607,1607,Hart,Henlow,1926,0
+Q7983543,Werneth,1,1540,1540,Clifford,"Werneth, Greater Manchester",6665,1
+Q2199636,Heacham,1,1585,1585,Hart,Heacham,11027,1
+Q7800869,Tidewater,1,1595,1595,Hart,"Tidewater, Richmond County, Virginia",386,0

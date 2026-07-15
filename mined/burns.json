@@ -1,0 +1,70 @@
+{
+  "export": {
+    "tree": "Clifford Family Tree (owner: farmcamp)",
+    "treeId": "9949381",
+    "branch": "Burns — Katherine May Burns ancestry",
+    "source": "ancestry.ca person facts pages",
+    "personCount": 14
+  },
+  "people": [
+    { "personId": "-719320610", "name": "Katherine May Burns", "lifeRange": "1981–", "isLiving": true,
+      "birth": { "date": "25 FEB 1981", "place": "Maitland/Truro" },
+      "relationships": {
+        "fathers": [{ "id": "-719320609", "name": "Charles Burns", "life": "1950–" }],
+        "mothers": [{ "id": "-719320608", "name": "Judith Meekins", "life": null }],
+        "spouses": [{ "id": "-719320988", "name": "James Scott Clifford", "life": "1980–" }],
+        "children": [{ "id": "24111016775", "name": "Cameron Clark Clifford Burns", "life": "2014–" },
+                     { "id": "390045214197", "name": "Desmond Reay Clifford Burns", "life": "2016–" }] } },
+    { "personId": "-719320609", "name": "Charles Burns", "lifeRange": "1950–",
+      "birth": { "date": "17 Dec 1950", "place": "Sidney Mines, Cape Breton, Nova Scotia, Canada" },
+      "relationships": {
+        "fathers": [{ "id": "392413390677", "name": "Harry Edward Burns", "life": "1918–2010" }],
+        "mothers": [{ "id": "392413390780", "name": "Louise Edwards", "life": "1928–1997" }],
+        "spouses": [{ "id": "-719320608", "name": "Judith Meekins" }],
+        "children": [{ "id": "-719320610", "name": "Katherine May Burns", "life": "1981–" }] } },
+    { "personId": "-719320608", "name": "Judith Meekins",
+      "birth": { "date": null, "place": "Truro" },
+      "relationships": {
+        "fathers": [{ "id": "392413391597", "name": "James W. Meekins", "life": "1922–1993" }],
+        "mothers": [{ "id": "392413391642", "name": "May Moore", "life": "1920–1997" }],
+        "spouses": [{ "id": "-719320609", "name": "Charles Burns", "life": "1950–" }],
+        "children": [{ "id": "-719320610", "name": "Katherine May Burns", "life": "1981–" }] } },
+    { "personId": "392413390677", "name": "Harry Edward Burns", "lifeRange": "1918–2010",
+      "birth": { "date": "5 December 1918", "place": "Maple Grove, Hants County, Nova Scotia, Canada" },
+      "death": { "date": "28 March 2010", "place": "Truro, Colchester County, Nova Scotia, Canada" },
+      "relationships": {
+        "fathers": [{ "id": "392413390976", "name": "Harry Harding Burns", "life": "1875–1971" }],
+        "mothers": [{ "id": "392413390975", "name": "Lottie Delina Williams", "life": "1886–1959" }],
+        "spouses": [{ "id": "392413390780", "name": "Louise Edwards", "life": "1928–1997" }],
+        "children": [{ "id": "-719320609", "name": "Charles Burns", "life": "1950–" }] } },
+    { "personId": "392413390780", "name": "Louise Edwards", "lifeRange": "1928–1997",
+      "birth": { "date": "1928", "place": "Sidney Mines, Cape Breton, Nova Scotia, Canada" },
+      "death": { "date": "1997", "place": null },
+      "relationships": {
+        "mothers": [{ "id": "392676726945", "name": "Josephine Edwards", "life": "1893–" }],
+        "spouses": [{ "id": "392413390677", "name": "Harry Edward Burns", "life": "1918–2010" }],
+        "children": [{ "id": "-719320609", "name": "Charles Burns", "life": "1950–" }] } },
+    { "personId": "392413391597", "name": "James W. Meekins", "lifeRange": "1922–1993",
+      "birth": { "date": "1922", "place": null }, "death": { "date": "1993", "place": null },
+      "relationships": {
+        "fathers": [{ "id": "392604816045", "name": "Earl William Meekins", "life": "1900–1960" }],
+        "mothers": [{ "id": "392604816193", "name": "Elizabeth Wilson", "life": "1896–1971" }],
+        "spouses": [{ "id": "392413391642", "name": "May Moore", "life": "1920–1997" }],
+        "children": [{ "id": "-719320608", "name": "Judith Meekins" }] } },
+    { "personId": "392413391642", "name": "May Moore", "lifeRange": "1920–1997",
+      "birth": { "date": "1920", "place": "London, London, England" },
+      "death": { "date": "1997", "place": "Truro, Colchester, Nova Scotia, Canada" },
+      "relationships": {
+        "fathers": [{ "id": "392604816278", "name": "William Edgar Moore", "life": "1890–1970" }],
+        "mothers": [{ "id": "392604816430", "name": "Louisa Maryanne Brown", "life": "1890–1980" }],
+        "spouses": [{ "id": "392413391597", "name": "James W. Meekins", "life": "1922–1993" }],
+        "children": [{ "id": "-719320608", "name": "Judith Meekins" }] } },
+    { "personId": "392413390976", "name": "Harry Harding Burns", "lifeRange": "1875–1971" },
+    { "personId": "392413390975", "name": "Lottie Delina Williams", "lifeRange": "1886–1959" },
+    { "personId": "392676726945", "name": "Josephine Edwards", "lifeRange": "1893–" },
+    { "personId": "392604816045", "name": "Earl William Meekins", "lifeRange": "1900–1960" },
+    { "personId": "392604816193", "name": "Elizabeth Wilson", "lifeRange": "1896–1971" },
+    { "personId": "392604816278", "name": "William Edgar Moore", "lifeRange": "1890–1970" },
+    { "personId": "392604816430", "name": "Louisa Maryanne Brown", "lifeRange": "1890–1980, Poplar, London" }
+  ]
+}
