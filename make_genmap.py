@@ -151,6 +151,25 @@ data["chapters"] = [
            f"in Charles City County in 1676, are both in this tree with matching "
            f"dates. An outside source independently naming the tree’s own people "
            f"is the strongest corroboration this line has. {DOC}"},
+  {"title": "Descent is not identity", "gen": 14,
+   "qids": ["Q7915910"], "iso": None,
+   "cards": ["indigenous-powhatan-descent", "indigenous-framing"],
+   "html": f"This family’s case is common. Settler families with deep North "
+           f"American roots very often carry one or two Indigenous ancestors "
+           f"from the 1600s — in the tidewater, on the St. Lawrence, in New "
+           f"England — and online genealogy has made them easy to find. Some "
+           f"settlers have built identities on exactly such ancestors, claiming "
+           f"to be Indigenous or ‘Métis’ on the strength of a single "
+           f"seventeenth-century line — a practice researchers call "
+           f"race-shifting, which Indigenous nations have condemned as harmful: "
+           f"it diverts recognition, resources and political voice from actual "
+           f"nations. Métis, in particular, names a distinct people born of the "
+           f"Red River and the fur trade, with its own history, communities and "
+           f"citizenship — not a word for mixed ancestry. {CTXB} So the boundary "
+           f"is stated plainly: one Powhatan ancestor at the far edge of these "
+           f"fourteen generations makes no one in this family Indigenous or "
+           f"Métis. The descent is recorded as fact; nothing is claimed from "
+           f"it."},
  ]},
  {"title": "Both sides of one war", "period": "1730–1804", "steps": [
   {"title": "Inside the colony", "gen": 12,
