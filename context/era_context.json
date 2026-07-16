@@ -27,11 +27,12 @@
   "period": "1755-1765",
   "people": "Jean Baptiste Cajolet (b.1735) -> Marie Anne Cajolet (b.1765)",
   "headline": "Cajolet: soldier of the Régiment de Languedoc, or pre-war marine?",
-  "analysis": "b.1735 'Languedoc, France' (province-level, no parish), at Lotbinière by ~1764, m. Marie Françoise Faucher (established local family), d.1779. Two live readings: (A) wartime regular of the Régiment de Languedoc (in Canada 1755-60), stayed after 1760 — the province-as-birthplace is likely his REGIMENT ('soldat du régiment de Languedoc' in parish acts, converted to a birthplace by tree-builders); (B) pre-war troupes-de-la-marine recruit (the one channel open to southerners, age ≤20). TEST: PRDH marriage act / Fichier Origine — names parish of origin or regiment+company.",
-  "status": "hypothesis — Languedoc grounding flagged PROVISIONAL in place_overrides",
+  "analysis": "b.1735 'Languedoc, France' (province-level, no parish), at Lotbinière by ~1764, m. Marie Françoise Faucher (established local family), d.1779. Two live readings: (A) wartime regular of the Régiment de Languedoc (in Canada 1755-60), stayed after 1760 — the province-as-birthplace is likely his regiment ('soldat du régiment de Languedoc' in parish acts, converted to a birthplace by tree-builders); (B) pre-war troupes-de-la-marine recruit (the one channel open to southerners, age ≤20). The test: his PRDH marriage act or Fichier Origine entry, either of which would name a parish of origin or a regiment and company.",
+  "status": "hypothesis — the Languedoc birthplace is provisional",
   "sources": [
    "see channels-1748-1755"
-  ]
+  ],
+  "public": false
  },
  {
   "key": "arc-chalon-laprairie",
@@ -43,13 +44,14 @@
   "period": "~1750-1770",
   "people": "Marie Magdelaine Barault (b.1734 Chalon-sur-Saône) m. Jean-Louis Leriger dit Laplante -> François Leriger LaPlante (b.1770 La Prairie)",
   "headline": "Barault: Burgundian family cluster at La Prairie BEFORE the war",
-  "analysis": "Husband's line Canadian-rooted: founder Clément Leriger dit Laplante, military officer b.1662 France, m. La Prairie 1700 — so SHE is the immigrant. Anchor record: Marie Catherine Leriger m. FRANÇOIS BARRAULT 13 Jan 1755, St-Constant (La Prairie) — a second Barrault-Leriger marriage, i.e. an immigrant family exchanging marriages with an established one, placing Baraults at La Prairie pre-war. Female emigration from Burgundy ≈ nil in this era, so the family-cluster reading (or a tree-graft error on the Chalon birth) are the two candidates. TEST: PRDH act of Jean-Louis Leriger × Marie Magdelaine Barault — parents + parish of the bride settle it.",
+  "analysis": "Husband's line Canadian-rooted: founder Clément Leriger dit Laplante, military officer b.1662 France, m. La Prairie 1700 — so she is the immigrant. Anchor record: Marie Catherine Leriger m. François Barrault 13 Jan 1755, St-Constant (La Prairie) — a second Barrault-Leriger marriage, i.e. an immigrant family exchanging marriages with an established one, placing Baraults at La Prairie pre-war. Female emigration from Burgundy ≈ nil in this era, so the family-cluster reading (or a tree-graft error on the Chalon birth) are the two candidates. The test: the PRDH act of Jean-Louis Leriger and Marie Magdelaine Barault — the bride's parents and parish would settle it.",
   "status": "hypothesis with one documented anchor (1755 Barrault-Leriger marriage)",
   "sources": [
    "http://ancestry.net/leriger/pleriger.reg.html",
    "https://semperaltius.com/laplante_family_line.htm",
    "https://en.geneanet.org/genealogy/leriger-dit-laplante/leriger-dit-laplante"
-  ]
+  ],
+  "public": false
  },
  {
   "key": "era-great-migration",
@@ -305,9 +307,9 @@
   ],
   "qids_raw": "",
   "period": "1647-1770",
-  "people": "2 Clifford b.1741-1770 (Leriger dit Laplante line); links to [[arc-chalon-laprairie]] Barault case",
+  "people": "2 Clifford b.1741-1770 (Leriger dit Laplante line)",
   "headline": "La Prairie: Jesuit seigneurie and gateway to Lake Champlain",
-  "analysis": "The land was given to the Jesuits in 1647 (La Prairie de la Magdelaine); the site was called Kentaké, 'at the prairie', in Iroquois, and was raided in Pieter Schuyler's Anglo-Iroquois expedition of 1691. It was the transfer point between Montreal ferries and the land route to Saint-Jean-sur-Richelieu — gateway to Lake Champlain and the Hudson — and in 1836 got the first railway in British North America on exactly that portage. The family's births (1741-1770) are French-regime and Conquest-transition; the Leriger dit Laplante and Barault families' marriages here anchor the documented 1755 cluster (see arc-chalon-laprairie).",
+  "analysis": "The land was given to the Jesuits in 1647 (La Prairie de la Magdelaine); the site was called Kentaké, 'at the prairie', in Iroquois, and was raided in Pieter Schuyler's Anglo-Iroquois expedition of 1691. It was the transfer point between Montreal ferries and the land route to Saint-Jean-sur-Richelieu — gateway to Lake Champlain and the Hudson — and in 1836 got the first railway in British North America on exactly that portage. The family's births (1741-1770) are French-regime and Conquest-transition; the Leriger dit Laplante and Barault families' marriages here anchor the documented 1755 cluster.",
   "status": "wiki-mined",
   "sources": [
    "https://en.wikipedia.org/wiki/La_Prairie,_Quebec"
@@ -430,7 +432,7 @@
   "period": "1777-1857",
   "people": "5 Hart b.1777-1850; inbound arcs Rowley MA (x2), Marblehead, Haverhill MA; outbound to Fredericton",
   "headline": "Sheffield Parish: Massachusetts families on the lower St. John River",
-  "analysis": "Sheffield was erected in 1786 as one of Sunbury County's original parishes, extended to the county line in 1850, and split in 1855-57 (the eastern district becoming Northfield). The tree's inbound arcs are the striking part: they come from Rowley, Marblehead and Haverhill — Essex County, Massachusetts — the classic New England Planter/pre-Loyalist stream onto the lower St. John, with births at Sheffield beginning 1777, nine years before the parish formally existed. The parish's long arc: Henry Seabury Bridges grew up on the family farm here before becoming UNB Classics professor and Saint John's 30-year schools superintendent — the launch point of the education dynasty in [[era-education-contrast]].",
+  "analysis": "Sheffield was erected in 1786 as one of Sunbury County's original parishes, extended to the county line in 1850, and split in 1855-57 (the eastern district becoming Northfield). The tree's inbound arcs are the striking part: they come from Rowley, Marblehead and Haverhill — Essex County, Massachusetts — the classic New England Planter/pre-Loyalist stream onto the lower St. John, with births at Sheffield beginning 1777, nine years before the parish formally existed. H.S. Bridges' 1933 obituary carries the settlement's own origin story: its founding families were pre-Loyalist descendants of Newbury, Massachusetts settlers who 'had come originally from Sheffield, England, hence the name which they gave to the settlement they founded.' The parish's long arc: Henry Seabury Bridges grew up on the family farm here before becoming UNB Classics professor and Saint John's 30-year schools superintendent — the launch point of the family's education story.",
   "status": "wiki-mined",
   "sources": [
    "https://en.wikipedia.org/wiki/Sheffield_Parish,_New_Brunswick"
@@ -444,9 +446,9 @@
   ],
   "qids_raw": "",
   "period": "1773-1801",
-  "people": "2 Hart b.1783-1801; arc Beauly->Pictou = the Hector crossing (CONFIRMED by user); onward arc Pictou->Liverpool (Eng.)",
+  "people": "2 Hart b.1783-1801; arc Beauly->Pictou = the Hector crossing; onward arc Pictou->Liverpool (Eng.)",
   "headline": "Pictou: the Hector's 'Birthplace of New Scotland'",
-  "analysis": "Pictou was the receiving point for Scottish immigrants to northern Nova Scotia and Cape Breton during the Highland Clearances era; the first wave arrived 15 Sept 1773 on the Hector, recognized as the first immigrant ship to sail directly from Scotland to what is now Canada — the town styles itself 'The Birthplace of New Scotland.' User-CONFIRMED: the Mackays were on the Hector itself — Colin Mackay (b.1730 Strathnaver), a Battle of Quebec veteran, sailed with his family including infant Colin(II) (b.1772 Beauly) — the tree's Beauly->Pictou arc is the Hector crossing, and the Pictou births 1783-1801 are the settler generation (see service-colin-mackay-quebec-1759). Full voyage narrative in [[era-hector-voyage]].",
+  "analysis": "Pictou was the receiving point for Scottish immigrants to northern Nova Scotia and Cape Breton during the Highland Clearances era; the first wave arrived 15 Sept 1773 on the Hector, recognized as the first immigrant ship to sail directly from Scotland to what is now Canada — the town styles itself 'The Birthplace of New Scotland.' The family's Mackays were aboard: Colin Mackay (b.1730 Strathnaver), a veteran of the taking of Quebec, sailed with his family, including the infant Colin (b.1772 Beauly) — the tree's Beauly->Pictou arc is the Hector crossing, and the Pictou births of 1783-1801 are the settler generation. The voyage itself is told in the Hector note.",
   "status": "wiki-mined",
   "sources": [
    "https://en.wikipedia.org/wiki/Pictou"
@@ -478,9 +480,9 @@
   ],
   "qids_raw": "",
   "period": "1790-1844",
-  "people": "2 Clifford b.1804-1844; inbound arcs La Prairie->Erie Twp, Yamaska->Erie Twp, Detroit->Erie Twp; outbound Erie Twp->Oshawa (Nicollet Co., MN)",
+  "people": "2 Clifford b.1804 & 1844; Erie births 1804-1845, censuses 1850-1910; inbound arcs La Prairie->Erie Twp, Yamaska->Erie Twp, Detroit->Erie Twp; outbound Erie Twp->Oshawa (Nicollet Co., MN)",
   "headline": "Erie Township: the French-Canadian corridor into Michigan",
-  "analysis": "Erie was started in 1790 by Métis people moving south from Monroe, with the log church of St. Joseph sur la Baie Miami where Father Gabriel Richard often said mass; it organized in 1827 as one of Monroe County's first five townships (post office 'Bay Settlement', renamed Erie 1835). The tree's arcs into it come straight from the St. Lawrence — La Prairie and Yamaska — making the family part of that francophone drift down the Detroit River shore; the line later jumps west again to Nicollet County, Minnesota.",
+  "analysis": "Erie was started in 1790 by Métis people moving south from Monroe, with the log church of St. Joseph sur la Baie Miami where Father Gabriel Richard often said mass; it organized in 1827 as one of Monroe County's first five townships (post office 'Bay Settlement', renamed Erie 1835). The tree's arcs into it come straight from the St. Lawrence — La Prairie and Yamaska — making the family part of that francophone drift down the Detroit River shore, and it confirms the family at Erie across most of a century: two generations born there, from Mary Henriette De Laplant in 1804 — daughter of François Leriger LaPlante of La Prairie — through her daughter Helene Lemarey in 1844 and Helene's Lemery siblings to 1845; the household in the 1850 and 1860 censuses; and Helene's parents' deaths at Erie in 1869 and 1886, a Lemery brother still there in the 1910 census. The 1850 census of the same county also holds the Browns — Nicolas Braun's Alsatian family — the line Helene married into before the move west to Nicollet County, Minnesota.",
   "status": "wiki-mined",
   "sources": [
    "https://en.wikipedia.org/wiki/Erie_Township,_Michigan"
@@ -528,8 +530,8 @@
   "period": "1914-1918",
   "people": "Colin Mackay (I_719320980), b. 6 Sep 1889 Saint John NB, gen 4",
   "headline": "Colin Mackay: artillery, First World War",
-  "analysis": "Served in the artillery in WWI (family-confirmed). The GEDCOM carries a _MILT event dated 20 Mar 1915 with place St. Lucia — Saint John artillery detachments garrisoned St. Lucia in WWI. His youngest brother Reay was killed in France 27 Aug 1918 and is buried at Vimy (see service-reay-mackay-kia). Further details pending from the user.",
-  "status": "family-confirmed — details pending",
+  "analysis": "Served in the artillery in the First World War. The tree carries a service record dated 20 March 1915 at St. Lucia — Saint John artillery detachments garrisoned St. Lucia during the war. His youngest brother Reay was killed in France on 27 August 1918 and is buried at Vimy.",
+  "status": "family-confirmed",
   "sources": []
  },
  {
@@ -540,7 +542,7 @@
   "period": "1939-1945",
   "people": "Colin B. Mackay (I_719320978), b. 27 Jul 1920",
   "headline": "Colin B. Mackay: landing-craft commander at Juno Beach, later UNB president",
-  "analysis": "Served in the navy in WWII — per his Wikipedia biography, commanding a landing craft on Juno Beach on D-Day; so two men of this family generation were at Juno on the same morning: Colin B. Mackay bringing troops ashore, and Gerard Clifford landing with the Canadian Scottish (see service-gerard-clifford-dday). Son of the WWI service couple Colin Mackay (artillery) and Jeanette Drysdale Bridges (nurse); his sister Janet also served in the WWII navy. After the war: law at UBC, then president of the University of New Brunswick 1953-1969 — appointed at 33, then Canada's youngest university president (see era-education-contrast).",
+  "analysis": "Served in the navy in WWII — per his Wikipedia biography, commanding a landing craft on Juno Beach on D-Day; so two men of this family generation were at Juno on the same morning: Colin B. Mackay bringing troops ashore, and Gerard Clifford landing with the Canadian Scottish. Son of the WWI service couple Colin Mackay (artillery) and Jeanette Drysdale Bridges (nurse); his sister Janet also served in the WWII navy. After the war: law at UBC, then president of the University of New Brunswick 1953-1969 — appointed at 33, then Canada's youngest university president.",
   "status": "biography sourced (Wikipedia/UNB)",
   "sources": [
    "https://en.wikipedia.org/wiki/Colin_B._Mackay",
@@ -557,8 +559,8 @@
   "period": "1944",
   "people": "Gerard Raymond Clifford (I_719320875), b. 17 Apr 1921 Admiral SK, gen 3",
   "headline": "Gerard Clifford: Canadian Scottish Regiment, D-Day",
-  "analysis": "Landed on D-Day with the Canadian Scottish (family-confirmed; user wrote 'Gereald' — the tree's person is Gerard Raymond Clifford, b. Admiral, Saskatchewan, age 23 on 6 June 1944). Married Phyllis Mabel Clarke, who served in the navy in England — a wartime match that brought a Portsmouth war bride to White Rock. Note: Colin B. Mackay of the other side of the family commanded a landing craft at Juno the same morning. Details pending from the user.",
-  "status": "family-confirmed — details pending",
+  "analysis": "Landed on D-Day with the Canadian Scottish Regiment, aged twenty-three — Gerard Raymond Clifford, born at Admiral, Saskatchewan in 1921. He married Phyllis Mabel Clarke, who served in the navy in England — a wartime match that brought a Portsmouth war bride to White Rock. Colin B. Mackay, of the other side of the family, commanded a landing craft at Juno the same morning.",
+  "status": "family-confirmed",
   "sources": []
  },
  {
@@ -566,12 +568,15 @@
   "kind": "service",
   "qids": [],
   "qids_raw": "",
-  "period": "1939-1945",
-  "people": "Alexander Hendry Hart QC (I_719320985), b. 17 Jul 1916 Regina, gen 3",
-  "headline": "Alexander Hart: staff officer in Europe",
-  "analysis": "Served as a staff officer in Europe (family-confirmed); WWII by his dates (b.1916). Post-war: law, QC, and vice-president of CN Rail — see era-education-contrast. Service details pending from the user.",
-  "status": "family-confirmed — details pending",
-  "sources": []
+  "period": "1916-2009",
+  "people": "Alexander Hendry Hart QC, b. 17 Jul 1916 Regina, d. 2009 Vancouver Island, gen 3; son of Alexander Hart (b.1883 Lanark, carpenter) & Mary Davidson; m. Janet McMillan Mackay, 1948",
+  "headline": "Alexander Hendry Hart QC: a carpenter's son, by way of Dalhousie, to CN's head table",
+  "analysis": "Born in Regina in 1916 to Alexander Hart, a Scottish immigrant carpenter — a skilled tradesman all his working life, with no university behind him — and Mary Davidson, he grew up in Dartmouth, Nova Scotia, and went to Dalhousie. The war interrupted: six years with the Royal Canadian Artillery, 1939-1945, in Newfoundland, the United Kingdom and North-West Europe, leaving the reserve as a major. Back at Dalhousie he finished his law degree in 1947 and met Janet McMillan Mackay of Rothesay; they married in 1948. From the Attorney General's office in Halifax he moved to Canadian National Railways for a quarter of a century, rising from the legal department through freight and corporate management to Senior Vice President; in Vancouver he was president of the Board of Trade and international president of the Pacific Basin Economic Conference; and from 1981 to 1987 he represented British Columbia in London as Agent General to the United Kingdom and Europe. He died in 2009 on Vancouver Island. One generation, one law degree: from a tradesman's household to the head table of Canadian business and a province's voice abroad.",
+  "status": "documented — Globe and Mail obituary, 7 Feb 2009; father's trade family-confirmed",
+  "sources": [
+   "The Globe and Mail, 7 February 2009 (obituary)"
+  ],
+  "research_notes": "Family memory called him 'a staff officer in Europe'; the obituary gives RCA service 1939-45 (Newfoundland, UK, NW Europe) and reserve rank of Major — compatible, memory refined. Father Alexander Hart b.1883 Lanark: apprenticed carpenter, possibly finishing as millwright-grade skilled work (family, 2026-07-16); the earlier 'oil-sector engineer' note is superseded. No university education."
  },
  {
   "key": "service-early-wars-pending",
@@ -582,7 +587,7 @@
   "people": "unidentified — user will provide details",
   "headline": "Earlier wars: Revolution, Civil War, probably the Battle of Quebec",
   "analysis": "User reports relatives in the American Revolution and the American Civil War, and probably at the Battle of Quebec (which battle — 1759 Plains of Abraham or 1775 — to be clarified; both the New France lines at Sainte-Foy/Lotbinière and the New England lines were positioned for 1759, and the tree's Massachusetts and New Brunswick Planter families for 1775). Placeholder until the user provides names.",
-  "status": "pending user details",
+  "status": "superseded — resolved into service-colin-mackay-quebec-1759, service-robert-whitcomb-revolution, service-william-whitcomb-drummer",
   "sources": []
  },
  {
@@ -595,7 +600,7 @@
   "period": "1914-1920",
   "people": "Jeanette Drysdale Bridges (I_719320979), b. 20 Aug 1889 Fredericton NB, d. 1973 Rothesay",
   "headline": "Jeanette Drysdale Bridges: nursing service, First World War",
-  "analysis": "Served as a nurse in WWI (family-confirmed); the GEDCOM carries _MILT 1914-1920 for her. She married Colin Mackay, the WWI artilleryman — a wartime service couple. Her brothers Henry Atwood and Edwin Stanley Bridges also carry _MILT 1914-1920 events: three Bridges siblings in the war.",
+  "analysis": "Served as a nurse from 1914 to 1920 — the tree carries her service record. She married Colin Mackay, the artilleryman — a wartime service couple. Her brothers Henry Atwood and Edwin Stanley Bridges carry the same 1914-1920 service records: three Bridges siblings in the war.",
   "status": "family-confirmed",
   "sources": []
  },
@@ -607,8 +612,8 @@
   "period": "1939-1945",
   "people": "Janet McMillan Mackay (I_719320984), b. 22 Jun 1923 Rothesay NB, d. 2016 Surrey BC, gen 3",
   "headline": "Janet McMillan Mackay: navy, Second World War",
-  "analysis": "Served in the navy in WWII (family-confirmed; by service era and nationality presumably the Women's Royal Canadian Naval Service, formed 1942 — unit unconfirmed). Daughter of the WWI couple Colin Mackay (artillery) and Jeanette Bridges (nurse); sister of naval officer Colin B. Mackay; married Alexander Hendry Hart QC, the staff officer in Europe — the whole household served.",
-  "status": "family-confirmed — details pending",
+  "analysis": "Served in the navy in the Second World War — by era, most likely the Women's Royal Canadian Naval Service, formed 1942; her unit is unconfirmed. Daughter of the First World War couple Colin Mackay (artillery) and Jeanette Bridges (nurse); sister of naval officer Colin B. Mackay; married Alexander Hendry Hart QC, six years an artillery officer — the whole household served.",
+  "status": "family-confirmed",
   "sources": []
  },
  {
@@ -622,8 +627,8 @@
   "period": "1939-1945",
   "people": "Phyllis Mabel Clarke (I_719320874), b. 15 Jan 1925 Portsmouth, England, d. 2018 White Rock BC, gen 3",
   "headline": "Phyllis Clarke: navy service in England, then a war bride to Canada",
-  "analysis": "Served in the navy in England in WWII (family-confirmed; by era and place presumably the Women's Royal Naval Service — unit unconfirmed). Born in Portsmouth, the Royal Navy's home port; her father Victor Septimus Clark carries three GEDCOM _MILT events (28 Jun 1917, 8 Mar 1919, 1930-35). She married Gerard Raymond Clifford, the Canadian Scottish D-Day soldier, and the couple settled in White Rock BC — the tree's Portsmouth->White Rock arc is her crossing.",
-  "status": "family-confirmed — details pending",
+  "analysis": "Served in the navy in England during the Second World War — most likely the Women's Royal Naval Service; her unit is unconfirmed. Born in Portsmouth, the Royal Navy's home port; her father Victor Septimus Clark carries three service records in the tree (28 Jun 1917, 8 Mar 1919, 1930-35). She married Gerard Raymond Clifford, the Canadian Scottish D-Day soldier, and the couple settled in White Rock BC — the tree's Portsmouth->White Rock arc is her crossing.",
+  "status": "family-confirmed",
   "sources": []
  },
  {
@@ -636,8 +641,8 @@
   "period": "1918",
   "people": "Reay MacKay (I_719320925), b. 14 May 1895 Saint John NB, d. 27 Aug 1918 France; youngest brother of Colin Mackay",
   "headline": "Reay MacKay: killed in France 1918, buried at Vimy",
-  "analysis": "Family memory: 'Colin's youngest brother died at Vimy or sometime around then.' The GEDCOM confirms and refines: Reay, youngest of the five Mackay brothers, died 27 August 1918 in France and is buried at Vimy, Pas-de-Calais — so 'Vimy' is his cemetery, not his battle. 27 Aug 1918 falls in the Second Battle of Arras (Battle of the Scarpe, 26-30 Aug), the Canadian Corps' attack east of Arras opening the Hundred Days Offensive, fought near the 1917 Vimy ground. Age 23. His brother Colin's own _MILT event (20 Mar 1915) carries the place St. Lucia, where Saint John artillery detachments garrisoned in WWI.",
-  "status": "family-confirmed + GEDCOM dates",
+  "analysis": "Family memory: 'Colin's youngest brother died at Vimy or sometime around then.' The tree's dates confirm and refine the memory: Reay, youngest of the five Mackay brothers, died 27 August 1918 in France and is buried at Vimy, Pas-de-Calais — so 'Vimy' is his cemetery, not his battle. 27 Aug 1918 falls in the Second Battle of Arras (Battle of the Scarpe, 26-30 Aug), the Canadian Corps' attack east of Arras opening the Hundred Days Offensive, fought near the 1917 Vimy ground. Age 23. His brother Colin's own service record (20 March 1915) carries the place St. Lucia, where Saint John artillery detachments garrisoned in WWI.",
+  "status": "family-confirmed + tree dates",
   "sources": []
  },
  {
@@ -653,11 +658,12 @@
   "people": "Colin Mackay (I_719320920), b.1730 Strathnaver, Scotland, gen 8; son Colin(II) b.1772 Beauly; grandchildren b. Pictou 1783-1801",
   "headline": "Private Colin McKay, 78th Fraser Highlanders — traced to the 1763 discharge roll",
   "analysis": "Three-rung evidence ladder, each ~100 years older than the last. (1) Family word-of-mouth (2026): the Hector Colin was at the Battle of Quebec. (2) Patterson, 'History of the County of Pictou' (1877), annotated Hector list (compiled ~1837): 'Colin McKay and Family. Served in the Fraser Highlanders at the taking of Louisburg and Quebec. Settled on the East River below the Mines... \"McKay brothers\" of Liverpool, G.B., his grandsons' — the Liverpool grandsons are the tree's own arc chain Hugh (Pictou) -> William Malcolm Mackay (b.1851 Liverpool) -> Colin (b.1889 Saint John). (3) PRIMARY DOCUMENT: Treasury Board Papers, Subsistence Rolls of Fraser's Highlanders, TNA T.1 vol. 422 — entry 48 of the COLONEL'S (Simon Fraser's own) COMPANY roll, 23 Aug 1763, 21 days victualled at the regiment's discharge in Quebec: 'Private Colin McKay'. He is the ONLY Colin McKay in any company's transcribed roll (transcriptions: Jeffrey Campbell, frasers78th.blogspot.com). Rank is PRIVATE — the 'Sergeant' in circulating AI/WikiTree versions is contradicted. Timeline fits perfectly: discharged Quebec Aug 1763 -> back to Scotland (son b. Beauly 1772) -> Hector 1773 -> East River, d. 30 Jan 1804. Remaining gap for battle-level proof: the Sept 1759 muster (TNA WO 12 series, not digitized — orderable from Kew); the 1763 roll proves regimental service to disbandment, and Patterson carries the battle tradition. Coda (Patterson, Mines chapter): in 1827 the General Mining Association's Richard Smith 'purchased the farms of Dr. McGregor, William McKay, and Colin McKay' at the East River to sink the Albion Mines shafts (first coal 6 Sept 1827; that December, the first steam engine ever erected in the Province) — the veteran's family land became Stellarton's coal works, which explains Patterson's 'few of his descendants there.' The same GMA simultaneously held the Sydney Mines lease, where the Burns side of the family would mine a century later.",
-  "status": "DOCUMENTED: TNA T.1/422 discharge roll (Private, Colonel's Coy, Aug 1763) + Patterson 1877 + tree; battle-level muster (WO 12) unchecked; 'Sergeant' refuted",
+  "status": "documented — TNA T.1/422 discharge roll (Private, Colonel's Company, Aug 1763) + Patterson 1877 + tree; 'Sergeant' refuted",
   "sources": [
    "https://frasers78th.blogspot.com/2018/01/the-colonels-company.html",
    "https://archive.org/details/historyofcountyo00patt"
-  ]
+  ],
+  "public_analysis": "Three rungs of evidence, each about a century older than the last. (1) Family word-of-mouth (2026): the Hector Colin was at the Battle of Quebec. (2) Patterson's 'History of the County of Pictou' (1877), in his annotated Hector passenger list: 'Colin McKay and Family. Served in the Fraser Highlanders at the taking of Louisburg and Quebec. Settled on the East River below the Mines... \"McKay brothers\" of Liverpool, G.B., his grandsons' — and the Liverpool grandsons are the tree's own chain: Hugh (Pictou) -> William Malcolm Mackay (b.1851 Liverpool) -> Colin (b.1889 Saint John). (3) The primary document: the subsistence rolls of Fraser's Highlanders (National Archives, T.1/422) — entry 48 of the Colonel's own company, 23 August 1763, at the regiment's discharge in Quebec: 'Private Colin McKay', the only Colin McKay in any company's transcribed roll. His rank was private; online copies that promote him to sergeant are contradicted by the roll. The timeline fits at every step: discharged at Quebec in August 1763; back in Scotland, where a son was born at Beauly in 1772; the Hector in 1773; the East River, where he died 30 January 1804. The 1763 roll proves the regimental service; Patterson carries the battle tradition. A coda from Patterson's chapter on the Mines: in 1827 the General Mining Association 'purchased the farms of Dr. McGregor, William McKay, and Colin McKay' at the East River to sink the Albion Mines shafts — the veteran's family land became Stellarton's coal works. The same company held the Sydney Mines lease, where the Burns side of the family would mine a century later."
  },
  {
   "key": "service-william-whitcomb-drummer",
@@ -667,12 +673,13 @@
   "period": "1861-1865",
   "people": "William Rasellas Whitcomb (I_719320853), b. 15 Aug 1848 Binghamton NY; father of Florence Ruth Whitcomb",
   "headline": "William Rasselas Whitcomb: enlisted at 15, Co. I, 11th Illinois Cavalry",
-  "analysis": "BOOK-CONFIRMED (Whitcomb 1904, entry #850, which also lists his daughter 'Florence R., born June 14, 1888, Crary, N.D.' — the tree's Florence Ruth): 'at fifteen years of age enlisted in Company I, Eleventh Illinois Cavalry for service in the Civil War.' Family memory says drummer boy; the book gives cavalry enlistment at 15 — a boy that age in a cavalry company was typically the company musician/bugler, so the two accounts are compatible; his muster abstract would give the rank. Born Binghamton NY 1848, he was in Illinois (Springfield, Decatur) before homesteading at Crary, Dakota Territory; m. Ruth Ann Orr (b. Peoria) 1880. Primary records: Illinois State Archives' free online Civil War Muster and Descriptive Rolls Database; NARA compiled service record and pension file.",
-  "status": "CONFIRMED by 1904 family genealogy (Co. I, 11th Illinois Cavalry, age 15); rank pending muster abstract",
+  "analysis": "Confirmed by the 1904 family genealogy (entry #850, which also lists his daughter 'Florence R., born June 14, 1888, Crary, N.D.' — the tree's Florence Ruth): 'at fifteen years of age enlisted in Company I, Eleventh Illinois Cavalry for service in the Civil War.' Family memory says drummer boy; the book gives cavalry enlistment at 15 — a boy that age in a cavalry company was typically the company musician/bugler, so the two accounts are compatible; his muster abstract would give the rank. Born Binghamton NY 1848, he was in Illinois (Springfield, Decatur) before homesteading at Crary, Dakota Territory; m. Ruth Ann Orr (b. Peoria) 1880. Primary records: Illinois State Archives' free online Civil War Muster and Descriptive Rolls Database; NARA compiled service record and pension file.",
+  "status": "confirmed by the 1904 family genealogy (Co. I, 11th Illinois Cavalry, age 15)",
   "sources": [
    "https://archive.org/details/whitcombfamilyin00whit",
    "https://www.ilsos.gov/isavital/idotVeteransSearch.do"
-  ]
+  ],
+  "public_analysis": "Confirmed by the 1904 family genealogy (entry #850, which also lists his daughter 'Florence R., born June 14, 1888, Crary, N.D.' — the tree's Florence Ruth): 'at fifteen years of age enlisted in Company I, Eleventh Illinois Cavalry for service in the Civil War.' Family memory says drummer boy; the book gives cavalry enlistment at fifteen — a boy that age in a cavalry company was typically the company musician or bugler, so the two accounts are compatible. Born Binghamton NY 1848, he was in Illinois (Springfield, Decatur) before homesteading at Crary, Dakota Territory; m. Ruth Ann Orr (b. Peoria) 1880."
  },
  {
   "key": "service-robert-whitcomb-revolution",
@@ -684,8 +691,8 @@
   "period": "1775-1783",
   "people": "Robert Whitcomb (I_719320840), b. 1 May 1741 Rochester, Plymouth Co. MA, d. 26 Apr 1817 Bolton, Chittenden Co. VT",
   "headline": "Robert Whitcomb: multiple Revolutionary enlistments, American side",
-  "analysis": "BOOK-CONFIRMED (Charlotte Whitcomb, 'The Whitcomb Family in America', 1904, entry #64 — same pedigree Robert5/James4/James3/Robert2/John1, wife Eunice Sheldon m.1763, son Winslow b. 29 Sep 1773 Sharon, d. Bolton VT 26 Apr 1817, all matching the tree): enlisted 2 Feb 1776 in Capt. Stoddard's Company, Col. Burrall's Regiment; sergeant in Capt. Matthew Smith's company, Gen. David Waterbury's Regiment, joining at its formation 31 Mar 1781 (residence on the roll: Sharon, Conn.) — the brigade defended the coast at Horseneck, joined Washington at Phillipsburg July 1781, then served under Heath on the Westchester lines. So his service was CONNECTICUT, not Massachusetts; the book cites 'Record of Connecticut Men in the Revolution', pp. 564-569 (digitized on Archive.org). Moves per book: Greenwich MA -> Sharon CT -> Sunderland MA -> Richmond VT -> Bolton VT — 'ends up in Vermont after a few moves' exactly as the family remembers.",
-  "status": "CONFIRMED by 1904 family genealogy (service dates, units, sergeant rank); primary rolls: Record of Connecticut Men in the Revolution",
+  "analysis": "Confirmed by Charlotte Whitcomb's 'The Whitcomb Family in America' (1904, entry #64 — same pedigree Robert5/James4/James3/Robert2/John1, wife Eunice Sheldon m.1763, son Winslow b. 29 Sep 1773 Sharon, d. Bolton VT 26 Apr 1817, all matching the tree): enlisted 2 Feb 1776 in Capt. Stoddard's Company, Col. Burrall's Regiment; sergeant in Capt. Matthew Smith's company, Gen. David Waterbury's Regiment, joining at its formation 31 Mar 1781 (residence on the roll: Sharon, Conn.) — the brigade defended the coast at Horseneck, joined Washington at Phillipsburg July 1781, then served under Heath on the Westchester lines. So his service was Connecticut, not Massachusetts; the book cites 'Record of Connecticut Men in the Revolution', pp. 564-569 (digitized on Archive.org). Moves per book: Greenwich MA -> Sharon CT -> Sunderland MA -> Richmond VT -> Bolton VT — 'ends up in Vermont after a few moves' exactly as the family remembers.",
+  "status": "confirmed by the 1904 family genealogy (service dates, units, sergeant rank); primary rolls: Record of Connecticut Men in the Revolution",
   "sources": [
    "https://archive.org/details/whitcombfamilyin00whit",
    "https://archive.org/search?query=%22record+of+connecticut+men%22+revolution"
@@ -701,11 +708,12 @@
   "period": "1633-1662",
   "people": "John Whitcomb/Whetcombe (tree: d. Lancaster 1662) -> Robert (Scituate) -> James b.1668 -> James b.1697 — the direct Whitcomb line",
   "headline": "John Whetcombe: Dorchester 1633 -> Scituate 1640 -> Lancaster, d.1662",
-  "analysis": "Per the 1904 family genealogy: John appeared in Dorchester, Mass. by 1633 (possibly with Winthrop's 1630 fleet — no passenger list survives), church member 1635, 'well-to-do for the times... much given to buying and selling land', with an educated hand. Removed 1640 to Scituate: a 108-acre farm at the mouth of the North River (Marshfield side), town constable ('one of the most remunerative... offices'), one of the 27 Conihasset Partners from 1646, freeman of Plymouth Colony 3 June 1652. Spent his last eight years at Lancaster, the frontier town — log houses, bladder-skin windows, corn/tobacco/flax, every family grinding its own corn until a miller arrived 'to general rejoicing'. Died 24 Sept 1662, aged about 74, grave unmarked; widow Frances d.1671. English origins: as of 1904 the book could find no proven pedigree (it guessed Dorset/Somerset Whetcombes, Sherborne area). The tree's English generations — 'John b.1558 London', the Taunton births — go beyond the book, but the family's genealogist (the user's mother) worked with internet-era sources, Ancestry, and research visits to the UK, so these may rest on parish-register evidence unavailable in 1904. Treat the book's silence as a research boundary of its time, not a refutation; Citation check (2026-07-15, from the GEDCOM export): John b.1558 London carries NO citations; John b.1588 'Taunton' cites only Find A Grave; Robert b.1629 'Taunton' cites only 'Ancestry Family Trees'. So the attached evidence for these three is the weak source class — but her working evidence may exist unattached (papers, UK research notes). Open question for the family, not a verdict. The book also notes the 1676 destruction of Lancaster (King Philip's War) 'must have destroyed every article of luxury possessed by the early settlers, John Whetcombe's family not excepted.'",
-  "status": "wiki-mined (Whitcomb 1904); English generations predate the book's reach — possibly documented by the family's own later UK research",
+  "analysis": "Per the 1904 family genealogy: John appeared in Dorchester, Mass. by 1633 (possibly with Winthrop's 1630 fleet — no passenger list survives), church member 1635, 'well-to-do for the times... much given to buying and selling land', with an educated hand. Removed 1640 to Scituate: a 108-acre farm at the mouth of the North River (Marshfield side), town constable ('one of the most remunerative... offices'), one of the 27 Conihasset Partners from 1646, freeman of Plymouth Colony 3 June 1652. Spent his last eight years at Lancaster, the frontier town — log houses, bladder-skin windows, corn/tobacco/flax, every family grinding its own corn until a miller arrived 'to general rejoicing'. Died 24 Sept 1662, aged about 74, grave unmarked; widow Frances d.1671. English origins: as of 1904 the book could find no proven pedigree (it guessed Dorset/Somerset Whetcombes, Sherborne area). The tree's English generations — 'John b.1558 London', the Taunton births — go beyond the book, but the family's own genealogist worked with internet-era sources, Ancestry, and research visits to the UK, so these may rest on parish-register evidence unavailable in 1904. The book's silence is a research boundary of its time, not a refutation. In the tree as exported, John b.1558 London carries no citations, John b.1588 'Taunton' cites only Find A Grave, and Robert b.1629 'Taunton' cites only 'Ancestry Family Trees' — thin attachments, though her working evidence may survive unattached in papers and UK research notes. An open question for the family, not a verdict. The book also notes the 1676 destruction of Lancaster (King Philip's War) 'must have destroyed every article of luxury possessed by the early settlers, John Whetcombe's family not excepted.'",
+  "status": "sourced from the 1904 family genealogy (Whitcomb 1904)",
   "sources": [
    "https://archive.org/details/whitcombfamilyin00whit"
-  ]
+  ],
+  "public_analysis": "Per the 1904 family genealogy: John appeared in Dorchester, Mass. by 1633 (possibly with Winthrop's 1630 fleet — no passenger list survives), church member 1635, 'well-to-do for the times... much given to buying and selling land', with an educated hand. Removed 1640 to Scituate: a 108-acre farm at the mouth of the North River (Marshfield side), town constable ('one of the most remunerative... offices'), one of the 27 Conihasset Partners from 1646, freeman of Plymouth Colony 3 June 1652. Spent his last eight years at Lancaster, the frontier town — log houses, bladder-skin windows, corn/tobacco/flax, every family grinding its own corn until a miller arrived 'to general rejoicing'. Died 24 Sept 1662, aged about 74, grave unmarked; widow Frances d.1671. The book also notes the 1676 destruction of Lancaster (King Philip's War) 'must have destroyed every article of luxury possessed by the early settlers, John Whetcombe's family not excepted.'"
  },
  {
   "key": "era-hector-voyage",
@@ -730,9 +738,9 @@
   "qids_raw": "",
   "period": "all",
   "people": "",
-  "headline": "Scope and voice of this layer",
-  "analysis": "This layer records which Indigenous nations the family's ancestors lived near — and, in many cases, whose dispossession their settlement was part of. Constraints chosen with the user: it documents PROXIMITY and DOCUMENTED EVENTS from cited sources; it does not narrate or interpret Indigenous experience, which is not this project's (or an LLM's) story to tell. Nations are named with their present-day names alongside historical ones. Where the sources at hand don't identify the nation for a locality, the row says so rather than guessing. For living nations' own accounts, their official histories and the sources cited per row are the starting points.",
-  "status": "framing",
+  "headline": "What these notes do — and don't",
+  "analysis": "These notes record which Indigenous nations the family's ancestors lived near — and, in many cases, whose dispossession their settlement was part of. They hold to documented events, numbers and distances from cited sources. They do not try to tell Indigenous history from the inside: that story belongs to the nations themselves, and their own histories are the place to read it. Nations are named with their present-day names alongside historical ones, and where the sources don't identify a nation for a place, the note says so rather than guessing.",
+  "status": "editorial note",
   "sources": []
  },
  {
@@ -772,7 +780,7 @@
   "period": "1596-1746",
   "people": "Matoaka (Pocahontas) IS in the tree (I24060757899) -> Thomas Rolfe b.1615 -> Jane Rolfe b.1650 -> John Bolling b.1676",
   "headline": "Not proximity but descent: the Powhatan ancestor",
-  "analysis": "Here the relationship is not settlement near a nation — the family descends from one of its people, and the descent is documented (Patterson-style corroboration via the Varina Farms article naming Jane Rolfe and John Bolling). Matoaka (born Amonute, known as Pocahontas, baptized Rebecca; c.1596-1617) was a Powhatan woman, daughter of Wahunsenacawh, the Mamanatowick of Tsenacommacah — a network of some thirty Algonquian-speaking polities across Tidewater Virginia. The sourced record is harder than the romance: she was captured and held for ransom by English colonists in 1613, converted and married John Rolfe during captivity in 1614, and died at Gravesend in 1617, aged about 21. Her son Thomas Rolfe (b.1615, in this tree) returned to Virginia; the family's Varina, Charles City and Conjurers Neck plantations all sat within Tsenacommacah, in the generation after the 1622 war ended Henricus. Her story is among the most mythologized in North America — this layer records the documented facts and the descent, nothing more.",
+  "analysis": "Here the relationship is not settlement near a nation — the family descends from one of its people, and the descent is documented — the Varina Farms article independently names Jane Rolfe and John Bolling, both in this tree with matching dates. Matoaka (born Amonute, known as Pocahontas, baptized Rebecca; c.1596-1617) was a Powhatan woman, daughter of Wahunsenacawh, the Mamanatowick of Tsenacommacah — a network of some thirty Algonquian-speaking polities across Tidewater Virginia. The sourced record is harder than the romance: she was captured and held for ransom by English colonists in 1613, converted and married John Rolfe during captivity in 1614, and died at Gravesend in 1617, aged about 21. Her son Thomas Rolfe (b.1615, in this tree) returned to Virginia; the family's Varina, Charles City and Conjurers Neck plantations all sat within Tsenacommacah, in the generation after the 1622 war ended Henricus. Her story is among the most mythologized in North America — what stands here is the documented record and the descent, nothing more.",
   "status": "descent documented in tree + Varina article; biography per Wikipedia",
   "sources": [
    "https://en.wikipedia.org/wiki/Pocahontas",
@@ -814,7 +822,7 @@
   "period": "1647-1794",
   "people": "French-Canadian lines at La Prairie (1741-70), Yamaska (1751-94), Lotbinière and Portneuf (1674-1765)",
   "headline": "Kentaké, Kahnawake and Odanak: the family's seigneuries among mission communities",
-  "analysis": "The Jesuit seigneurie where the Leriger/Barault line lived was Kentaké — 'at the prairie' in the Kanien'kehá:ka (Mohawk) language, the name recorded in 1668 — and the La Prairie article notes it is where the story of Kateri Tekakwitha, the first North American Indigenous saint, took place. Today's Kanien'kehá:ka community of Kahnawake lies immediately upriver of La Prairie. At Yamaska (family births 1751-94), the neighbouring community is Odanak — the Abenaki First Nation at the mouth of the Saint-François, whose people had absorbed Wabanaki refugees from the New England wars; the same river country had earlier been home to the St. Lawrence Iroquoians, whose fortified villages were gone by the end of the 16th century. The censitaire farms at Lotbinière and Portneuf sat on the same corridor. Note the 1691 Schuyler raid at La Prairie in [[place-laprairie]] — the seigneurie was itself a battleground of the Anglo-Haudenosaunee wars.",
+  "analysis": "The Jesuit seigneurie where the Leriger/Barault line lived was Kentaké — 'at the prairie' in the Kanien'kehá:ka (Mohawk) language, the name recorded in 1668 — and the La Prairie article notes it is where the story of Kateri Tekakwitha, the first North American Indigenous saint, took place. Today's Kanien'kehá:ka community of Kahnawake lies immediately upriver of La Prairie. At Yamaska (family births 1751-94), the neighbouring community is Odanak — the Abenaki First Nation at the mouth of the Saint-François, whose people had absorbed Wabanaki refugees from the New England wars; the same river country had earlier been home to the St. Lawrence Iroquoians, whose fortified villages were gone by the end of the 16th century. The censitaire farms at Lotbinière and Portneuf sat on the same corridor. The seigneurie was itself a battleground of the Anglo-Haudenosaunee wars — Schuyler's raid struck La Prairie in 1691.",
   "status": "wiki-mined (La Prairie, Odanak)",
   "sources": [
    "https://en.wikipedia.org/wiki/La_Prairie,_Quebec",
@@ -831,11 +839,12 @@
   "period": "1790-1844",
   "people": "Brown/Lemarey corridor at Erie Township, 1804-1844",
   "headline": "Erie Township: a Métis-founded settlement — and an honest research gap",
-  "analysis": "The one documented Indigenous connection in the sources at hand: Erie 'was started in 1790 by Métis people moving south from Monroe,' with the log church of St. Joseph sur la Baie Miami — the family's French-Canadian line joined a Métis-founded francophone community. Which First Nations' homelands Monroe County occupies (the region's Anishinaabe peoples — Potawatomi, Odawa, Ojibwe — and Wyandot are the candidates), and how the 1830s removal era touched this specific township while the family lived there, is NOT stated in the articles mined so far. Recorded as a gap to research rather than filled by inference — Michigan treaty maps and Monroe County histories would answer it.",
-  "status": "partial — Métis founding sourced; nation identification flagged as open",
+  "analysis": "One connection is documented: Erie 'was started in 1790 by Métis people moving south from Monroe,' with the log church of St. Joseph sur la Baie Miami — the family's French-Canadian line joined a Métis-founded francophone community. Whose homelands Monroe County occupies — the region's Anishinaabe peoples (Potawatomi, Odawa, Ojibwe) and the Wyandot are the candidates — and how the removal era of the 1830s touched this township while the family lived there, the sources found so far don't say. Michigan treaty maps and Monroe County histories would answer it; until then it stays an open question.",
+  "status": "partial — Métis founding sourced; nation identification an open question",
   "sources": [
    "https://en.wikipedia.org/wiki/Erie_Township,_Michigan"
-  ]
+  ],
+  "public": false
  },
  {
   "key": "indigenous-dakota-minnesota",
@@ -846,9 +855,9 @@
   ],
   "qids_raw": "",
   "period": "1851-1870s",
-  "people": "Brown/Lemarey corridor at Oshawa Twp & St. Peter, Nicollet Co. — present by 1870 (Annie Marie Brown b.1870 Oshawa, gen 5)",
+  "people": "Brown/Lemarey household at Oshawa Twp & St. Peter, Nicollet Co. — censuses 1870 & 1880, births 1870-1882 (Annie Marie Brown b.1870 Oshawa, gen 5)",
   "headline": "The Dakota homeland: Traverse des Sioux, the 1862 war, and the exile that preceded the family",
-  "analysis": "The family's Minnesota townships sit at the exact centre of the Dakota dispossession the user named. The Treaty of Traverse des Sioux was signed 23 July 1851 AT the family's later doorstep (Traverse des Sioux/St. Peter): the Sisseton and Wahpeton Dakota ceded 21 million acres for $1,665,000 — after Governor Ramsey's initial offer of under three cents an acre, and with much of the payment diverted to traders' claimed 'Indian debts.' Eleven years later the US-Dakota War of 1862 ran up this same Minnesota River valley. Its aftermath: 38 Dakota men hanged at Mankato on 26 December 1862, the largest one-day mass execution in US history; Congress abolished the Dakota and Ho-Chunk reservations; in May 1863 the eastern Dakota were exiled from Minnesota, the state confiscating and selling their remaining land; Ramsey had called for the Dakota to 'be exterminated or driven forever beyond the borders of the state.' The family's corridor arrived into that emptied valley — documented at Oshawa township by Annie Marie Brown's 1870 birth, within eight years of the exile. Their farms were possible because of it.",
+  "analysis": "The family's Minnesota townships sit at the exact centre of the Dakota dispossession. The Treaty of Traverse des Sioux was signed 23 July 1851 AT the family's later doorstep (Traverse des Sioux/St. Peter): the Sisseton and Wahpeton Dakota ceded 21 million acres for $1,665,000 — after Governor Ramsey's initial offer of under three cents an acre, and with much of the payment diverted to traders' claimed 'Indian debts.' Eleven years later the US-Dakota War of 1862 ran up this same Minnesota River valley. Its aftermath: 38 Dakota men hanged at Mankato on 26 December 1862, the largest one-day mass execution in US history; Congress abolished the Dakota and Ho-Chunk reservations; in May 1863 the eastern Dakota were exiled from Minnesota, the state confiscating and selling their remaining land; Ramsey had called for the Dakota to 'be exterminated or driven forever beyond the borders of the state.' The family's corridor arrived into that emptied valley: the 1870 census shows Phillipe Brown and Helene Lemarey farming at Oshawa Township, with Annie Marie born that March — eight years after the exile; the household stands there again in the 1880 census, with births at Oshawa and St. Peter through 1882, before the family moved on to Pipestone County by 1885. Their farms were possible because of it.",
   "status": "wiki-mined (Dakota War of 1862, Treaty of Traverse des Sioux)",
   "sources": [
    "https://en.wikipedia.org/wiki/Dakota_War_of_1862",
@@ -867,7 +876,7 @@
   "period": "1874-present",
   "people": "Hart line at Regina (from Kirkoswald); Cliffords at Admiral (Gerard b.1921); Cameron b.2014 Saskatoon",
   "headline": "Treaty 4 and Treaty 6 lands: homesteads one generation after the clearing",
-  "analysis": "Admiral and Regina sit in Treaty 4 territory (the Qu'Appelle Treaty, first signed 15 Sept 1874 with Cree and Saulteaux nations, covering most of southern Saskatchewan — negotiated after Rupert's Land was sold to Canada 'without the Indigenous peoples whose traditional territories were sold' being included). Saskatoon is Treaty 6 territory (1876, Plains and Woods Cree): its distinctive clauses — the medicine chest, and 'protection from famine and pestilence' — were negotiated by chiefs facing starvation after the bison collapse and the 1870-74 smallpox epidemic. What followed is documented in James Daschuk's 'Clearing the Plains' (2013): federal policies 'designed to displace Indigenous populations from their traditional territories to make way for the settlement of the Prairies, including policies that amounted to forced starvation,' with Macdonald himself implicated — Daschuk calls the process ethnic cleansing and genocide. The family's homesteads (Regina by the 1890s, Admiral by the 1910s) belong to the settlement wave those policies cleared the way for; Wanuskewin, just outside Cameron's birth city, holds 6,000 years of Northern Plains Indigenous history. The 1885 North-West Resistance context is in [[place-saskatoon]].",
+  "analysis": "Admiral and Regina sit in Treaty 4 territory (the Qu'Appelle Treaty, first signed 15 Sept 1874 with Cree and Saulteaux nations, covering most of southern Saskatchewan — negotiated after Rupert's Land was sold to Canada 'without the Indigenous peoples whose traditional territories were sold' being included). Saskatoon is Treaty 6 territory (1876, Plains and Woods Cree): its distinctive clauses — the medicine chest, and 'protection from famine and pestilence' — were negotiated by chiefs facing starvation after the bison collapse and the 1870-74 smallpox epidemic. What followed is documented in James Daschuk's 'Clearing the Plains' (2013): federal policies 'designed to displace Indigenous populations from their traditional territories to make way for the settlement of the Prairies, including policies that amounted to forced starvation,' with Macdonald himself implicated — Daschuk calls the process ethnic cleansing and genocide. The family's homesteads (Regina by the 1890s, Admiral by the 1910s) belong to the settlement wave those policies cleared the way for; Wanuskewin, just outside Cameron's birth city, holds 6,000 years of Northern Plains Indigenous history. The 1885 North-West Resistance ran through the same country — see the Saskatoon note.",
   "status": "wiki-mined (Treaty 4, Treaty 6, Clearing the Plains)",
   "sources": [
    "https://en.wikipedia.org/wiki/Treaty_4",
@@ -883,11 +892,12 @@
   "period": "1880s-1996",
   "people": "the family's entire western-Canadian residence (Regina 1890s -> Saskatoon 2014+) falls inside the system's operating years",
   "headline": "The residential school system operated throughout the family's Canadian West",
-  "analysis": "Basic awareness, as the user asked: across more than 160 years, around 150,000 First Nations, Métis and Inuit children were taken into residential schools; physical and sexual abuse are documented; the Truth and Reconciliation Commission (2015) named the system a cultural genocide, the House of Commons and Pope Francis (2022) have since used the word genocide, and identification of unmarked graves at former school sites is ongoing. The last school closed in 1996 — within living memory of everyone in the tree's recent generations. Every prairie and BC community the family lived in existed alongside this system; the TRC's reports and the National Centre for Truth and Reconciliation are the sources to consult beyond this one-paragraph awareness note. UPGRADED with the Orlandini georeferenced dataset (Locations of Indian Residential Schools in Canada, York University, DOI 10.5683/SP2/FJG5TG; 181 school-location records; copy in context/irs_locations/): named schools near the family's homes, with era overlap. REGINA: the Regina Indian Industrial School (Presbyterian, 1891-1910) stood 6 km from the family's Regina addresses, operating through the exact years the Kirkoswald Harts arrived and Alexander Hart was born (1916 - just after its closure); Lebret/Qu'Appelle (1884-1998, Wa-Pii Moos-toosis) was 72 km. MAITLAND NS: Shubenacadie (Roman Catholic, 1929-1967, at Sipekne'katik) — the only residential school in the Maritimes — was 26 km from the Burns family's Maitland and Maple Grove homes, in operation throughout their residence; Mi'kmaw children from across the region were taken there. SASKATOON: St. Michael's at Duck Lake (1894-1996, Beardy's & Okemasis Willow Cree First Nation) 80 km, still operating when the family's Saskatoon era began. WHITE ROCK: St. Mary's Mission (1867-1984, Pekw'xe:yles) and St. Paul's North Vancouver (1899-1959, Eslha7an) both ~40 km, St. Mary's open for the first three decades of the Clifford household's residence. Admiral SK had no school within 250 km — recorded as measured, not assumed.",
+  "analysis": "Across more than 160 years, around 150,000 First Nations, Métis and Inuit children were taken into residential schools; physical and sexual abuse are documented; the Truth and Reconciliation Commission (2015) named the system a cultural genocide, the House of Commons and Pope Francis (2022) have since used the word genocide, and identification of unmarked graves at former school sites is ongoing. The last school closed in 1996 — within living memory of everyone in the tree's recent generations. Every prairie and BC community the family lived in existed alongside this system; the TRC's reports and the National Centre for Truth and Reconciliation hold the record itself. The named schools and distances that follow come from the Orlandini georeferenced dataset (Locations of Indian Residential Schools in Canada, York University, DOI 10.5683/SP2/FJG5TG). REGINA: the Regina Indian Industrial School (Presbyterian, 1891-1910) stood 6 km from where Alexander Hendry Hart was born in 1916 — it had closed six years before, and the family left Regina for the east shortly after his birth (how long his parents had been there is not recorded); Lebret/Qu'Appelle (1884-1998, Wa-Pii Moos-toosis), 72 km away, was still operating. MAITLAND NS: Shubenacadie (Roman Catholic, 1929-1967, at Sipekne'katik) — the only residential school in the Maritimes — was 26 km from the Burns family's Maitland and Maple Grove homes, in operation throughout their residence; Mi'kmaw children from across the region were taken there. DARTMOUTH NS: Alexander Hendry Hart grew up at Dartmouth from infancy; Shubenacadie stood 49 km away, opening in 1929 when he was thirteen and operating through his Dalhousie degrees and his Halifax law years, until 1967. SASKATOON: St. Michael's at Duck Lake (1894-1996, Beardy's & Okemasis Willow Cree First Nation) 80 km, still operating when the family's Saskatoon era began. WHITE ROCK: Semiahmoo children were taken to St. Mary's at Mission (Roman Catholic, 1867-1984, at Pekw'xe:yles), about 40 km up the Fraser — attended-school grounding from family knowledge, stronger than the nearest-distance measure; the nation's current chief has spoken of his grandfather surviving Kamloops. By the 1960s, after the 1951 Indian Act revision opened provincial schools, Semiahmoo children were in White Rock classrooms alongside the family's own — the removal era ending earlier here than in regions where the schools ran into the 1990s; St. Mary's itself operated, latterly as a student residence, until 1984. Admiral SK had no school within 250 km — measured, not assumed.",
   "status": "wiki-mined (system overview only; see TRC/NCTR for the record itself)",
   "sources": [
    "https://en.wikipedia.org/wiki/Canadian_Indian_residential_school_system",
-   "https://doi.org/10.5683/SP2/FJG5TG"
+   "https://doi.org/10.5683/SP2/FJG5TG",
+   "https://nctr.ca/residential-schools/british-columbia/st-marys-mission/"
   ]
  },
  {
@@ -898,13 +908,15 @@
   ],
   "qids_raw": "",
   "period": "1791-present",
-  "people": "Clifford household in White Rock, 1950s-1980s (Rodney, Phyllis d.2018 White Rock)",
+  "people": "Clifford household in White Rock, 1950s-1980s (Rodney, Phyllis d.2018 White Rock); Rod's 1960s White Rock classmates included Semiahmoo children",
   "headline": "White Rock beside the Semiahmoo: a nation at its smallest while the family lived there",
-  "analysis": "White Rock's waterfront was Semiahmoo (Coast Salish) home ground — permanent encampments stood at both ends of the present city's shore between first European contact (1791) and the 1850s, within Straits Salish territory running from Boundary Bay to Birch Bay. The Semiahmoo First Nation's reserve is today sandwiched between White Rock's boundary and the Canada-US border. The documented population line is stark: about 300 people in 1790; 250 by 1854 after smallpox and warfare; 38 members in 1909; 28 in 1963; 25 in 1971 — the very decades the Clifford household lived in White Rock correspond to the nation's smallest recorded numbers. The Semiahmoo people remain, one of the smallest First Nations in the region.",
-  "status": "wiki-mined (White Rock, Semiahmoo First Nation)",
+  "analysis": "White Rock's waterfront was Semiahmoo (Coast Salish) home ground — permanent encampments stood at both ends of the present city's shore between first European contact (1791) and the 1850s, within Straits Salish territory running from Boundary Bay to Birch Bay. The Semiahmoo First Nation's reserve is today sandwiched between White Rock's boundary and the Canada-US border. The documented population line is stark: about 300 people in 1790; 250 by 1854 after smallpox and warfare; 38 members in 1909; 28 in 1963; 25 in 1971 — the very decades the Clifford household lived in White Rock correspond to the nation's smallest recorded numbers. The Semiahmoo people remain, one of the smallest First Nations in the region. Semiahmoo children were taken to St. Mary's at Mission, about forty kilometres up the Fraser (family knowledge; the nation's current chief has also spoken publicly of his grandfather surviving Kamloops). By the 1960s — after the 1951 Indian Act revision opened provincial schools to First Nations children — Semiahmoo children were in White Rock's own classrooms, classmates of Rod; the removal era ended earlier here than in much of the country, where residential schools operated into the 1980s and '90s. St. Mary's itself ran, latterly as a student residence, until 1984.",
+  "status": "sourced (White Rock, Semiahmoo First Nation); family: St. Mary's attendance, 1960s shared classrooms",
   "sources": [
    "https://en.wikipedia.org/wiki/White_Rock,_British_Columbia",
-   "https://en.wikipedia.org/wiki/Semiahmoo_First_Nation"
+   "https://en.wikipedia.org/wiki/Semiahmoo_First_Nation",
+   "https://nctr.ca/residential-schools/british-columbia/st-marys-mission/",
+   "https://www.peacearchnews.com/news/kamloops-discovery-ripped-scab-off-residential-school-wounds-semiahmoo-first-nation-chief/"
   ]
  },
  {
@@ -913,14 +925,124 @@
   "qids": [],
   "qids_raw": "",
   "period": "1870s-present",
-  "people": "Burpee/Bridges educators -> Jeanette (nurse) -> Colin B. Mackay (UNB president) & Janet -> Alexander Hendry Hart QC -> the present generations; continuing: father (school principal), wife (two MAs, City of Saskatoon), the user (historian)",
+  "people": "Burpee/Bridges educators -> Jeanette (nurse) -> Colin B. Mackay (UNB president) & Janet -> Alexander Hendry Hart QC -> the present generations of teachers, principals and graduates on both sides",
   "headline": "Two systems called school: the family ladder and the parallel institution",
-  "analysis": "The user's observation, which this row exists to hold: from at least the Burpee/Bridges generation onward, this family's story is one of social mobility through education — while in the same country, in the same decades, schooling was the instrument of the residential system the TRC named a cultural genocide. The documented ladder runs in one unbroken line from the layer's own rows: Henry Seabury Bridges grew up on the family's Planter farm at Sheffield on the St. John River (see place-sheffield-parish-nb — the farms the family reached from Rowley, Marblehead and Haverhill), took his degrees (B.A., M.A., Ph.D., LL.D.; family recollection says Oxford or Cambridge — institution unverified), and became Professor of Classics at UNB 1881-95 — living on the campus, where his daughter Jeanette was born in 1889 (family-confirmed; tree: b. Fredericton 20 Aug 1889) — then Superintendent of Saint John city schools 1896-1926; his brother Hedley Vicars Burpee Bridges, Principal of the Provincial Normal School 1906-33, trainer of New Brunswick's teachers — UNB's Bridges House is named for them both. Henry's daughter Jeanette trained as a nurse (WWI service); her son Colin B. Mackay (UNB '42, UBC law) was president of UNB 1953-69, Canada's youngest, growing it from 800 to 5,000 students — with the honest caveat (user, 2026-07-15) that his path ran through privilege as much as schooling: he was grandson of William Malcolm Mackay, the Liverpool-born Saint John lumber baron and one of New Brunswick's richest men (the same 'McKay brothers of Liverpool' Patterson traced to the Hector veteran), and the presidency came via family networks — Beaverbrook chose him 'over the objections of many.' What he did with it is the other half: he was a champion of education as social mobility in Canada and in Africa. So the ladder is not a pure meritocratic story — inherited wealth built some rungs — which only sharpens the underlying contrast this row exists to hold; her daughter Janet married Alexander Hendry Hart QC — Regina-born son of a Scottish-immigrant engineer in the oil sector back when that was a working-class trade (Alexander Hart b.1883 Lanark, gen 4), he went through university and law school, took silk, and rose to vice-president of CN Rail (user, 2026-07-15). Laura Louise Burpee taught as far afield as South Africa (1935 crossing in the tree). And the pattern continues in the living generations on BOTH sides (user, 2026-07-15): his father — raised in the working-class household of the D-Day veteran and the war bride — became an elementary school principal; his mother came from the same Mackay wealth background as Colin B. — though not wealthy enough to be spared working — and both his parents were teachers/principals with a great deal of university between them, so the user's own upbringing was professional-class, not working-class: he is precise about which rungs were his family's climbing and which were already built. He works as a university historian; his wife, from a working-class Burns household out of the Cape Breton coal towns, holds two master's degrees and serves in management at the City of Saskatoon — the freshest first-generation climb in the family is hers. Her mother achieved a university degree out of a very working-class upbringing. (user, 2026-07-15) His father's brother Wayne (Victor) Clifford rose to be a top official in the Alberta government — four children of that one working-class White Rock household between them producing a principal, a senior official, and their children's degrees beyond. All of it through public education. The timeline against the other system, from this layer's own rows: while H.S. Bridges superintended Saint John's schools (1896-1926), the Regina Indian Industrial School operated 6 km from the family's Regina homes (1891-1910); while Colin B. Mackay presided over UNB (1953-69), Shubenacadie — the Maritimes' one residential school, 26 km from the Burns farms — ran until 1967, taking Mi'kmaw children from Sipekne'katik and beyond. From the Planter farm at Sheffield to a birth on the university campus to the president's office in three generations — same state, same decades, same word 'school': for one family a ladder, for the nations around them an instrument of removal. The contrast is stated structurally and left there — the other side of it is not this project's story to tell (see indigenous-framing).",
-  "status": "user reflection + sourced family careers (UNB, Wikipedia) + this layer's own IRS rows",
+  "analysis": "From the Burpee/Bridges generation onward, this family's story is one of climbing by education — while in the same country, in the same decades, schooling was also the instrument of the residential school system the TRC named a cultural genocide. The ladder runs in one unbroken line. Henry Seabury Bridges grew up on the family's pre-Loyalist Planter farm at Sheffield on the St. John River and took every degree at the province's own university — B.A. 1869 at eighteen with the Alumni Gold Medal, M.A. 1871, honorary Ph.D. 1888, LL.D. 1914 — plus a postgraduate course in classics at Oxford. He was Professor of Classics at UNB, 1881-96, living on the campus, where his daughter Jeanette was born in 1889; then Superintendent of Saint John city schools, 1896-1926. His brother Hedley Vicars Burpee Bridges was Principal of the Provincial Normal School, 1906-33, trainer of New Brunswick's teachers — UNB's Bridges House is named for them both. Jeanette trained as a nurse and served through the First World War; her son Colin B. Mackay (UNB '42, UBC law) was president of UNB 1953-69, Canada's youngest, growing it from 800 to 5,000 students. His path ran through privilege as much as schooling: grandson of William Malcolm Mackay, the Saint John lumber baron — the same McKay line Patterson traced to the Hector veteran — he came to the presidency through family networks; Beaverbrook chose him 'over the objections of many.' What he did with the office is the other half: he championed education as social mobility, in Canada and in Africa. His sister Janet married Alexander Hendry Hart QC — Regina-born son of a Scottish immigrant carpenter, a skilled tradesman who never saw a university — who went to Dalhousie, served six years with the Royal Canadian Artillery, finished his law degree in 1947, took silk, and rose through a quarter-century at CN to Senior Vice President, ending as British Columbia's Agent General in London, 1981-87. Laura Louise Burpee taught as far afield as South Africa. And the pattern holds in the living generations, on both sides. In the grandparents' generation, Rod, Mary and Judy all went to university: Rod, raised in the working-class household of the D-Day veteran and the war bride, became an elementary school principal — his brother Wayne Clifford a top official in the Alberta government, from the same four-child White Rock household; Mary is Alexander and Janet Hart's daughter; Judy took her degree out of a very working-class start. In the next, both of Cameron and Desmond's parents hold graduate degrees: a university historian, and the freshest climb of all — out of a working-class Burns household from the Cape Breton coal towns, two master's degrees and a management career at the City of Saskatoon. Nearly all of it through public education — though not every rung was newly built: inherited wealth laid some of them, and the family counts both. Against that ladder, the timeline of the other system: while H.S. Bridges superintended Saint John's schools (1896-1926), the Regina Indian Industrial School operated 6 km from the family's Regina homes (1891-1910); while Colin B. Mackay presided over UNB (1953-69), Shubenacadie — the Maritimes' one residential school, 26 km from the Burns farms — ran until 1967, taking Mi'kmaw children from Sipekne'katik and beyond. From the Planter farm at Sheffield to a birth on the university campus to the president's office in three generations — same state, same decades, same word 'school': for one family a ladder, for the nations around them an instrument of removal.",
+  "status": "family reflection; careers sourced (UNB, Wikipedia); school distances from the Orlandini dataset",
   "sources": [
    "https://en.wikipedia.org/wiki/Colin_B._Mackay",
    "https://lib.unb.ca/archives/unbhistory/buildings/bridges-house",
    "https://doi.org/10.5683/SP2/FJG5TG"
+  ]
+ },
+ {
+  "key": "person-henry-bridges",
+  "kind": "person",
+  "period": "1850-1932",
+  "qids": [
+   "Q7492719",
+   "Q203403",
+   "Q2138"
+  ],
+  "people": "Henry Seabury Bridges (b. Sheffield NB, Nov 1850; d. Saint John, 11 Dec 1932), son of Henry Putnam Bridges & Elizabeth Ann Burpee; father of Jeanette Drysdale Bridges; grandfather of UNB president Colin B. Mackay",
+  "headline": "'Please, Teacher, was that God?' — Dr. H.S. Bridges of Saint John",
+  "analysis": "Henry Seabury Bridges entered UNB from the Sunbury Grammar School at Sheffield in 1866 and graduated B.A. in 1869, not yet nineteen, with the Alumni Gold Medal — then M.A. 1871, an honorary Ph.D. 1888, an LL.D. 1914, and a postgraduate course in classics at Oxford between teaching posts. He taught at his own Sheffield school, the Collegiate School in Fredericton and the High School at St. Stephen; became principal of the Saint John Grammar School in 1879; was UNB's Professor of Classics from 1881 to 1896 — three of his children, Jeanette among them, were born in Fredericton in those years — then returned to Saint John as principal of the new High School and city superintendent, and ran the city's schools until illness stopped him in 1922, superintendent emeritus for his last decade. His superintendent's 1879 report had already caught the method: 'the boys shall fairly master every lesson before leaving it.' Among Saint John teachers the favourite story was of a Grade 1 girl, days into school, who watched him leave her classroom and asked, 'Please, Teacher, was that God?' At his funeral in December 1932 the Telegraph-Journal counted 'the Protestant, Catholic, and Jewish communities, a cross-section of Saint John not often disclosed.' In 1943 a memorial window, the gift of his daughters, was unveiled in UNB's Memorial Hall: Aristotle instructing his followers, over the mottoes Fide et Fiducia and Fide et Fortitudine — faith and courage, faith and fortitude.",
+  "status": "documented — UNB Archives (The Register 1924, UA Case 77), UNB Educational Review obituary (Jan 1933), Grand Lodge of NB memorial, Bridges House plaque",
+  "sources": [
+   "https://discovermasonrynb.online/resources/PDFs/Bridges%20Henry%20and%20Hedley.pdf",
+   "https://lib.unb.ca/archives/unbhistory/buildings/bridges-house"
+  ],
+  "research_notes": "Birth date conflict: tree 18 Nov 1850 vs UNB Educational Review obit 23 Nov 1850 — reconcile against Sunbury parish records. Professorship end year: UNB Archives faculty entry 1881-1896 (Classics and History); Memorial Hall window text and Bridges House plaque say 1881-1895; Masonic bio 'until 1896' — he moved to the Saint John posts in 1896. Oxford: postgraduate course in classics, no degree taken (Grand Lodge bio + Educational Review obit); while at Oxford he was appointed second master of Saint John Grammar School under Dr. Coster — the tree's undated Oxford RESI entry and the corrupted 'M.a., Phd., Ll.d.' place record trace to this. Encaenia: Address in Praise of Founders 1886 & 1892, Alumni Oration 1913; UNB Senate member. Masonic: Grand Master of NB 1909-1911 (brother Hedley GM 1914-16, the only Fredericton man to hold it); 1919 London Peace Jubilee delegation (Proceedings 1920). Superintendency: dual principal+superintendent role 1896-1907, split by the Manual Training System and Compulsory School Law; plaque gives 1896-1926, obit has active till fall 1922 then emeritus. Further UNB Archives sources: Milham, Greek An' Latin An' A' (1986) p.80; Montague, A Pictorial History of UNB (1992) p.46."
+ },
+ {
+  "key": "arc-clifford-minnesota",
+  "kind": "arc",
+  "period": "1859-1889",
+  "qids": [],
+  "public": false,
+  "people": "William J Clifford (b. Jan 1817 Ireland, d. 1904 Pipestone) -> Joseph Clifford (b. 15 Aug 1861 'Minnesota') m. Annie Marie Brown -> James Raymond Clifford (b. 1889 Osakis)",
+  "headline": "The Cliffords reached Minnesota 1859-1861 — a decade before the Browns",
+  "analysis": "Census-checked (family, 2026-07-16): a sister was born at Wales, Erie County, New York in 1859, and Joseph's 1861 birth is recorded as just 'Minnesota' — so the Irish Clifford family crossed into Minnesota between 1859 and August 1861. That puts them in the state before and through the U.S.-Dakota War of 1862 (location during the war unknown), while the Browns arrived into the post-exile valley by the 1870 census. The tree's 'Gray, Pipestone' birthplaces for the 1861-1870 children are back-projections from the family's 1880 residence — Pipestone County had no settlers until c.1874. Confirmed Clifford chain: 1875 Minnesota state census at Courtland, NICOLLET County (the Browns' county — Oshawa Twp and Courtland both sit by St. Peter); 1880 federal census at Gray Twp, Pipestone County; 1885 state census still at Gray, the same census that shows the Browns at Burke Twp, Pipestone — the two families' convergence point, where Joseph Clifford met Annie Marie Brown; children from 1888, James Raymond b. Osakis (Douglas Co.) Dec 1889; Orange Twp, Douglas Co. 1900; Ramsey Co. North Dakota 1910 (the Whitcomb/Crary county); naturalized in Canada 1915; Bone Creek/Swift Current 1921; both buried Scotsguard.",
+  "status": "open — TESTS: 1865 Minnesota state census and 1870 federal census for William J Clifford's household would pin the 1860s township and the children's birthplaces",
+  "sources": []
+ },
+ {
+  "key": "era-constant-motion",
+  "kind": "era",
+  "period": "1620-2016",
+  "qids": [
+   "Q326295",
+   "Q203403",
+   "Q2123",
+   "Q629056",
+   "Q10566"
+  ],
+  "people": "323 grounded parent-to-child steps across the Clifford and Hart lines; exemplars: Joseph Clifford (Minnesota -> North Dakota -> Saskatchewan in one life), Susan Rankin McMillan (Saint John -> Liverpool -> Key West -> Rothesay)",
+  "headline": "Always moving: in every era but one, most children were born away from a parent's birthplace",
+  "analysis": "The tree's own records, counted: of 323 traceable parent-to-child steps in these two lines, 70 per cent of children were born somewhere other than a parent's birthplace. Exactly one half-century sits still — 1700-1749, in the settled New England towns and the St. Lawrence seigneuries — and in every other era at least six of ten children were born away. The pace rose as the frontier moved west: among ancestors born 1850-1899 whose lives the censuses can follow, every single one moved at least twice, averaging a move roughly every twelve years. And the moves kept landing on new ground: sixty documented arrivals came within twenty-five years of the destination's founding, from Plymouth three years after the Mayflower to Rowley one year after its planting, Crary four years after the railway siding, Admiral ten years after the hamlet appeared, and White Rock before the city was incorporated at all. The places that did hold sit behind the frontier, not on it. The North River towns of Plymouth County — Scituate, Marshfield, Pembroke, Hanson — held eight consecutive generations from 1630 to 1872, the deepest North American root in the tree; Rowley and Ipswich held five generations across 140 years; Plymouth, Barnstable and Concord each held four to six generations over 130-175 years. Saint John and Rothesay held six generations across 181 years, opened by a Loyalist-era marriage in 1792 and closed by a death at Rothesay in 1973; the Planter farms at Sheffield and Maugerville held six generations from the 1763 arrival into the 1880s. West of the Great Lakes nothing held longer than about fifty-five years — Michigan, Minnesota, Dakota and Saskatchewan were each one or two generations' stop — until the Pacific coast. Even there the first touch lapsed — the Davidsons reached Vancouver by the end of the First World War, but the direct line left when Mary Davidson married — and the hold that lasted was opened in about 1936 by the widowed Florence Clifford, and is still open. Historians who counted found this churn general across settler North America — in a typical nineteenth-century town about half the families present at one census were gone by the next — so this family is an extreme case of a common pattern, not an exception to a settled norm. Constant re-settlement onto newly taken land was not incidental to the colonial project; it was how it worked.",
+  "status": "sourced — the numbers are arithmetic on the tree's grounded records (2026-07-16); founding dates from Wikidata; the comparisons are published mobility histories",
+  "sources": [
+   "Computed from the tree's grounded birth, census and death records, 2026-07-16",
+   "S. Thernstrom, The Other Bostonians (1973); M. Katz, The People of Hamilton, Canada West (1975); D. Gagan, Hopeful Travellers (1981)",
+   "J. Belich, Replenishing the Earth (2009); J. Weaver, The Great Land Rush (2003)"
+  ]
+ },
+ {
+  "key": "era-last-best-west",
+  "kind": "era",
+  "period": "1896-1914",
+  "qids": [
+   "Q2123",
+   "Q4683624",
+   "Q631196",
+   "Q6415798",
+   "Q1011787",
+   "Q1002124"
+  ],
+  "people": "James Raymond Clifford (Minnesota-born, m. Crary ND 1913, at Admiral SK by 1921); Thomas & Mary Davidson (Ayrshire -> Regina by 1916); Alexander Hart (Lanarkshire -> Montreal 1912 -> Regina by 1916)",
+  "headline": "The Last Best West: two streams meet in Saskatchewan",
+  "analysis": "Between the mid-1890s and 1914 Canada ran the largest immigration boom in its history, advertising free 160-acre homesteads on the prairies as the 'Last Best West'; in the peak year, 1913, it admitted over 400,000 people. Two of the biggest streams were Americans moving north over the line — close to a million in those years, many of them earlier European emigrants making a second or third move — and Scots, whose emigration ran at its historic peak in the same decade. This family rode both streams at once. The Cliffords came as the Americans: a family already three states deep into the U.S. frontier crossed from North Dakota into the new province, and Gerard was born at Admiral in 1921, ten years after the hamlet appeared on the rail line. The Harts came as the Scots: the Davidsons left their Ayrshire villages around 1912 — the parents carrying on to Vancouver, where the direct line's stay ended when Mary Davidson married — and Alexander Hart, a Lanarkshire carpenter's apprentice, landed at Montreal in 1912 and was in Regina by 1916; shortly after their son was born there the family left for the east, and the next generation grew up at Dartmouth. Treaty 4 had cleared that ground one generation earlier.",
+  "status": "sourced — family movements are tree and census records; the boom numbers are standard immigration history",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dominion_Lands_Act",
+   "Tree records: Crary marriage 1913; Admiral birth 1921; Regina residences 1916; Montreal arrival 1912"
+  ]
+ },
+ {
+  "key": "era-dustbowl-exodus",
+  "kind": "era",
+  "period": "1929-1951",
+  "qids": [
+   "Q4683624",
+   "Q7435800",
+   "Q876122",
+   "Q629056"
+  ],
+  "people": "Florence Ruth Whitcomb Clifford (widowed 1933, to the Lower Mainland c. 1936 with four children); James Raymond Clifford (d. Admiral 1933); Joseph Clifford (d. Scotsguard 1949)",
+  "headline": "Leaving the dust: the family's exit from the Palliser Triangle",
+  "analysis": "Admiral and Scotsguard sit in the dry southwest corner of the Palliser Triangle, the belt hit hardest when drought and the wheat collapse arrived together after 1929. Saskatchewan — Canada's third most populous province in 1931 — lost roughly a quarter of a million people to out-migration in the Depression decade, and the dry southwest lost most heavily; many of its hamlets never recovered. The family's exit tracks the region's, and it was a widow who led it. James Raymond died at Admiral in 1933, mid-Depression; about three years later Florence brought their four children out of Saskatchewan to the Lower Mainland — a Depression widow's migration, made in the middle of the dust years, and the beginning of the family's continuous presence on the coast. Gerard went to the Second World War from British Columbia, married in England in 1944, and came back to the coast: his son was born at New Westminster in 1951. Joseph, the Minnesota-born grandfather, died at Scotsguard in 1949 — a town that today is nearly a ghost town. Within thirty years of arriving, the Saskatchewan chapter was over for this line; the moving that had brought them there carried them out again.",
+  "status": "sourced — deaths and the coast move are tree records; the exodus numbers are census counts",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Palliser%27s_Triangle",
+   "Tree records: Admiral death 1933; Scotsguard death 1949; New Westminster birth 1951; White Rock residence"
+  ]
+ },
+ {
+  "key": "era-montreal-exodus",
+  "kind": "era",
+  "period": "c. 1968-1987",
+  "qids": [
+   "Q340",
+   "Q24639",
+   "Q629056"
+  ],
+  "people": "Mary Davidson (Vancouver -> Regina on marriage -> family raised in Dartmouth); Alexander Hendry Hart QC and family (Montreal -> Vancouver, late 1960s; Agent General 1981-87)",
+  "headline": "Out of Montreal: the English out-migration, and a family in it",
+  "analysis": "It was a return before it was an exodus: the Davidsons had reached Vancouver by the end of the First World War, and the direct line left the coast when Mary Davidson married Alexander Hart and raised her family in Dartmouth. Two generations later her son Alexander Hendry Hart, whose quarter-century with CN was based at the railway's Montreal head office, brought the family back west in the late 1960s — early in the English drift out of Montreal that became a full exodus after the 1976 election and Bill 101, when Quebec lost well over a hundred thousand English speakers and the head offices moved down the 401. It was the era Toronto overtook Montreal as the country's corporate capital. He finished his career on the Pacific as president of the Vancouver Board of Trade and then British Columbia's Agent General in London, and the family's centre of gravity settled on the Lower Mainland — where the Clifford line, out of Saskatchewan in 1936, already was.",
+  "status": "family-confirmed trend — the departure is family memory and the sourced career; the exodus numbers are census counts",
+  "sources": [
+   "Globe and Mail obituary, 7 Feb 2009 (career: CN Senior VP; Vancouver Board of Trade; BC Agent General 1981-87)",
+   "https://en.wikipedia.org/wiki/Anglophone_exodus_from_Quebec"
   ]
  }
 ]

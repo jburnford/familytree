@@ -125,3 +125,6 @@ Rowley MASS,Q2302509,Rowley,"Self-fill from verified siblings incl. 'Rowley Esse
 "London Bridge, London, England",Q84,London,"Josiah Keen b.1620. 'London Bridge' is a structure, not a settlement; grounded to the city.",
 "of Horne Hill, London, England",Q84,London,Elizabeth Johnson b.1634. 'Horne Hill' unresolvable (Herne Hill as a name is anachronistic for 1634); grounded container-level to London. PROVISIONAL.,yes
 "Sheffiled, New Brunswick, Canada",Q3365926,Sheffield,"Misspelling of Sheffield, community in Sunbury County, NB. Verified: coords, P131 New Brunswick.",
+Winchester,Q172157,Winchester,"Victor Septimus Clark 1969 probate. Auto-match was Q575394 (Winchester, Illinois) — wrong continent; family's Winchester is the Hampshire cathedral city (probate registry). Verified via MCP: P625 51.06,-1.31.",
+"Winchester, Hampshire",Q172157,Winchester,"Phyllis Mabel Clarke 1944 event. Vector match Q2304556 = Winchester, Cheshire Co, NEW Hampshire — verifier matched wrong 'Hampshire'. Correct: city in Hampshire, England.",
+Marshfield,Q2414159,Marshfield,"Kenelm Winslow 1643 residence. Auto-match Q1215860 (Gloucestershire village) — but Winslows founded Marshfield, Plymouth Co MA; longer sibling strings already ground there. 1586-birth anachronism stays flagged in era_context.",

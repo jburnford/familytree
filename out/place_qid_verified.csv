@@ -576,7 +576,7 @@ P00122,"Havana, Cuba",1,Q1563,Havana,capital and largest city of Cuba,23.136667,
 P00126,"Vimy, Departement du Pas-de-Calais, Nord-Pas-de-Calais, France",1,Q318759,Vimy,"commune in Pas-de-Calais, France",50.372500,2.810556,,vector,
 P00197,New Westminster,1,Q876122,New Westminster,"city in British Columbia, Canada",49.206900,-122.911000,,vector,
 P00202,"Petersfield, Hampshire, Berkshire",1,Q1247815,Petersfield,"town in Hampshire, England",51.003769,-0.934530,,vector,
-P00223,Winchester,1,Q575394,Winchester,"county seat of Scott County, Illinois, USA",39.629778,-90.455964,—,self,
+P00223,Winchester,1,Q172157,Winchester,"Victor Septimus Clark 1969 probate. Auto-match was Q575394 (Winchester, Illinois",51.063333,-1.308611,—,human,override
 P00262,"Seaside, Clatsop, Oregon",1,Q2624434,Seaside,"city in Oregon, USA",45.992778,-123.922222,Clatsop County,containment,
 P00279,"Delaware County, NY",1,Q115289,Delaware County,"county in New York, United States",42.200000,-74.960000,New York,containment,
 P00283,"Springfield, Hamilton, Ohio",1,Q266226,Springfield Township,"township in Hamilton County, Ohio, United States",39.244167,-84.526111,Hamilton County,containment,
@@ -606,7 +606,7 @@ P00997,"Everett, Washington",1,Q392599,Everett,"city in and county seat of Snoho
 P01000,"Mecklenburg, VA",1,Q510885,Mecklenburg County,"county in Virginia, United States",36.680000,-78.370000,Virginia,containment,
 P01001,GA,1,Q1428,Georgia,state of the United States of America,33.000000,-83.500000,—,self,
 P01020,"Jamestown, James City, VA",1,Q323813,Jamestown,fort and town established in the Virginia Colony,37.209167,-76.777500,James City County,containment,
-P01030,Marshfield,1,Q1215860,Marshfield,"village and civil parish in Gloucestershire, UK",51.462000,-2.317000,—,self,
+P01030,Marshfield,1,Q2414159,Marshfield,Kenelm Winslow 1643 residence. Auto-match Q1215860 (Gloucestershire village) — b,42.091667,-70.706111,—,human,override
 P01039,Seattle,1,Q5083,Seattle,"city in and county seat of King County, State of Washington, United States",47.605000,-122.330000,,vector,
 P01064,"Nagasaki, Nagasaki, Japan",1,Q38234,Nagasaki,"Birthplace of Kate Walker (b.1887), daughter of Sato Fukuda. Verified: P131 -> Nagasaki Pr",32.749528,129.879639,—,human,override
 P01072,"Karachi, Sindh, Pakistan",1,Q8660,Karachi,"provincial capital of Sindh, Pakistan",24.860000,67.010000,,vector,
@@ -805,7 +805,7 @@ P01172,"Rothsay, King's, New Brunswick, Canada",1,Q115174521,Rothsay,"human sett
 P01178,"Saanich, Vancouver Island, British Columbia, Canada",1,Q179553,Saanich,"district municipality in British Columbia, Canada",48.484000,-123.381000,British Columbia,containment(+1 up),desc-confirms-region
 P01179,"Liverpool, St Bride, Liverpool, Lancashire, England",1,Q24826,Liverpool,"city in Merseyside, England, United Kingdom",53.407222,-2.991667,Liverpool,containment(+1 up),desc-confirms-region
 P01195,"Maugerville, British Columbia, Canada",1,Q3365848,Maugerville,"human settlement in New Brunswick, Canada",45.870600,-66.446700,Canada,containment(+1 up),desc-confirms-region
-P01201,"Winchester, Hampshire",1,Q2304556,Winchester,"town in Cheshire County, New Hampshire, United States",42.773333,-72.383056,,vector,settlement-over-admin+desc-confirms-region
+P01201,"Winchester, Hampshire",1,Q172157,Winchester,"Phyllis Mabel Clarke 1944 event. Vector match Q2304556 = Winchester, Cheshire Co",51.063333,-1.308611,—,human,override
 P00006,Regina Saskatchewan Canada,1,Q2123,Regina,"No commas, so the parser saw one giant leaf. Q2123 verified P131 -> Saskatchewan",50.454722,-104.606667,,human,override
 P00030,"Rothesay, N.b",1,Q240864,Rothesay,"Town in Kings County, NB (P131 verified). Settlement over parish per the record-",45.383056,-65.996945,,human,override
 P00232,"White Rock, B.C",1,Q629056,White Rock,Verified P131 -> Metro Vancouver Regional District. Wikidata also offers Q226091,49.019900,-122.803000,,human,override

@@ -39,6 +39,7 @@ Q1965,New Brunswick,province of Canada,46.600000,-66.000000,3,true
 Q6415798,Kirkoswald,"village in South Ayrshire, Scotland, UK",55.330000,-4.766670,3,true
 Q376786,Ipswich,"town in Essex County, Massachusetts, United States",42.679167,-70.841667,3,true
 Q1898698,Wellington,"town in Shropshire, England",52.700100,-2.515700,3,true
+Q2414159,Marshfield,"town in Plymouth County, Massachusetts, United States",42.091667,-70.706111,3,true
 Q523240,Concord,"town in Middlesex County, Massachusetts, United States",42.460278,-71.349445,3,true
 Q20707870,Oshawa,"Human settlement in NICOLLET County, MN (NB: a second Oshawa exists in Cass Coun",44.300278,-94.105278,3,true
 Q603616,Maybole,"town (burgh) in South Ayrshire, Scotland, UK",55.354500,-4.681490,3,true
@@ -75,7 +76,6 @@ Q304284,Freetown,town in Massachusetts,41.772778,-71.027222,2,true
 Q3571458,Yamaska,"municipality in Montérégie, Quebec, Canada",46.008056,-72.916667,2,true
 Q21,England,country,53.000000,-1.000000,2,true
 Q181071,New Romney,"town in Kent, England",50.985000,0.941000,2,true
-Q2414159,Marshfield,"town in Plymouth County, Massachusetts, United States",42.091667,-70.706111,2,true
 Q6781187,Maryhill,"suburb of Glasgow, Scotland, UK",55.894100,-4.294400,2,true
 Q983754,Moorhead,"City in Clay County, Minnesota.",46.873889,-96.767222,2,true
 Q1952,Nova Scotia,province of Canada,45.000000,-63.000000,2,true
@@ -137,6 +137,7 @@ Q2194250,Penkridge,"town and civil parish in South Staffordshire, UK",52.725200,
 Q507517,Rochester,"town and former city in the unitary authority of Medway in Kent, England",51.387640,0.505460,2,true
 Q2082,St. John's,"capital and largest city of the province of Newfoundland and Labrador, Canada",47.561389,-52.711945,2,true
 Q36312,Calgary,"largest city in Alberta, Canada",51.047500,-114.062500,2,true
+Q172157,Winchester,"Victor Septimus Clark 1969 probate. Auto-match was Q575394 (Winchester, Illinois",51.063333,-1.308611,2,true
 Q38234,Nagasaki,"Birthplace of Kate Walker (b.1887), daughter of Sato Fukuda. Verified: P131 -> Nagasaki Pr",32.749528,129.879639,2,true
 Q9679,Isle of Wight,"Was grounded to Q17581816 — a WATSONIAN VICE-COUNTY, a botanical recording grid ",50.700000,-1.300000,2,true
 Q172,Toronto,"capital and largest city of the province of Ontario, Canada",43.670278,-79.386667,2,true
@@ -407,7 +408,6 @@ Q1948,Manitoba,province of Canada,55.000000,-97.000000,1,true
 Q1563,Havana,capital and largest city of Cuba,23.136667,-82.358889,1,true
 Q318759,Vimy,"commune in Pas-de-Calais, France",50.372500,2.810556,1,true
 Q1247815,Petersfield,"town in Hampshire, England",51.003769,-0.934530,1,true
-Q575394,Winchester,"county seat of Scott County, Illinois, USA",39.629778,-90.455964,1,true
 Q2624434,Seaside,"city in Oregon, USA",45.992778,-123.922222,1,true
 Q115289,Delaware County,"county in New York, United States",42.200000,-74.960000,1,true
 Q266226,Springfield Township,"township in Hamilton County, Ohio, United States",39.244167,-84.526111,1,true
@@ -425,7 +425,6 @@ Q5468,Durban,"city in KwaZulu-Natal, South Africa",-29.858333,31.025000,1,true
 Q5430214,Fairfield,"district of Liverpool, Merseyside, England",53.404000,-2.935000,1,true
 Q2233365,Waterville,"city in Allamakee County, Iowa, United States",43.208056,-91.295000,1,true
 Q1428,Georgia,state of the United States of America,33.000000,-83.500000,1,true
-Q1215860,Marshfield,"village and civil parish in Gloucestershire, UK",51.462000,-2.317000,1,true
 Q5083,Seattle,"city in and county seat of King County, State of Washington, United States",47.605000,-122.330000,1,true
 Q8660,Karachi,"provincial capital of Sindh, Pakistan",24.860000,67.010000,1,true
 Q12439,Detroit,"city in and county seat of Wayne County, and largest city in State of Michigan, United States",42.331667,-83.047500,1,true
@@ -514,7 +513,6 @@ Q511964,Petersburg,"independent city in Virginia, United States",37.212950,-77.4
 Q122548335,Indian City,"hamlet in Caddo County, Oklahoma, United States",35.037285,-98.225884,1,true
 Q115174521,Rothsay,"human settlement in Ontario, Canada",43.811944,-80.704722,1,true
 Q179553,Saanich,"district municipality in British Columbia, Canada",48.484000,-123.381000,1,true
-Q2304556,Winchester,"town in Cheshire County, New Hampshire, United States",42.773333,-72.383056,1,true
 Q203645,Chalon-sur-Saône,Commune in Saône-et-Loire. Marie Magdelaine Barault b.1734; St Jean-de-Maizel is,46.781111,4.853889,1,true
 Q36091,Minneapolis,"City in Hennepin County, MN; no-comma census string.",44.981945,-93.269167,1,true
 Q179351,City of Westminster,"The city entity (ancient Westminster, historic Middlesex). Mary Ann Moore b.1831",51.497500,-0.137222,1,true

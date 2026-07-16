@@ -18,7 +18,7 @@ import json
 import os
 import sys
 
-SRC = sys.argv[1] if len(sys.argv) > 1 else "out/ancestry_cameron_clark_clifford_burns.json"
+SRC = sys.argv[1] if len(sys.argv) > 1 else "out/ancestry_cameron_desmond_clifford_burns.json"
 data = json.load(open(SRC, encoding="utf-8"))
 world = json.load(open("assets/world.geojson", encoding="utf-8"))
 
@@ -46,8 +46,431 @@ for p in data["people"]:
 unlinked.sort(key=lambda u: (u["gen"], u["name"]))
 data["unlinked"] = unlinked
 
-first = data["root"]["name"].split()[0]
-n_anc = len(data["people"]) - 1
+# ---------- historical context layer: era_context.json joined by place QID ----------
+import re
+
+CTX_PATH = "context/era_context.json"
+ctx_raw = json.load(open(CTX_PATH, encoding="utf-8")) if os.path.exists(CTX_PATH) else []
+
+def _tier(r):
+    """Map a row's free-text status onto the five evidence marks."""
+    s = (r.get("status") or "").lower()
+    if r.get("key") == "era-education-contrast":
+        return "context"          # the family's own framing; the card says whose
+    if s.startswith(("documented", "confirmed", "biography sourced",
+                     "descent documented")):
+        return "documented"
+    if s.startswith("hypothesis"):
+        return "hypothesis"
+    if s.startswith(("family-confirmed", "pending")):
+        return "memory"
+    return "context"              # wiki-mined / sourced / framing / partial
+
+data["context"] = [{
+    "key": r["key"], "kind": r["kind"], "tier": _tier(r),
+    "period": r.get("period", ""), "qids": r.get("qids") or [],
+    # display cleanup: internal person ids and worklist shorthand stay out
+    # of the published cards (tier is computed from the raw status above)
+    "people": re.sub(r"\s*\(I_?\d+\)", "", r.get("people", "")),
+    "pids": re.findall(r"I_?\d+", r.get("people", "")),
+    "headline": r.get("headline", ""),
+    # public_analysis, when present, is the published text; the full analysis
+    # (open questions, research leads) stays in the knowledge graph only
+    "analysis": r.get("public_analysis") or r.get("analysis", ""),
+    "status": r.get("status", "").replace("wiki-mined", "sourced"),
+    "sources": r.get("sources") or [],
+} for r in ctx_raw
+  if not r.get("status", "").startswith("superseded") and r.get("public", True)]
+
+# ---------- chapters: authored entry points that drive the map ----------
+# Inline evidence marks for chapter prose. Prose states only what the context
+# rows or the tree state; each claim wears the mark of its actual evidence.
+DOC = "<i class='ib doc'>▣ documented</i>"
+REC = "<i class='ib rec'>▨ tree record</i>"
+MEM = "<i class='ib mem'>◈ family memory</i>"
+CTXB = "<i class='ib ctx'>▢ context</i>"
+HYP = "<i class='ib hyp'>△ hypothesis</i>"
+
+data["chapters"] = [
+ {"title": "The emptied coast", "period": "1620–1700", "steps": [
+  {"title": "Twenty thousand in twenty years", "gen": 13,
+   "qids": ["Q2037687", "Q845619", "Q326295", "Q2302509"], "iso": None,
+   "cards": ["era-great-migration"],
+   "html": f"Between 1620 and 1640 roughly 20,000 English Puritans crossed to New "
+           f"England, most in family groups; the flow nearly stopped when Parliament "
+           f"reconvened in 1640. {CTXB} Every English-born ancestor in the Hart and "
+           f"Clifford lines who reappears in Massachusetts crossed inside that one "
+           f"twenty-year window. {REC}"},
+  {"title": "Plymouth stood on Patuxet", "gen": 13,
+   "qids": ["Q326295", "Q808535"], "iso": None,
+   "cards": ["place-plymouth-colony", "indigenous-new-england"],
+   "html": f"Plymouth was established in December 1620 on the site of Patuxet, a "
+           f"Wampanoag town emptied by the epidemics of 1614–1617, which killed "
+           f"90–95% of the coastal population. The settlers occupied its cleared "
+           f"fields. {CTXB} Seven ancestors were born at Plymouth between 1629 and "
+           f"1691, arriving from five separate English counties. {REC}"},
+  {"title": "Rogers’ Yorkshire company", "gen": 13,
+   "qids": ["Q2302509", "Q2302285", "Q376786"], "iso": "Q2302509",
+   "cards": ["place-rowley-ma", "place-newbury-ma"],
+   "html": f"Rowley was planted in 1638 by Rev. Ezekiel Rogers and about twenty "
+           f"Yorkshire families. Twenty-three ancestors were born there — the "
+           f"densest colonial town in the tree. {REC} The land formality came long "
+           f"after the fact: Masconomet’s heirs were paid nine pounds for the "
+           f"Rowley quitclaim in 1700, sixty-two years after settlement. {CTXB}"},
+  {"title": "Scituate, twice", "gen": 12,
+   "qids": ["Q2415936"], "iso": "Q2415936",
+   "cards": ["place-scituate", "arc-whitcomb-immigrant"],
+   "html": f"Both sides of the family passed through one town: the Cliffords via the "
+           f"Whitcomb line, the Harts via Planter families that later left the same "
+           f"towns for New Brunswick. Ten ancestors were born at Scituate, "
+           f"1637–1697 {REC}; King Philip’s War destroyed twelve homes and a "
+           f"sawmill there in 1676, inside the window of seven of those births. {CTXB} "
+           f"John Whetcombe farmed 108 acres at the North River mouth from 1640 — "
+           f"constable, Conihasset Partner — per the 1904 family genealogy. {DOC}"},
+ ]},
+ {"title": "Descent, not proximity", "period": "1596–1746", "steps": [
+  {"title": "Matoaka", "gen": 14,
+   "qids": ["Q7915910", "Q337348", "Q55584051"], "iso": "Q7915910",
+   "cards": ["indigenous-powhatan-descent"],
+   "html": f"This chapter is not about living near a nation. The tree descends from "
+           f"Matoaka — Amonute, called Pocahontas, baptized Rebecca — a "
+           f"Powhatan woman, daughter of Wahunsenacawh, paramount chief of "
+           f"Tsenacommacah. The sourced record is harder than the romance: captured "
+           f"and held for ransom in 1613, converted, married to John Rolfe in 1614, "
+           f"dead at Gravesend in 1617, about twenty-one. {CTXB} The descent runs "
+           f"Matoaka → Thomas Rolfe (b. 1615) → Jane Rolfe "
+           f"(b. 1650) → John Bolling (b. 1676), and on to the "
+           f"present. {REC}"},
+  {"title": "The article names the tree", "gen": 14,
+   "qids": ["Q7915910", "Q337348"], "iso": None,
+   "cards": ["place-virginia-rolfe"],
+   "html": f"Wikipedia’s Varina Farms article states the plantation was "
+           f"‘ultimately owned by the great-grandson of John Rolfe, Col. John "
+           f"Bolling (1676–1729), the son of Jane Rolfe and Colonel Robert "
+           f"Bolling.’ Jane Rolfe, born at Varina in 1650, and John Bolling, born "
+           f"in Charles City County in 1676, are both in this tree with matching "
+           f"dates. An outside source independently naming the tree’s own people "
+           f"is the strongest corroboration this line has. {DOC}"},
+ ]},
+ {"title": "Both sides of one war", "period": "1730–1804", "steps": [
+  {"title": "Inside the colony", "gen": 12,
+   "qids": ["Q3477842", "Q25080132", "Q142092"], "iso": None,
+   "cards": ["place-lotbiniere", "place-portneuf", "channels-1748-1755"],
+   "html": f"By the 1750s the tree’s French lines had been on the St. Lawrence "
+           f"for three or four generations — censitaire families on the "
+           f"seigneuries of Lotbinière, Portneuf and La Prairie. {REC} "
+           f"Immigration from France had nearly stopped: a few hundred arrivals a "
+           f"year, most of whom returned. {CTXB}"},
+  {"title": "Private Colin McKay", "gen": 9,
+   "qids": ["Q1845392", "Q523335"], "iso": "Q1845392",
+   "cards": ["service-colin-mackay-quebec-1759"],
+   "html": f"Colin McKay, born 1730 in Strathnaver, carries a three-rung evidence "
+           f"ladder, each rung about a century older than the last. Family "
+           f"word-of-mouth (2026): he was at the Battle of Quebec. {MEM} Patterson’s "
+           f"history of Pictou County (1877): ‘Served in the Fraser Highlanders "
+           f"at the taking of Louisburg and Quebec.’ {DOC} The National "
+           f"Archives’ subsistence roll T.1/422: Private Colin McKay, the "
+           f"Colonel’s Company, discharged at Quebec in August 1763 — the "
+           f"only Colin McKay in the regiment’s transcribed rolls. {DOC} Online "
+           f"copies that promote him to sergeant are refuted by that roll."},
+  {"title": "Fifty kilometres apart", "gen": 12,
+   "qids": ["Q3477842", "Q25080132", "Q142092"], "iso": None,
+   "cards": ["place-laprairie"],
+   "html": f"In September 1759 the tree’s Scottish line was in the army outside "
+           f"Quebec, and its French lines were inside the colony under siege — "
+           f"the era’s recorded births sit at Sainte-Foy, beside what became the "
+           f"battlefield, and at Lotbinière, some fifty kilometres upriver. {REC} "
+           f"No record puts any of them in sight of each other; the proximity is "
+           f"arithmetic, not a scene."},
+ ]},
+ {"title": "The Hector", "period": "1773", "steps": [
+  {"title": "Eleven weeks", "gen": 8,
+   "qids": ["Q1845392", "Q523335", "Q1018711"], "iso": "Q1018711",
+   "cards": ["era-hector-voyage", "place-pictou"],
+   "html": f"Patterson’s annotated passenger list marks ‘Colin McKay and "
+           f"Family’ aboard the Hector {DOC}; the tree adds the infant Colin II, "
+           f"born at Beauly in 1772. {REC} The crossing, as Patterson recorded it: an "
+           f"old Dutch ship whose passengers ‘could with their hands pick the "
+           f"rotten wood out of her sides’; a gale off Newfoundland that cost a "
+           f"fortnight; smallpox and dysentery that killed eighteen, most of them "
+           f"children, buried at sea; rationed water and mouldy oatcake at the end. "
+           f"She anchored at Pictou on 15 September 1773. {DOC}"},
+  {"title": "Piktuk", "gen": 8,
+   "qids": ["Q1018711"], "iso": None,
+   "cards": ["indigenous-mikmaki-wabanaki"],
+   "html": f"The shore was not empty. Pictou is Piktuk, in the Mi’kma’ki "
+           f"district of Epekwitk aq Piktuk. The Peace and Friendship Treaties that "
+           f"governed the region — including the Halifax Treaties of "
+           f"1760–61 — were negotiated agreements that ceded no land, a "
+           f"legal frame fundamentally different from New England’s. {CTXB}"},
+ ]},
+ {"title": "The Dakota doorstep", "period": "1851–1870", "steps": [
+  {"title": "The corridor", "gen": 8,
+   "qids": ["Q3571458", "Q142092", "Q5388344", "Q20707870"], "iso": None,
+   "cards": ["place-erie-township"],
+   "html": f"The Lemarey line moved from the St. Lawrence — Yamaska and "
+           f"La Prairie — to Erie Township, Michigan, a settlement started in "
+           f"1790 by Métis people moving south from Monroe. {CTXB} The tree "
+           f"confirms the family at Erie for most of a century: two generations "
+           f"born there, from Mary Henriette De Laplant in 1804 to her daughter "
+           f"Helene Lemarey in 1844; the household in the 1850 and 1860 censuses; "
+           f"Helene’s parents’ deaths at Erie in 1869 and 1886. {REC} The "
+           f"same 1850 census holds the Browns, Alsatian immigrants to the same "
+           f"county — Helene married Phillipe Brown, and the young family went "
+           f"west to Nicollet County, Minnesota. {REC}"},
+  {"title": "Treaty at the doorstep", "gen": 6,
+   "qids": ["Q20707870"], "iso": "Q20707870",
+   "cards": ["indigenous-dakota-minnesota"],
+   "html": f"The Treaty of Traverse des Sioux was signed on 23 July 1851 at what "
+           f"became the family’s doorstep near St. Peter. The Sisseton and "
+           f"Wahpeton Dakota ceded 21 million acres — most of southern "
+           f"Minnesota — for $1,665,000, after Governor Ramsey’s opening "
+           f"offer of under three cents an acre, and much of the payment never "
+           f"reached them: it was diverted to traders’ claimed debts. The Dakota "
+           f"were left two strips of reservation along the upper Minnesota "
+           f"River. {CTXB} Nineteen years later, the Browns’ farm at Oshawa "
+           f"Township lay on that ceded land. {REC}"},
+  {"title": "The war in the valley", "gen": 6,
+   "qids": ["Q20707870", "Q5388344"], "iso": None,
+   "cards": ["indigenous-dakota-minnesota"],
+   "html": f"Eleven years later, with annuity payments late and their people "
+           f"hungry, the Dakota went to war, and the U.S.–Dakota War of 1862 ran "
+           f"up this same river valley. Its aftermath was staggering: thirty-eight "
+           f"Dakota men hanged at Mankato on 26 December 1862, the largest "
+           f"one-day mass execution in United States history; the Dakota and "
+           f"Ho-Chunk reservations abolished by Congress; in May 1863 the eastern "
+           f"Dakota exiled from Minnesota altogether, the state confiscating and "
+           f"selling their remaining land. Ramsey had called for the Dakota to "
+           f"‘be exterminated or driven forever beyond the borders of the "
+           f"state.’ {CTXB} The family arrived into that emptied valley: the "
+           f"1870 census shows Phillipe and Helene Brown farming at Oshawa "
+           f"Township, with Annie Marie born that March — eight years after "
+           f"the exile — and the household is there again in the 1880 census, "
+           f"with births at Oshawa and St. Peter through 1882. {REC} Their farms "
+           f"were possible because of it. {CTXB}"},
+ ]},
+ {"title": "After the clearing", "period": "1874–now", "steps": [
+  {"title": "Treaty 4, Treaty 6", "gen": 4,
+   "qids": ["Q2123", "Q4683624", "Q10566"], "iso": None,
+   "cards": ["indigenous-prairies-treaties", "place-saskatoon"],
+   "html": f"Regina and Admiral sit in Treaty 4 territory, signed in 1874 with Cree "
+           f"and Saulteaux nations after Rupert’s Land was sold to Canada without "
+           f"the peoples whose territories were sold. Saskatoon is Treaty 6 territory "
+           f"(1876), whose medicine-chest and famine clauses were negotiated by chiefs "
+           f"facing starvation after the bison collapse and the smallpox of "
+           f"1870–74. {CTXB} The Hart line reached Regina from Ayrshire a "
+           f"generation after the treaty; Gerard Clifford was born at Admiral in "
+           f"1921. {REC}"},
+  {"title": "The school six kilometres away", "gen": 4,
+   "qids": ["Q2123", "Q10566"], "iso": None,
+   "cards": ["indigenous-residential-schools"],
+   "html": f"Across about 160 years, around 150,000 First Nations, Métis and "
+           f"Inuit children were taken into residential schools. The Truth and "
+           f"Reconciliation Commission (2015) named the system a cultural genocide; "
+           f"the last school closed in 1996. {CTXB} The Regina Indian Industrial "
+           f"School stood six kilometres from where Alexander Hendry Hart was born "
+           f"in 1916 — closed six years earlier, though the Qu’Appelle school, "
+           f"seventy-two kilometres off, was still operating; the Shubenacadie "
+           f"school stood twenty-six kilometres from the Burns farms, in operation "
+           f"throughout their residence. {CTXB} What happened inside those schools is for "
+           f"the survivors’ accounts and the TRC’s record to tell; the map "
+           f"can only show how close it all was."},
+  {"title": "White Rock beside the Semiahmoo", "gen": 3,
+   "qids": ["Q629056"], "iso": "Q629056",
+   "cards": ["indigenous-semiahmoo"],
+   "html": f"White Rock’s waterfront was Semiahmoo home ground, with permanent "
+           f"encampments at both ends of the present city’s shore into the "
+           f"1850s. The documented population line: about 300 people in 1790; 38 "
+           f"members in 1909; 28 in 1963. {CTXB} The Clifford household lived in White "
+           f"Rock through the very decades the nation was at its smallest. {REC} "
+           f"Semiahmoo children were taken to St. Mary’s at Mission, some forty "
+           f"kilometres up the Fraser; by the 1960s — a generation before St. "
+           f"Mary’s finally closed — Semiahmoo children were in White Rock’s own "
+           f"classrooms, beside Rod. {MEM} The removal era ended earlier here than "
+           f"in much of the country, where the schools ran into the 1990s. {CTXB}"},
+ ]},
+ {"title": "Uniforms", "period": "1776–1945", "steps": [
+  {"title": "A revolution, then a drummer boy", "gen": 9,
+   "qids": ["Q1118954"], "iso": None,
+   "cards": ["service-robert-whitcomb-revolution", "service-william-whitcomb-drummer"],
+   "html": f"Robert Whitcomb (b. 1741, Rochester, Massachusetts) enlisted on 2 "
+           f"February 1776 and served again as a sergeant in Waterbury’s regiment "
+           f"from March 1781, on the roll at Sharon, Connecticut — confirmed in "
+           f"the 1904 Whitcomb genealogy, whose pedigree and dates match the tree "
+           f"exactly. {DOC} Three generations on, William Rasellas Whitcomb enlisted "
+           f"at fifteen in Company I, 11th Illinois Cavalry. {DOC} Family memory calls "
+           f"him a drummer boy {MEM}; a boy that age in a cavalry company was "
+           f"typically its musician, so the accounts are compatible."},
+  {"title": "1914", "gen": 5,
+   "qids": ["Q203403", "Q2138"], "iso": None,
+   "cards": ["service-colin-mackay-ww1", "service-jeanette-bridges-nurse",
+             "service-reay-mackay-kia"],
+   "html": f"Colin Mackay served in the artillery {MEM}; the tree’s service "
+           f"record of 20 March 1915 carries the place St. Lucia, where Saint John "
+           f"artillery detachments stood garrison. {REC} Jeanette Drysdale Bridges, "
+           f"whom he married, served as a nurse from 1914 to 1920, and two of her "
+           f"brothers also served. {MEM} Reay MacKay, youngest of the five Mackay "
+           f"brothers, died in France on 27 August 1918 and is buried at Vimy. {REC} "
+           f"Family memory said he died at Vimy; the date places his death in the "
+           f"Second Battle of Arras, and Vimy is his cemetery, not his battle. The "
+           f"record sharpened the memory without contradicting it."},
+  {"title": "Juno, twice", "gen": 4,
+   "qids": ["Q72259", "Q629056", "Q4683624"], "iso": None,
+   "cards": ["service-colin-b-mackay-navy", "service-gerard-clifford-dday",
+             "service-phyllis-clarke-navy", "service-janet-mackay-navy",
+             "service-alexander-hart-staff"],
+   "html": f"On the morning of 6 June 1944, two men of this family were at Juno "
+           f"Beach: Colin B. Mackay commanded a landing craft — his published "
+           f"biography says so {DOC} — and Gerard Clifford, twenty-three, landed "
+           f"with the Canadian Scottish Regiment. {MEM} Phyllis Clarke was serving in "
+           f"the navy at Portsmouth {MEM}; she married Gerard, and the map’s "
+           f"Portsmouth → White Rock arc is her crossing as a war bride. {REC} "
+           f"Janet Mackay served in the navy; Alexander Hart, whom she married in "
+           f"1948, served six years with the Royal Canadian Artillery — "
+           f"Newfoundland, Britain, North-West Europe — mustering out a "
+           f"major. {DOC}"},
+ ]},
+ {"title": "Two systems called school", "period": "1870s–now", "steps": [
+  {"title": "The ladder", "gen": 7,
+   "qids": ["Q7492719", "Q203403", "Q2138"], "iso": "Q7492719",
+   "cards": ["person-henry-bridges", "era-education-contrast",
+             "place-sheffield-parish-nb"],
+   "html": f"Henry Seabury Bridges left the family farm at Sheffield for UNB in "
+           f"1866 and took his B.A. in 1869, not yet nineteen, with the Alumni "
+           f"Gold Medal — then a postgraduate course in classics at "
+           f"Oxford. {DOC} Professor of "
+           f"Classics at UNB from 1881 to 1896 — his daughter Jeanette was "
+           f"born on the campus — he then ran Saint John’s schools for "
+           f"thirty years. In 1943 UNB set his memory in a Memorial Hall "
+           f"window: Aristotle, teaching. {DOC} His grandson Colin B. Mackay "
+           f"took his B.A. at UNB in 1942 and his law degree at UBC, and became "
+           f"UNB’s president at thirty-three. {DOC}"},
+  {"title": "A carpenter’s son takes silk", "gen": 3,
+   "qids": ["Q2123"], "iso": None,
+   "cards": ["service-alexander-hart-staff", "era-education-contrast"],
+   "html": f"Alexander Hendry Hart, born in Regina in 1916, was the son of a "
+           f"Scottish immigrant carpenter — a skilled tradesman all his "
+           f"working life, never a university man. {MEM} The son went to "
+           f"Dalhousie; served six years with the Royal Canadian Artillery in "
+           f"Newfoundland, Britain and North-West Europe, out as a major; came "
+           f"back to Dalhousie for law, met Janet Mackay, and married her in "
+           f"1948. A quarter-century at CN carried him from the legal "
+           f"department to Senior Vice President, and he finished as British "
+           f"Columbia’s Agent General in London, 1981–87. {DOC} "
+           f"University, war, a law degree: the whole climb in one "
+           f"generation. {DOC} By the next it was simply the path: Cameron "
+           f"and Desmond’s grandparents — Rod, Mary and Judy — all went "
+           f"to university, and the boys’ parents both hold graduate "
+           f"degrees. {MEM}"},
+  {"title": "The parallel institution", "gen": 4,
+   "qids": ["Q2123", "Q10566"], "iso": None,
+   "cards": ["indigenous-residential-schools", "indigenous-framing"],
+   "html": f"The same decades that built the family’s ladder were the decades "
+           f"of the residential school system. While Henry Bridges ran Saint "
+           f"John’s schools, the Regina Indian Industrial School was taking "
+           f"children six kilometres from the spot where Alexander Hendry Hart "
+           f"would be born; while Colin B. Mackay presided over UNB, Shubenacadie "
+           f"— twenty-six kilometres from the Burns farms — was still taking "
+           f"Mi’kmaw children. {CTXB} Shubenacadie opened in 1929, forty-nine "
+           f"kilometres from the Dartmouth streets where Alexander Hart was a "
+           f"schoolboy of thirteen; it operated through his Dalhousie degrees, his "
+           f"war, and his Halifax law years, closing only in 1967. {CTXB} Same "
+           f"country, same years, same word ‘school’: for this family a "
+           f"ladder; for the nations beside them, an instrument of removal. {CTXB}"},
+ ]},
+ {"title": "Always moving", "period": "1620–2016", "steps": [
+  {"title": "Two of every three", "gen": 13,
+   "qids": ["Q326295", "Q203403", "Q2123", "Q629056"], "iso": None,
+   "cards": ["era-constant-motion"],
+   "html": f"Count every traceable parent-to-child step in the Clifford and Hart "
+           f"lines — 323 of them — and seven of every ten children were born "
+           f"somewhere other than a parent’s birthplace. Exactly one half-century "
+           f"sits still: 1700–1749, in the settled New England towns and the "
+           f"seigneuries. In every other era at least six of ten children were born "
+           f"away, and among the ancestors born 1850–1899 whose lives the censuses "
+           f"can follow, every single one moved at least twice — a move roughly "
+           f"every twelve years. {REC} Historians who counted found this churn all "
+           f"across settler North America: in a typical nineteenth-century town, "
+           f"about half the families present at one census were gone by the next. "
+           f"An extreme case, then, of a common pattern — not an exception to a "
+           f"settled norm. {CTXB}"},
+  {"title": "Arriving early", "gen": 13,
+   "qids": ["Q326295", "Q2302509", "Q631196", "Q4683624"], "iso": None,
+   "cards": ["era-constant-motion"],
+   "html": f"The distances mattered less than the timing. Again and again the "
+           f"family arrived while the destination was new: Plymouth three years "
+           f"after the Mayflower, Rowley one year after its planting, Pictou aboard "
+           f"the Hector itself, Crary four years after the railway siding, "
+           f"Admiral ten years after the hamlet appeared. Sixty documented arrivals "
+           f"came within twenty-five years of the destination’s founding, across "
+           f"four centuries. {REC} The places that did hold sit behind the "
+           f"frontier, not on it: the North River towns of Plymouth County held "
+           f"eight straight generations, 1630 to 1872; Saint John and Rothesay six "
+           f"generations, 1792 to 1973; the Planter farms at Sheffield over a "
+           f"century. West of the Great Lakes, nothing held past about fifty years "
+           f"until the Pacific coast. {REC} Being early — onto land newly "
+           f"surveyed, newly treatied, newly emptied — was the pattern "
+           f"itself. {CTXB}"},
+  {"title": "Arriving with the century", "gen": 4,
+   "qids": ["Q631196", "Q4683624", "Q2123", "Q6415798"], "iso": None,
+   "cards": ["era-last-best-west"],
+   "html": f"The early twentieth century brought both lines to Saskatchewan at "
+           f"once, inside the biggest immigration boom in Canadian history — the "
+           f"‘Last Best West’ years, when free homesteads drew close to a million "
+           f"Americans north over the line and Scottish emigration ran at its "
+           f"peak. {CTXB} The Cliffords arrived as the Americans: James Raymond, "
+           f"Minnesota-born and already three states deep into the U.S. frontier, "
+           f"married at Crary, North Dakota in 1913, and Gerard was born at Admiral "
+           f"in 1921. The Harts arrived as the Scots: the Davidsons left Ayrshire — "
+           f"the parents carrying on to Vancouver, their daughter Mary marrying "
+           f"Alexander Hart of Lanarkshire, their son born at Regina in 1916. {REC} "
+           f"The Harts left the prairie almost at once, though: shortly after the "
+           f"boy was born the family moved east, and he grew up at Dartmouth. {MEM} "
+           f"Treaty 4 had cleared that ground one generation earlier. {CTXB}"},
+  {"title": "Leaving the dust", "gen": 3,
+   "qids": ["Q4683624", "Q7435800", "Q876122", "Q629056"], "iso": None,
+   "cards": ["era-dustbowl-exodus"],
+   "html": f"Admiral sits in the dry southwest of the Palliser Triangle, and the "
+           f"family’s exit tracks the region’s: Saskatchewan lost roughly a quarter "
+           f"of a million people to out-migration in the Depression decade, the "
+           f"driest districts losing most. {CTXB} James Raymond died at Admiral in "
+           f"1933 {REC}; about three years later his widow Florence brought their "
+           f"four children out to the Lower Mainland — a Depression widow’s "
+           f"migration, made in the middle of the dust years. {MEM} Gerard went to "
+           f"the war from the coast, not the farm, and came back to it; Scotsguard, "
+           f"where Joseph died in 1949, is close to a ghost town today. {REC} The "
+           f"line’s Saskatchewan chapter opened and closed within a single working "
+           f"lifetime."},
+  {"title": "Out of Montreal", "gen": 3,
+   "qids": ["Q340", "Q24639", "Q2123", "Q629056"], "iso": None,
+   "cards": ["era-montreal-exodus"],
+   "html": f"The Hart side made one more of the century’s signature moves — and "
+           f"it was a return. The Davidsons had reached Vancouver before the First "
+           f"World War ended; Mary left the coast when she married, and raised her "
+           f"family in Dartmouth. {MEM} Two generations later, Alexander Hendry "
+           f"Hart’s quarter-century with CN at the Montreal head office ended with "
+           f"the family moving back west in the late 1960s — early in the English "
+           f"drift out of Montreal that became a full exodus after 1976, when the "
+           f"head offices followed. {MEM} He finished the climb on the Pacific: "
+           f"president of the Vancouver Board of Trade, then British Columbia’s "
+           f"Agent General in London. {DOC} Rod and Mary married in Vancouver in "
+           f"1978, both lines now on the same coast. {REC}"},
+  {"title": "It hasn’t stopped", "gen": 2,
+   "qids": ["Q629056", "Q10566", "Q24639"], "iso": None,
+   "cards": ["era-constant-motion", "place-saskatoon"],
+   "html": f"White Rock looks like the pattern finally breaking: the family "
+           f"settled there before the city legally existed — it incorporated in "
+           f"1957 — and it has been home from birth to Rod, to James, and to the "
+           f"boys’ cousins. {MEM} But the oldest habit in this tree outlasted even "
+           f"that hold. Cameron and Desmond were born in Saskatoon, in a province "
+           f"where neither of their parents was born. {REC} Fourteen generations "
+           f"after Plymouth, the children are still arriving somewhere new."},
+ ]},
+]
+
+roots = data.get("roots") or [data["root"]]
+first = " & ".join(r["name"].split()[0] for r in roots)
+n_anc = len(data["people"]) - len(roots)
 n_grounded = sum(1 for p in data["people"] if (p.get("birth") or {}).get("qid"))
 years = [p["birth"]["year"] for p in data["people"]
          if p.get("birth") and p["birth"].get("year")]
@@ -106,7 +529,7 @@ HTML = """<title>__FIRST__’s __GENS__ generations</title>
   .land{fill:var(--land);stroke:var(--coast);stroke-width:.35;
     vector-effect:non-scaling-stroke}
   .arc{fill:none;stroke-width:2;vector-effect:non-scaling-stroke;
-    stroke-linecap:round;transition:opacity .35s}
+    stroke-linecap:round;transition:stroke-opacity .35s}
   .arc.new{stroke-width:3.5}
   .arcHit{fill:none;stroke:transparent;stroke-width:12;
     vector-effect:non-scaling-stroke;cursor:pointer}
@@ -141,6 +564,82 @@ HTML = """<title>__FIRST__’s __GENS__ generations</title>
   #tip b{color:var(--ink)}
   #tip .sw{display:inline-block;width:9px;height:9px;border-radius:50%;
     margin-right:5px;position:relative;top:1px}
+
+  /* ---------- evidence marks, context rail, chapters ---------- */
+  :root{ --warn:#a3560a; --serif:Georgia,'Iowan Old Style',Palatino,
+    'Times New Roman',serif }
+  @media (prefers-color-scheme: dark){ :root{ --warn:#e0a248 } }
+  :root[data-theme="dark"]{ --warn:#e0a248 }
+  :root[data-theme="light"]{ --warn:#a3560a }
+
+  .sub2{display:flex;flex-wrap:wrap;gap:5px;align-items:center;
+    font-size:.8rem;color:var(--ink2);margin:0 0 12px}
+
+  /* the five marks: visual solidity encodes evidentiary weight */
+  .ib{display:inline-block;font:600 .64rem/1.6 system-ui,sans-serif;
+    letter-spacing:.05em;text-transform:uppercase;border-radius:4px;
+    padding:1px 7px;white-space:nowrap;font-style:normal}
+  .ib.doc{background:var(--ink);color:var(--page)}
+  .ib.rec{border:1.5px solid var(--ink2);color:var(--ink)}
+  .ib.mem{border:1.5px dashed var(--muted);color:var(--ink2)}
+  .ib.ctx{background:var(--grid);color:var(--ink2)}
+  .ib.hyp{border:1.5px dashed var(--warn);color:var(--warn)}
+
+  .chapbar{display:flex;flex-wrap:wrap;gap:8px;padding:2px 0 10px}
+  @media (max-width:980px){ .chapbar{flex-wrap:nowrap;overflow-x:auto;
+    scrollbar-width:thin} }
+  .chapbtn{flex:none;display:flex;flex-direction:column;gap:1px;
+    align-items:flex-start;background:var(--surface);border:1px solid var(--grid);
+    border-radius:9px;padding:7px 12px;cursor:pointer;color:var(--ink);
+    text-align:left}
+  .chapbtn:hover{border-color:var(--ink2)}
+  .chapbtn.on{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+  .chapbtn .cper{font-size:.66rem;color:var(--muted);
+    font-variant-numeric:tabular-nums;letter-spacing:.04em}
+  .chapbtn .ctt{font-size:.83rem;font-weight:650;font-family:var(--serif)}
+
+  .stage{display:grid;grid-template-columns:minmax(0,1fr) 350px;gap:12px;
+    align-items:start}
+  @media (max-width:980px){ .stage{grid-template-columns:1fr} }
+  .rail{background:var(--surface);border:1px solid var(--grid);border-radius:10px;
+    display:flex;flex-direction:column;max-height:604px;overflow:hidden}
+  @media (max-width:980px){ .rail{max-height:460px} }
+  .railhead{padding:10px 14px;border-bottom:1px solid var(--grid);display:flex;
+    gap:8px;align-items:center;justify-content:space-between;flex:none}
+  .railhead b{font-size:.9rem}
+  .railhead .rctl{display:flex;gap:4px;align-items:center;flex:none}
+  .railhead .rctl button{background:none;border:1px solid var(--line);
+    color:var(--ink);border-radius:6px;min-width:26px;height:24px;cursor:pointer;
+    font-size:12px}
+  .railhead .rctl button:disabled{opacity:.35;cursor:default}
+  .railhead .rctl .cnt{font-size:.75rem;color:var(--muted);padding:0 4px;
+    font-variant-numeric:tabular-nums}
+  .railbody{padding:12px 14px;overflow-y:auto}
+  .railbody h3{margin:0 0 6px;font-size:.92rem;font-weight:650}
+  .prose{font:.9rem/1.6 var(--serif);color:var(--ink)}
+  .prose .ib{position:relative;top:-1px}
+  .rp{font:.84rem/1.55 var(--serif);color:var(--ink2);margin:0 0 10px}
+  .tl{display:grid;grid-template-columns:auto 1fr;gap:5px 9px;font-size:.78rem;
+    color:var(--ink2);margin:0 0 12px;align-items:start}
+  .tl .ib{margin-top:1px}
+
+  .card{border:1px solid var(--grid);border-radius:9px;padding:10px 12px;
+    margin:10px 0;background:var(--page)}
+  .card .ct{display:flex;gap:8px;align-items:center;
+    justify-content:space-between;margin-bottom:5px}
+  .card .per{font-size:.72rem;color:var(--muted);font-variant-numeric:tabular-nums}
+  .card h3{margin:0 0 5px;font-size:.86rem;font-weight:650;line-height:1.35}
+  .card .an{margin:0;font:.82rem/1.55 var(--serif);color:var(--ink2);
+    display:-webkit-box;-webkit-line-clamp:7;-webkit-box-orient:vertical;
+    overflow:hidden}
+  .card.open .an{display:block;-webkit-line-clamp:unset}
+  .card .more{background:none;border:none;color:var(--ink2);
+    text-decoration:underline;cursor:pointer;font-size:.74rem;padding:2px 0;
+    margin-top:2px}
+  .card .who{margin:7px 0 0;font-size:.72rem;color:var(--muted);line-height:1.5}
+  .card .src{margin:7px 0 0;padding-top:6px;border-top:1px dashed var(--grid);
+    font-size:.7rem;color:var(--muted);line-height:1.5;overflow-wrap:anywhere}
+  .card .src a{color:var(--ink2)}
 </style>
 
 <div class="wrap">
@@ -148,6 +647,11 @@ HTML = """<title>__FIRST__’s __GENS__ generations</title>
   <p class="sub">Each arc is one generation’s move — from where a parent was born to
     where their child was born. Dots grow for every generation that stayed.
     __NANC__ ancestors, __Y0__–__Y1__; __NGROUND__ grounded birthplaces; <b>__NUNL__ not yet linked</b> (listed below).</p>
+  <p class="sub2">Notes are marked by evidence —
+    <i class="ib doc">▣ documented</i> <i class="ib rec">▨ tree record</i>
+    <i class="ib mem">◈ family memory</i> <i class="ib ctx">▢ context</i>
+    <i class="ib hyp">△ hypothesis</i> — the more solid the mark, the harder
+    the evidence.</p>
 
   <div class="bar">
     <div class="step">
@@ -159,16 +663,24 @@ HTML = """<title>__FIRST__’s __GENS__ generations</title>
     <div class="legend" id="legend"></div>
   </div>
 
+  <div class="chapbar" id="chapbar"></div>
+
+  <div class="stage">
   <div class="mapbox">
     <svg id="map" viewBox="0 0 1000 520" preserveAspectRatio="xMidYMid meet"></svg>
     <div class="ctl">
       <button id="zin">+</button><button id="zout">−</button>
       <button id="zrst" style="width:auto;padding:0 8px;font-size:11px">fit</button>
     </div>
-    <div class="hint">click a circle to isolate its lineage · click water to release · scroll to zoom at cursor · drag to pan</div>
+    <div class="hint">click a circle: lineage + place notes · click water to release · scroll to zoom · drag to pan</div>
     <div id="isoinfo" style="display:none;position:absolute;top:10px;left:10px;
       background:var(--surface);border:1px solid var(--grid);border-radius:7px;
       padding:5px 11px;font-size:.78rem;color:var(--ink2)"></div>
+  </div>
+  <aside class="rail">
+    <div class="railhead" id="railhead"></div>
+    <div class="railbody" id="railbody"></div>
+  </aside>
   </div>
 
   <div class="panel">
@@ -302,7 +814,8 @@ function clearIso(){
   document.getElementById('isoinfo').style.display = 'none';
   render();
 }
-addEventListener('keydown', e => { if (e.key === 'Escape') clearIso(); });
+addEventListener('keydown', e => { if (e.key !== 'Escape') return;
+  if (CH.ci >= 0) chapExit(); else { clearIso(); railIntro(); } });
 
 const arcEls = ARCS.map(a => {
   const path = document.createElementNS(NS,'path');
@@ -353,13 +866,16 @@ function apply(){
 
 let lastNew = new Set();
 function render(){
+  hideTip();   // dots are about to be rebuilt — a hovered dot's mouseleave never fires
   // arcs: revealed + branch-visible; opacity fades with age (recent bold, deep faint)
   for (const {a, path, hit} of arcEls){
     if (iso){
       // isolation trumps the stepper: the chain shows whole, the rest is a ghost
       const inChain = iso.edgeKeys.has(a.parent + '|' + a.child);
       path.style.display = ''; hit.style.display = inChain ? '' : 'none';
-      path.style.opacity = inChain ? 0.95 : 0.04;
+      // stroke-opacity, not opacity: element opacity + non-scaling-stroke makes
+      // Chromium saturate heavy dim-arc overlaps to solid black in dark mode
+      path.style.strokeOpacity = inChain ? 0.95 : 0.04;
       path.classList.remove('new');
       continue;
     }
@@ -371,7 +887,7 @@ function render(){
     // fade follows the frontier: the just-revealed generation is bold, arcs from
     // earlier steps recede so the map stays readable at 14 generations deep
     const age = gen - (a.gen + 1);
-    path.style.opacity = Math.max(0.14, 0.9 * Math.pow(0.76, age)).toFixed(2);
+    path.style.strokeOpacity = Math.max(0.14, 0.9 * Math.pow(0.76, age)).toFixed(2);
     path.classList.toggle('new', lastNew.has(a));
   }
   // dots sized by births revealed: area ~ n  (Maitland grows past Scotsguard)
@@ -396,9 +912,11 @@ function render(){
     const who = d.people.slice(0, 6).map(p =>
       `${p.name} b.${fmt((p.birth||{}).year)}`).join('<br>');
     const brs = Object.entries(d.brs).map(([k,v]) => `${k} ${v}`).join(' · ');
+    const nnotes = (CTX_BY_QID.get(d.qid) || []).length;
     c.addEventListener('mousemove', ev => showTip(ev,
       `<b>${d.label}</b> — ${d.n} birth${d.n>1?'s':''} through generation ${gen}` +
-      `<br>${brs}<br>${who}${d.people.length>6 ? '<br>…' : ''}`));
+      `<br>${brs}<br>${who}${d.people.length>6 ? '<br>…' : ''}` +
+      (nnotes ? `<br><b>${nnotes} historical note${nnotes>1?'s':''}</b> — click the circle` : '')));
     c.addEventListener('mouseleave', hideTip);
     gDot.appendChild(c);
 
@@ -549,9 +1067,11 @@ svg.addEventListener('click', e => {
   const el = document.elementFromPoint(e.clientX, e.clientY);
   if (el && el.dataset && el.dataset.di !== undefined){
     const d = CUR_DOTS[+el.dataset.di];
-    if (d){ isolateAt(d); return; }
+    if (d){ if (CH.ci >= 0){ CH.ci = -1; markBar(); } isolateAt(d); railPlace(d); return; }
   }
-  if (el === svg || (el && el.classList && el.classList.contains('land'))) clearIso();
+  if (el === svg || (el && el.classList && el.classList.contains('land'))){
+    if (CH.ci >= 0) chapExit(); else { clearIso(); railIntro(); }
+  }
 });
 svg.addEventListener('pointermove', e => {
   if (!drag) return;
@@ -574,6 +1094,168 @@ document.getElementById('unllist').innerHTML = (DATA.unlinked||[]).map(u => `
     <span class="meta">${u.reason}</span></div>`).join('')
   || '<div class="prow gap"><span class="nm">everyone is linked</span></div>';
 
+// ---------- evidence rail: intro / place dossiers / chapters ----------
+const esc2 = s => String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;')
+  .replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const CTX = DATA.context || [];
+const CTX_BY_KEY = new Map(CTX.map(r => [r.key, r]));
+const CTX_BY_QID = new Map();
+for (const r of CTX) for (const q of r.qids) _push(CTX_BY_QID, q, r);
+const QC = new Map();                            // qid -> [lon, lat] on this map
+for (const p of DATA.people){ const b = p.birth;
+  if (b && b.qid && b.lat != null && b.lat !== '') QC.set(b.qid, [+b.lon, +b.lat]); }
+
+const TIER = {
+  documented: {c:'doc', g:'▣', t:'documented',
+    d:'a primary or published source names this person'},
+  record:     {c:'rec', g:'▨', t:'tree record',
+    d:'in the family tree; not independently verified'},
+  memory:     {c:'mem', g:'◈', t:'family memory',
+    d:'recollection, no record attached'},
+  context:    {c:'ctx', g:'▢', t:'context',
+    d:'about the place and era, not these individuals'},
+  hypothesis: {c:'hyp', g:'△', t:'hypothesis',
+    d:'plausible reading, flagged provisional, with a stated test'},
+};
+const badge = t => { const x = TIER[t] || TIER.context;
+  return `<i class="ib ${x.c}" title="${esc2(x.d)}">${x.g} ${x.t}</i>`; };
+
+function srcLine(r){
+  return (r.sources || []).map(s => {
+    if (/^https?:/.test(s)){
+      let h = s; try{ h = new URL(s).hostname.replace(/^www\\./,''); }catch(e){}
+      return `<a href="${esc2(s)}" target="_blank" rel="noopener">${esc2(h)}</a>`;
+    }
+    return esc2(s);
+  }).join(' · ');
+}
+function card(r){
+  const long = (r.analysis || '').length > 420;
+  return `<article class="card">
+    <div class="ct">${badge(r.tier)}<span class="per">${esc2(r.period)}</span></div>
+    <h3>${esc2(r.headline)}</h3>
+    <p class="an">${esc2(r.analysis)}</p>
+    ${long ? '<button class="more">full note</button>' : ''}
+    ${r.people ? `<p class="who">${esc2(r.people)}</p>` : ''}
+    <p class="src">${esc2(r.status)}${r.sources.length ? ' — ' + srcLine(r) : ''}</p>
+  </article>`;
+}
+
+const railhead = document.getElementById('railhead');
+const railbody = document.getElementById('railbody');
+railbody.addEventListener('click', e => {         // expand/collapse long notes
+  if (e.target.classList && e.target.classList.contains('more')){
+    const c = e.target.closest('.card'); c.classList.toggle('open');
+    e.target.textContent = c.classList.contains('open') ? 'collapse' : 'full note';
+  }
+});
+
+const N_NOTED = [...CTX_BY_QID.keys()].filter(q => QC.has(q)).length;
+function railIntro(){
+  railhead.innerHTML = '<b>How to read the evidence</b>';
+  railbody.innerHTML = `
+  <p class="rp">Everything drawn on the map — every birth, place and move —
+  comes from one family's tree, exported from Ancestry and resolved to real
+  places. A tree entry records what the family's research says; it is not
+  automatically true. Notes on places and people carry one of five marks, and
+  the more solid the mark, the harder the evidence.</p>
+  <div class="tl">${Object.keys(TIER).map(t =>
+    `${badge(t)}<span>${esc2(TIER[t].d)}</span>`).join('')}</div>
+  <p class="rp">The notes include what settlement displaced as well as what it
+  built. On Indigenous history they keep to documented events, numbers and
+  distances — that history is the nations' own to tell, and their
+  accounts are the place to read it.</p>
+  <p class="rp"><b>Explore:</b> step the generations with ◀ ▶, click any
+  circle for its lineage and its place's notes, or open a chapter above the
+  map.</p>
+  <p class="rp" style="border-top:1px dashed var(--grid);padding-top:8px">
+  <b>How this page was made:</b> every note was drafted with an AI research
+  assistant from three inputs — the family's tree, Wikidata, and cited
+  public sources (Wikipedia, archive.org books, transcribed muster
+  rolls) — then checked and corrected by the family. Every note names its
+  sources, or says it has none. ${CTX.length} notes cover ${N_NOTED} of the
+  map's places.</p>`;
+}
+function railPlace(d){
+  const rows = CTX_BY_QID.get(d.qid) || [];
+  railhead.innerHTML = `<b>${esc2(d.label)}</b>
+    <div class="rctl"><button id="rback" title="back to how-to">✕</button></div>`;
+  document.getElementById('rback').onclick = () => { clearIso(); railIntro(); };
+  railbody.innerHTML =
+    `<p class="rp">${d.n} birth${d.n>1?'s':''} in the tree at
+     ${esc2(d.label)} ${badge('record')}</p>` +
+    (rows.length ? rows.map(card).join('') :
+     `<p class="rp">No notes on this place yet — the research just
+      hasn't reached it.</p>`);
+  railbody.scrollTop = 0;
+}
+
+// ---------- chapters: authored entry points that drive the map ----------
+const CH = { list: DATA.chapters || [], ci: -1, si: 0 };
+const cb = document.getElementById('chapbar');
+CH.list.forEach((c, i) => {
+  const b = document.createElement('button');
+  b.className = 'chapbtn';
+  b.innerHTML = `<span class="cper">${esc2(c.period)}</span>
+                 <span class="ctt">${esc2(c.title)}</span>`;
+  b.addEventListener('click', () => CH.ci === i ? chapExit() : chapEnter(i));
+  cb.appendChild(b);
+});
+function markBar(){
+  [...cb.children].forEach((b, i) => b.classList.toggle('on', i === CH.ci));
+}
+function fitQids(qids){
+  const P = [];
+  for (const q of qids || []){ const c = QC.get(q);
+    if (c) P.push([px(c[0]), py(c[1])]); }
+  if (!P.length){ fitVisible(); return; }
+  const xs = P.map(p => p[0]), ys = P.map(p => p[1]);
+  const bw = Math.max(...xs) - Math.min(...xs) + 170,
+        bh = Math.max(...ys) - Math.min(...ys) + 170;
+  view.k = Math.max(1, Math.min(14, Math.min(W/bw, H/bh) * 0.92));
+  view.cx = (Math.max(...xs) + Math.min(...xs)) / 2;
+  view.cy = (Math.max(...ys) + Math.min(...ys)) / 2;
+  apply();
+}
+function chapEnter(i){ CH.ci = i; markBar(); chapStep(0); }
+function chapStep(si){
+  const c = CH.list[CH.ci];
+  CH.si = Math.max(0, Math.min(c.steps.length - 1, si));
+  const st = c.steps[CH.si];
+  if (playing){ clearInterval(playing); playing = null;
+    playBtn.textContent = '▶ play'; }
+  userTouched = true;                    // the chapter drives the camera, not play
+  setGen(st.gen, false);
+  if (st.iso){ const dd = dotData().get(st.iso);
+    if (dd) isolateAt(dd); else clearIso(); }
+  else clearIso();
+  fitQids(st.qids);
+  railChapter();
+}
+function chapExit(){
+  if (CH.ci < 0) return;
+  CH.ci = -1; markBar(); clearIso(); railIntro();
+}
+function railChapter(){
+  const c = CH.list[CH.ci], st = c.steps[CH.si], n = c.steps.length;
+  railhead.innerHTML = `<b>${esc2(c.title)}</b>
+    <div class="rctl">
+      <button id="cprev" ${CH.si <= 0 ? 'disabled' : ''} title="previous">‹</button>
+      <span class="cnt">${CH.si + 1}/${n}</span>
+      <button id="cnext" ${CH.si >= n-1 ? 'disabled' : ''} title="next">›</button>
+      <button id="cexit" title="leave chapter">✕</button>
+    </div>`;
+  document.getElementById('cprev').onclick = () => chapStep(CH.si - 1);
+  document.getElementById('cnext').onclick = () => chapStep(CH.si + 1);
+  document.getElementById('cexit').onclick = () => chapExit();
+  railbody.innerHTML = `<h3>${esc2(st.title)}</h3>
+    <div class="prose">${st.html}</div>` +
+    (st.cards || []).map(k => { const r = CTX_BY_KEY.get(k);
+      return r ? card(r) : ''; }).join('');
+  railbody.scrollTop = 0;
+}
+
+railIntro();
 setGen(2, false);                               // open at the grandparents
 apply();
 </script>

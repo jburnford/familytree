@@ -25,7 +25,7 @@ import sys
 
 import ladybug as lb
 
-NAME = sys.argv[1] if len(sys.argv) > 1 else "Cameron Clark Clifford Burns"
+NAMES = sys.argv[1:] or ["Cameron Clark Clifford Burns"]
 
 conn = lb.Connection(lb.Database("out/familytree.lbug"))
 
@@ -34,13 +34,18 @@ def rows(q):
     return list(conn.execute(q))
 
 
-# ---- root person
-root = rows(f"MATCH (p:Person) WHERE p.name = '{NAME}' RETURN p.id, p.name")
-if not root:
-    root = rows(f"MATCH (p:Person) WHERE p.name CONTAINS '{NAME}' RETURN p.id, p.name")
-assert root, f"no person matching {NAME!r}"
-root_id, root_name = root[0]
-print(f"root: {root_name} ({root_id})")
+# ---- root person(s): siblings share every ancestor, so extra roots only add
+# themselves at generation 0 (and their own parent edges)
+root_ids, root_names = [], []
+for NAME in NAMES:
+    root = rows(f"MATCH (p:Person) WHERE p.name = '{NAME}' RETURN p.id, p.name")
+    if not root:
+        root = rows(f"MATCH (p:Person) WHERE p.name CONTAINS '{NAME}' "
+                    f"RETURN p.id, p.name")
+    assert root, f"no person matching {NAME!r}"
+    root_ids.append(root[0][0]); root_names.append(root[0][1])
+    print(f"root: {root[0][1]} ({root[0][0]})")
+root_id, root_name = root_ids[0], root_names[0]
 
 # ---- parent edges over the whole graph (small; do ancestry walk in python)
 parents = collections.defaultdict(list)      # child -> [parent ids]
@@ -100,10 +105,10 @@ if os.path.exists("out/person_place_overrides.csv"):
     print(f"person-level community overrides applied: {n}")
 
 # ---- BFS up the tree with paths (generation = path length)
-gen = {root_id: 0}
+gen = {rid: 0 for rid in root_ids}
 branch_of = collections.defaultdict(set)     # pid -> {grandparent ids}
-order = [root_id]
-frontier = [(root_id, [root_id])]
+order = list(root_ids)
+frontier = [(rid, [rid]) for rid in root_ids]
 while frontier:
     nxt = []
     for pid, path in frontier:
@@ -188,11 +193,17 @@ for child in order:
 
 out = {
     "root": {"id": root_id, "name": root_name},
+    "roots": [{"id": i, "name": n} for i, n in zip(root_ids, root_names)],
     "max_gen": max(gen.values()),
     "branches": [branch_label[g] for g in grandparents],
     "people": people, "arcs": arcs, "stays": stays, "gaps": gaps,
 }
-slug = re.sub(r"\W+", "_", root_name.lower()).strip("_")
+if len(root_names) > 1:      # cameron_desmond_clifford_burns, not two full names
+    slug_name = " ".join(n.split()[0] for n in root_names) \
+                + " " + " ".join(root_names[0].split()[-2:])
+else:
+    slug_name = root_name
+slug = re.sub(r"\W+", "_", slug_name.lower()).strip("_")
 path = f"out/ancestry_{slug}.json"
 json.dump(out, open(path, "w"), default=str)
 
