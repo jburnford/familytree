@@ -180,6 +180,23 @@ data["chapters"] = [
            f"seigneuries of Lotbinière, Portneuf and La Prairie. {REC} "
            f"Immigration from France had nearly stopped: a few hundred arrivals a "
            f"year, most of whom returned. {CTXB}"},
+  {"title": "Arrivals on the eve", "gen": 12,
+   "qids": ["Q142092", "Q3477842"], "iso": None,
+   "cards": ["arc-chalon-laprairie", "arc-languedoc-lotbiniere",
+             "channels-1748-1755"],
+   "html": f"Not everyone was deep-rooted, though: the tree also holds people "
+           f"who arrived with the war almost on the water. A documented marriage "
+           f"places the Barault family — Burgundians, rare birds in this "
+           f"migration — at La Prairie on 13 January 1755, the last winter "
+           f"before the fighting reached the colony; Marie Magdelaine Barault "
+           f"married into the long-established Leriger dit Laplante family "
+           f"there. {DOC} And Jean Baptiste Cajolet, recorded only as "
+           f"‘Languedoc, France’, surfaced at Lotbinière in the war’s own "
+           f"decade — perhaps a regular of the Régiment de Languedoc whose "
+           f"regiment became a ‘birthplace’ in later records, perhaps a marine "
+           f"recruit from before the war; the record does not yet say. {HYP} "
+           f"Either way, the last French arrivals in this tree came in just "
+           f"ahead of the conquest — and stayed through it."},
   {"title": "Private Colin McKay", "gen": 9,
    "qids": ["Q1845392", "Q523335"], "iso": "Q1845392",
    "cards": ["service-colin-mackay-quebec-1759"],
@@ -199,8 +216,12 @@ data["chapters"] = [
            f"Quebec, and its French lines were inside the colony under siege — "
            f"the era’s recorded births sit at Sainte-Foy, beside what became the "
            f"battlefield, and at Lotbinière, some fifty kilometres upriver. {REC} "
-           f"No record puts any of them in sight of each other; the proximity is "
-           f"arithmetic, not a scene."},
+           f"Worth saying plainly: the only documented combatant of this war in "
+           f"the whole tree wears a British uniform. Canadian men of military age "
+           f"carried militia obligations, and one late arrival may have come as a "
+           f"soldier, but no muster, parish act or family paper shows any of the "
+           f"French ancestors fighting. {CTXB} No record puts any of them in sight "
+           f"of each other; the proximity is arithmetic, not a scene."},
  ]},
  {"title": "The Hector", "period": "1773", "steps": [
   {"title": "Eleven weeks", "gen": 8,
